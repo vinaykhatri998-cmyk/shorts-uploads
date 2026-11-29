@@ -10,5 +10,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] bicycles | How Bicycles Evolved | 2026-11-28 https://youtube.com/shorts/Y6Q8bXp_Isg (public, API)
 - [x] roads | How Roads Evolved | 2026-11-29 https://youtube.com/shorts/SzDgtBYHjg8 (public, API)
 - [ ] batteries | How Batteries Evolved
-- [~] fire | How Fire Starting Evolved | on hold: remaking with why-script
+- [ ] fire | How Fire Starting Evolved
 - [~] tunnels | How Tunnels Evolved | on hold: remaking with why-script
