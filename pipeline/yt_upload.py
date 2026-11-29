@@ -54,6 +54,12 @@ def main():
         if not os.environ.get(k):
             print(f"::warning::{k} secret is not set; nothing uploaded")
             return 0
+    last = READY / "LAST_UPLOAD"
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and last.exists():
+        age = datetime.datetime.now().timestamp() - float(last.read_text().strip() or 0)
+        if age < 4 * 3600:
+            print(f"Last upload was {age/3600:.1f} h ago (manual or late run); skipping this slot")
+            return 0
     lines = QUEUE.read_text(encoding="utf-8").splitlines()
     idx = next((i for i, l in enumerate(lines) if l.startswith("- [ ] ")), None)
     if idx is None:
@@ -66,6 +72,7 @@ def main():
     day = datetime.date.today().isoformat()
     lines[idx] = lines[idx].replace("- [ ] ", "- [x] ", 1) + f" | {day} https://youtube.com/shorts/{vid} ({priv}, API)"
     QUEUE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    last.write_text(f"{datetime.datetime.now().timestamp():.0f}\n")
     print(f"Uploaded {slug}: https://youtube.com/shorts/{vid} ({priv})")
     with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as f:
         f.write(f"Uploaded **{meta['title']}**: https://youtube.com/shorts/{vid} ({priv})\n")

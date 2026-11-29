@@ -32,5 +32,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add how-it-evolved/ready/QUEUE.md
+          git add how-it-evolved/ready/QUEUE.md how-it-evolved/ready/LAST_UPLOAD
           git diff --cached --quiet || { git commit -m "Mark Short posted [skip ci]"; git push; }
