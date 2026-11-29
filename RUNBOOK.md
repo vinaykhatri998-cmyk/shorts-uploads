@@ -7,6 +7,9 @@ Each run makes ONE new Short and uploads it. Two runs a day.
 3. `cp -r pipeline work && cd work && ln -s /opt/kokoro/*.onnx /opt/kokoro/*.bin .`
 4. Write `story.json`: 10 to 13 beats, 45 to 55 s total, hook first ("X years ago..."), then
    the problem, each fix with real names/years, and today; last beat "Follow to see how everything evolved."
+   RULE (rajat, 2026-11-29): every stage must say WHY it was needed: what went wrong with the old
+   version, then the new invention, then what it fixed ("But X was heavy and spilled. So in 1886 ...").
+   Never just list "in 1860 this was made". Keep it under ~58 s (about 150 words).
    Facts must be correct; keep claims conservative. One "shot" per 1 or 2 beats.
 5. In `scenes.py`, replace the toilet `shot_*` functions with new low-poly shots for this topic
    (reuse helpers: box, cyl, ball, torus, prism, section, ground, camera, flowing, pop_in, key).
