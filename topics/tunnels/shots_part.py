@@ -193,7 +193,7 @@ def shot_shield():
 
 
 def shot_tbm():
-    m1 = MARKS[1]
+    m1 = MARKS[1] if len(MARKS) > 1 else int(N * 0.55)
     blk = rock_block(top=6.0, H=30, W=50)
     ground(y0=-1.0, m=GRASS)
     R = 2.0
@@ -243,7 +243,7 @@ def shot_tbm():
 
 
 def shot_gotthard():
-    m1 = MARKS[1]
+    m1 = MARKS[1] if len(MARKS) > 1 else int(N * 0.55)
     blk = rock_block(top=0.0, H=40, W=120)
     ground(y0=-1.0, m=GRASS)
     for k, (x, r, h) in enumerate(((-24, 9, 11), (-10, 10, 14), (4, 11, 16), (18, 9, 12), (30, 8, 10))):
