@@ -8,7 +8,7 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] aircon | How Air Conditioning Evolved | handed to rajat 2026-11-28
 - [x] ships | How Ships Evolved | 2026-11-28 https://youtube.com/shorts/d-NoWKugT90 (public, API)
 - [x] bicycles | How Bicycles Evolved | 2026-11-28 https://youtube.com/shorts/Y6Q8bXp_Isg (public, API)
-- [ ] roads | How Roads Evolved
+- [x] roads | How Roads Evolved | 2026-11-29 https://youtube.com/shorts/SzDgtBYHjg8 (public, API)
 - [ ] batteries | How Batteries Evolved
 - [ ] fire | How Fire Starting Evolved
 - [ ] tunnels | How Tunnels Evolved
