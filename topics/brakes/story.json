@@ -1,0 +1,19 @@
+{
+ "title": "How Brakes Evolved",
+ "upload_title": "How Brakes Evolved 🛑 From Wooden Blocks to ABS #shorts #engineering",
+ "description": "Why did brakes keep changing? Wooden blocks wore out and couldn't stop anything fast, drum brakes overheated on long hills, and locked wheels made cars skid where you couldn't steer. Each problem led to the next fix: drum brakes, disc brakes, and ABS. Follow for more How It Evolved!\n\n#shorts #history #engineering #cars #howitevolved",
+ "tags": ["shorts", "history", "engineering", "brakes", "how it evolved", "cars", "ABS"],
+ "pronounce": {"1902": "nineteen oh two", "1950s": "nineteen fifties", "1978": "nineteen seventy-eight", "ABS": "A B S", "Renault": "Renoh"},
+ "fps": 30,
+ "beats": [
+  {"shot": "wagon", "text": "For centuries, stopping a heavy wagon came down to one wooden block.", "hl": ["stopping", "wooden"]},
+  {"shot": "wagon", "text": "Here's how brakes evolved, and why.", "hl": ["why"]},
+  {"shot": "wagon", "text": "A lever pressed the block against the wheel. But wood wore away fast, and it couldn't stop anything heavy at speed.", "hl": ["lever", "speed"]},
+  {"shot": "drum", "text": "So in 1902, Louis Renault put the brake inside the wheel: shoes pushing out against a metal drum, safe from mud and rain.", "hl": ["drum", "mud"]},
+  {"shot": "drum", "text": "But a closed drum traps heat. On long hills it got so hot the brakes faded away.", "hl": ["heat", "faded"]},
+  {"shot": "disc", "text": "Disc brakes fixed that: pads squeeze an open spinning disc that cools in the air. Race cars proved them in the 1950s.", "hl": ["disc", "cools"]},
+  {"shot": "abs", "text": "But brake hard and the wheels lock, and the car skids where you can't steer.", "hl": ["lock", "skids"]},
+  {"shot": "abs", "text": "So in 1978, ABS started pumping the brakes many times a second, so you can stop and steer at once.", "hl": ["ABS", "steer"]},
+  {"shot": "abs", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
