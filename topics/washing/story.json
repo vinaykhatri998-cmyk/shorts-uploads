@@ -1,0 +1,19 @@
+{
+ "title": "How Washing Clothes Evolved",
+ "upload_title": "How Washing Clothes Evolved 🧺 From River Rocks to Front Loaders #shorts #engineering",
+ "description": "Why did washing clothes keep changing? Beating clothes on river rocks was back-breaking and tore the cloth, washboards still wore out your hands, wringing heavy sheets was the worst job, and early wringers caught fingers. Each problem led to the next fix, up to today's water-saving front loaders. Follow for more How It Evolved!\n\n#shorts #history #engineering #laundry #howitevolved",
+ "tags": ["shorts", "history", "engineering", "washing machine", "how it evolved", "laundry", "washboard"],
+ "pronounce": {"1800s": "eighteen hundreds", "1908": "nineteen oh eight"},
+ "fps": 30,
+ "beats": [
+  {"shot": "river", "text": "For thousands of years, washing clothes meant a whole day at the river.", "hl": ["day", "river"]},
+  {"shot": "river", "text": "Here's how washing clothes evolved, and why.", "hl": ["why"]},
+  {"shot": "river", "text": "People beat their clothes on rocks to knock the dirt out. But it was back-breaking, and the rocks tore the cloth.", "hl": ["rocks", "tore"]},
+  {"shot": "washboard", "text": "So in the 1800s, the washboard let you scrub at home in a tub, on ridges instead of rocks. But your hands still did all the work.", "hl": ["washboard", "hands"]},
+  {"shot": "wringer", "text": "Wringing out heavy wet sheets was the worst part, so hand-cranked wringers squeezed the water out between two rollers.", "hl": ["heavy", "rollers"]},
+  {"shot": "machine", "text": "Then came the motor. Around 1908, electric washing machines started doing the scrubbing for you.", "hl": ["motor", "electric"]},
+  {"shot": "machine", "text": "But their open wringers could catch fingers, so washers switched to a fast-spinning drum to dry the clothes.", "hl": ["fingers", "spinning"]},
+  {"shot": "frontload", "text": "Today, front loaders tumble your clothes clean with a fraction of the water, while you sleep.", "hl": ["water", "sleep"]},
+  {"shot": "frontload", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
