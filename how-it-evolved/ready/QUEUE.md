@@ -13,5 +13,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] fire | How Fire Starting Evolved | 2026-11-30 https://youtube.com/shorts/eyq5swAZf3s (public, API)
 - [x] tunnels | How Tunnels Evolved | 2026-11-30 https://youtube.com/shorts/ImwZxRvOpDY (public, API)
 - [x] washing | How Washing Clothes Evolved | 2026-12-01 https://youtube.com/shorts/fzxV79eAlb4 (public, API)
-- [ ] brakes | How Brakes Evolved
+- [x] brakes | How Brakes Evolved | 2026-12-01 https://youtube.com/shorts/9eKpUrYYc2o (public, API)
 - [ ] windows | How Windows Evolved
