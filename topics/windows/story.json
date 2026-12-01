@@ -1,0 +1,18 @@
+{
+ "title": "How Windows Evolved",
+ "upload_title": "How Windows Evolved 🪟 From Holes in the Wall to Double Glazing #shorts #engineering",
+ "description": "Why did windows keep changing? Open holes let in rain and cold, shutters made rooms dark, paper tore and couldn't be seen through, early glass came only in small wavy panes, and a single pane leaks heat. Each problem led to the next fix, up to float glass and double glazing. Follow for more How It Evolved!\n\n#shorts #history #engineering #windows #howitevolved",
+ "tags": ["shorts", "history", "engineering", "windows", "how it evolved", "glass", "float glass"],
+ "pronounce": {"1959": "nineteen fifty-nine", "Pilkington": "Pilking-ton"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hole", "text": "Long ago, a window was just a hole in the wall, and it let in rain, wind and cold.", "hl": ["hole", "cold"]},
+  {"shot": "hole", "text": "Here's how windows evolved, and why.", "hl": ["why"]},
+  {"shot": "hole", "text": "People closed it with wooden shutters. But shut them, and the room went dark.", "hl": ["shutters", "dark"]},
+  {"shot": "paper", "text": "So people stretched thin paper or oiled cloth across the opening. Light got in, and wind stayed out. But it tore easily, and you couldn't see through it.", "hl": ["paper", "see"]},
+  {"shot": "crown", "text": "Glass fixed that. Glassmakers spun hot glass into a flat disc. But the pieces were small and wavy, so windows became a grid of little panes.", "hl": ["spun", "small"]},
+  {"shot": "float", "text": "In 1959, Alastair Pilkington floated molten glass on a bath of liquid tin, making huge, perfectly flat sheets, cheaply.", "hl": ["tin", "flat"]},
+  {"shot": "double", "text": "But a single sheet of glass leaks heat. So today's windows use two panes with a sealed gap between them, keeping homes warm.", "hl": ["heat", "two"]},
+  {"shot": "double", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
