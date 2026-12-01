@@ -1,0 +1,18 @@
+{
+ "title": "How Water Pipes Evolved",
+ "upload_title": "How Water Pipes Evolved 🚰 From Clay to Plastic #shorts #engineering",
+ "description": "Why did water pipes keep changing? Clay pipes cracked and leaked, lead pipes slowly poisoned the water, cast iron rusted from the inside, and copper was costly and hard to fit. Each problem led to the next fix, up to today's plastic pipes. Follow for more How It Evolved!\n\n#shorts #history #engineering #plumbing #howitevolved",
+ "tags": ["shorts", "history", "engineering", "plumbing", "how it evolved", "pipes", "water"],
+ "pronounce": {"1800s": "eighteen hundreds", "PEX": "pex", "PVC": "P V C"},
+ "fps": 30,
+ "beats": [
+  {"shot": "clay", "text": "Getting water into a city has always meant one thing: pipes.", "hl": ["water", "pipes"]},
+  {"shot": "clay", "text": "Here's how water pipes evolved, and why.", "hl": ["why"]},
+  {"shot": "clay", "text": "Over four thousand years ago, people joined baked clay pipes end to end. But clay cracked easily, and the joints leaked.", "hl": ["clay", "cracked"]},
+  {"shot": "lead", "text": "So the Romans used lead, soft enough to bend and seal. But lead slowly seeped into the water, and it's poisonous.", "hl": ["lead", "poisonous"]},
+  {"shot": "iron", "text": "In the 1800s, cities laid cast iron pipes, strong enough for high pressure. But iron rusts, and the rust slowly choked the pipes from the inside.", "hl": ["iron", "rust"]},
+  {"shot": "copper", "text": "Copper doesn't rust, so it became the home favourite. But it's expensive, and every joint had to be soldered with a flame.", "hl": ["copper", "flame"]},
+  {"shot": "plastic", "text": "Today, most new pipes are plastic. They never rust, they're cheap, and they bend around corners in one piece.", "hl": ["plastic", "rust"]},
+  {"shot": "plastic", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
