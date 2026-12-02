@@ -1,0 +1,18 @@
+{
+ "title": "How Doors Evolved",
+ "upload_title": "How Doors Evolved 🚪 From Open Holes to Automatic Doors #shorts #engineering",
+ "description": "Why did doors keep changing? Open doorways let in wind and animals, hide curtains couldn't keep anyone out, swinging doors let cold air rush into busy buildings, and pushing them with full hands was hard. Each problem led to the next fix, up to doors that open by themselves. Follow for more How It Evolved!\n\n#shorts #history #engineering #doors #howitevolved",
+ "tags": ["shorts", "history", "engineering", "doors", "how it evolved", "inventions", "revolving door"],
+ "pronounce": {"1888": "eighteen eighty-eight", "1954": "nineteen fifty-four"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hole", "text": "You walk through dozens of doors every day. But they weren't always this smart.", "hl": ["doors", "smart"]},
+  {"shot": "hole", "text": "Here's how doors evolved, and why.", "hl": ["why"]},
+  {"shot": "hole", "text": "Early homes had just an open hole. But wind, rain, and animals came straight in.", "hl": ["hole", "animals"]},
+  {"shot": "curtain", "text": "So people hung animal hides and reed mats over the gap. That blocked the wind, but anyone could just push past.", "hl": ["hides", "push"]},
+  {"shot": "wood", "text": "So builders made solid wooden doors that swung on pivots and hinges, with heavy bars and locks. Now a home could be shut tight.", "hl": ["wooden", "locks"]},
+  {"shot": "revolving", "text": "But in busy city buildings, every time a door swung open, cold wind and dust rushed in. In 1888, the revolving door fixed that, because it is never fully open.", "hl": ["wind", "revolving"]},
+  {"shot": "sliding", "text": "Still, pushing heavy doors with full hands was hard. In 1954, automatic sliding doors appeared, opening by themselves as you walked up.", "hl": ["hands", "automatic"]},
+  {"shot": "sliding", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
