@@ -1,8 +1,8 @@
 name: Upload next Short to YouTube
 
 on:
-  schedule:
-    - cron: "53 2,10 * * *"   # 8:23 AM and 4:23 PM IST
+  # Started at 8:23 AM and 4:23 PM IST by the Claude scheduled task (GitHub's own
+  # cron was removed: it skipped slots or fired hours late, e.g. 1:28 AM IST).
   workflow_dispatch:
 
 permissions:
