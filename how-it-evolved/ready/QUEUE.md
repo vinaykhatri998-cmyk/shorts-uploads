@@ -16,4 +16,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] brakes | How Brakes Evolved | 2026-12-01 https://youtube.com/shorts/9eKpUrYYc2o (public, API)
 - [x] windows | How Windows Evolved | 2026-12-01 https://youtube.com/shorts/9X4UG4tNQyA (public, API)
 - [x] pipes | How Water Pipes Evolved | 2026-12-02 https://youtube.com/shorts/e7fspnGzlyY (public, API)
-- [ ] cranes | How Cranes Evolved
+- [x] cranes | How Cranes Evolved | 2026-12-02 https://youtube.com/shorts/TYCjcFblk54 (public, API)
