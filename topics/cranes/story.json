@@ -1,0 +1,18 @@
+{
+ "title": "How Cranes Evolved",
+ "upload_title": "How Cranes Evolved 🏗️ From Ramps to Tower Cranes #shorts #engineering",
+ "description": "Why did cranes keep changing? Dragging stones up ramps took thousands of workers, levers could only lift a little, people-powered treadwheels were slow and stopped at the height of their mast, and steam cranes couldn't reach the top of skyscrapers. Each problem led to the next fix, up to tower cranes that climb with the building. Follow for more How It Evolved!\n\n#shorts #history #engineering #construction #howitevolved",
+ "tags": ["shorts", "history", "engineering", "cranes", "how it evolved", "construction", "tower crane"],
+ "pronounce": {"1800s": "eighteen hundreds"},
+ "fps": 30,
+ "beats": [
+  {"shot": "ramp", "text": "Every tall building has one problem: getting heavy things up high.", "hl": ["heavy", "high"]},
+  {"shot": "ramp", "text": "Here's how cranes evolved, and why.", "hl": ["why"]},
+  {"shot": "ramp", "text": "Early builders dragged giant stones up long ramps. But that took thousands of workers, and the ramp had to grow with the building.", "hl": ["ramps", "thousands"]},
+  {"shot": "shaduf", "text": "Levers helped. A long pole with a counterweight could swing a load up. But only a light one, and only a little way.", "hl": ["counterweight", "light"]},
+  {"shot": "treadwheel", "text": "So the Romans built treadwheel cranes. People walked inside a giant wheel, winding a rope through pulleys. Now a few workers could lift tons.", "hl": ["treadwheel", "tons"]},
+  {"shot": "steam", "text": "But human legs are slow. In the 1800s, steam engines took over, lifting faster and heavier.", "hl": ["slow", "steam"]},
+  {"shot": "tower", "text": "Then skyscrapers grew too tall for any crane on the ground. So today's tower cranes climb with the building, adding new sections as it rises.", "hl": ["tall", "climb"]},
+  {"shot": "tower", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
