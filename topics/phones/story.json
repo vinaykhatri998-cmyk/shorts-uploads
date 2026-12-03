@@ -1,0 +1,18 @@
+{
+ "title": "How Phones Evolved",
+ "upload_title": "How Phones Evolved 📱 From Messengers to Smartphones #shorts #technology",
+ "description": "Why did phones keep changing? Messengers took weeks, the telegraph needed trained operators and carried no voice, early telephones were stuck to the wall, and the first mobiles were bricks that could only call. Each problem led to the next fix, up to the smartphone in your hand. Follow for more How It Evolved!\n\n#shorts #history #technology #phone #howitevolved",
+ "tags": ["shorts", "history", "technology", "phone", "how it evolved", "telephone", "smartphone"],
+ "pronounce": {"1840s": "eighteen forties", "1876": "eighteen seventy-six", "1973": "nineteen seventy-three"},
+ "fps": 30,
+ "beats": [
+  {"shot": "rider", "text": "You can talk to anyone on Earth in seconds. That used to take weeks.", "hl": ["seconds", "weeks"]},
+  {"shot": "rider", "text": "Here's how phones evolved, and why.", "hl": ["why"]},
+  {"shot": "rider", "text": "Messages were carried by runners and riders on horseback. But news could take days or weeks to arrive.", "hl": ["riders", "weeks"]},
+  {"shot": "telegraph", "text": "In the 1840s, the telegraph sent electric pulses down a wire, crossing a country in minutes. But only trained operators could tap out the code, and you couldn't hear a voice.", "hl": ["telegraph", "voice"]},
+  {"shot": "wallphone", "text": "In 1876, the telephone carried real voices over wires. But every phone was stuck to a wall by a cord.", "hl": ["voices", "wall"]},
+  {"shot": "brick", "text": "In 1973, the first handheld mobile call cut the cord. But early mobiles were heavy bricks that could only make calls.", "hl": ["mobile", "bricks"]},
+  {"shot": "smart", "text": "So smartphones packed calls, internet, a camera and maps into one screen in your pocket.", "hl": ["smartphones", "pocket"]},
+  {"shot": "smart", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
