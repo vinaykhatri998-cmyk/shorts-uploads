@@ -18,3 +18,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] pipes | How Water Pipes Evolved | 2026-12-02 https://youtube.com/shorts/e7fspnGzlyY (public, API)
 - [x] cranes | How Cranes Evolved | 2026-12-02 https://youtube.com/shorts/TYCjcFblk54 (public, API)
 - [x] doors | How Doors Evolved | 2026-12-03 https://youtube.com/shorts/oI3h8PoJFEc (public, API)
+- [ ] cameras | How Cameras Evolved

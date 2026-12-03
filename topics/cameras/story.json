@@ -1,0 +1,18 @@
+{
+ "title": "How Cameras Evolved",
+ "upload_title": "How Cameras Evolved 📷 From Dark Rooms to Phones #shorts #technology",
+ "description": "Why did cameras keep changing? Early images vanished the moment the light changed, the first photos needed long exposures, film meant waiting days to see your shots, and you still had to carry a camera. Each problem led to the next fix, up to the camera in your pocket. Follow for more How It Evolved!\n\n#shorts #history #technology #camera #howitevolved",
+ "tags": ["shorts", "history", "technology", "camera", "how it evolved", "photography", "inventions"],
+ "pronounce": {"1839": "eighteen thirty-nine", "1888": "eighteen eighty-eight"},
+ "fps": 30,
+ "beats": [
+  {"shot": "obscura", "text": "Today you snap a photo in a second. For most of history, that was impossible.", "hl": ["second", "impossible"]},
+  {"shot": "obscura", "text": "Here's how cameras evolved, and why.", "hl": ["why"]},
+  {"shot": "obscura", "text": "A tiny hole in a dark room could project the outside world onto a wall, upside down. But the picture vanished, so artists had to trace it by hand.", "hl": ["hole", "trace"]},
+  {"shot": "plate", "text": "In 1839, chemicals on a silver plate finally captured the image for good. But people had to sit perfectly still, and every picture was one of a kind.", "hl": ["silver", "still"]},
+  {"shot": "film", "text": "In 1888, roll film put a hundred photos in a small box anyone could carry. But you waited days for the film to be developed.", "hl": ["film", "days"]},
+  {"shot": "digital", "text": "Digital cameras fixed that, showing every photo instantly on a screen. But it was still one more gadget to carry.", "hl": ["instantly", "carry"]},
+  {"shot": "phone", "text": "So cameras moved into phones, and now nearly everyone has one in their pocket.", "hl": ["phones", "pocket"]},
+  {"shot": "phone", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
