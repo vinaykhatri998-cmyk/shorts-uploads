@@ -1,0 +1,18 @@
+{
+ "title": "How Shoes Evolved",
+ "upload_title": "How Shoes Evolved 👟 From Bare Feet to Running Shoes #shorts #history",
+ "description": "Why did shoes keep changing? Bare feet got cut and burned, sandals left toes in the cold and mud, leather soles slipped and soaked through, and hard soles jarred every step. Each problem led to the next fix, up to cushioned running shoes. Follow for more How It Evolved!\n\n#shorts #history #engineering #shoes #howitevolved",
+ "tags": ["shorts", "history", "shoes", "how it evolved", "sneakers", "inventions", "engineering"],
+ "pronounce": {"1800s": "eighteen hundreds"},
+ "fps": 30,
+ "beats": [
+  {"shot": "bare", "text": "Every part of your shoe exists because of a problem.", "hl": ["problem"]},
+  {"shot": "bare", "text": "Here's how shoes evolved, and why.", "hl": ["why"]},
+  {"shot": "bare", "text": "For most of history, people walked barefoot. But sharp rocks, hot sand and frozen ground cut and burned their feet.", "hl": ["barefoot", "rocks"]},
+  {"shot": "sandal", "text": "So thousands of years ago, people tied soles of woven plants and leather under their feet. Sandals! But toes were still open to cold and mud.", "hl": ["Sandals", "cold"]},
+  {"shot": "boot", "text": "So shoemakers wrapped the whole foot in leather. Warm and covered. But leather soles slipped on wet ground and soaked through.", "hl": ["leather", "slipped"]},
+  {"shot": "rubber", "text": "In the 1800s, toughened rubber gave shoes soles that gripped and kept water out.", "hl": ["rubber", "gripped"]},
+  {"shot": "foam", "text": "But hard soles jarred every running step. So modern running shoes added soft foam that absorbs each impact.", "hl": ["foam", "impact"]},
+  {"shot": "foam", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

@@ -20,3 +20,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] doors | How Doors Evolved | 2026-12-03 https://youtube.com/shorts/oI3h8PoJFEc (public, API)
 - [x] cameras | How Cameras Evolved | 2026-12-03 https://youtube.com/shorts/FJfAgSyf2h8 (public, API)
 - [x] phones | How Phones Evolved | 2026-12-04 https://youtube.com/shorts/A0kXtYbK2KQ (public, API)
+- [ ] shoes | How Shoes Evolved
