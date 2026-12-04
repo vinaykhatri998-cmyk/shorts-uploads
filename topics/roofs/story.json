@@ -1,0 +1,17 @@
+{
+ "title": "How Roofs Evolved",
+ "upload_title": "How Roofs Evolved 🏠 From Straw to Solar #shorts #engineering",
+ "description": "Why did roofs keep changing? Thatch rotted, leaked and burned, clay tiles were heavy and cracked, cheap shingles just soaked up the sun, and now solar roofs turn that sunlight into power. Each problem led to the next fix. Follow for more How It Evolved!\n\n#shorts #history #engineering #architecture #howitevolved",
+ "tags": ["shorts", "history", "engineering", "roof", "how it evolved", "architecture", "solar"],
+ "pronounce": {"1900s": "nineteen hundreds"},
+ "fps": 30,
+ "beats": [
+  {"shot": "thatch", "text": "The roof over your head has been reinvented again and again.", "hl": ["roof"]},
+  {"shot": "thatch", "text": "Here's how roofs evolved, and why.", "hl": ["why"]},
+  {"shot": "thatch", "text": "Early roofs were thick piles of straw and reeds. They kept off most rain, but they rotted, leaked, and one spark could set the whole house on fire.", "hl": ["straw", "fire"]},
+  {"shot": "tiles", "text": "So builders baked clay into tiles that couldn't burn. But tiles were so heavy they needed thick beams, and frost could crack them.", "hl": ["tiles", "heavy"]},
+  {"shot": "shingles", "text": "In the early 1900s, asphalt shingles arrived: light, cheap and quick to nail on. But a roof still just sat there, soaking up the sun.", "hl": ["shingles", "sun"]},
+  {"shot": "solar", "text": "So today, solar panels and solar tiles turn that sunlight into electricity for the house below.", "hl": ["solar", "electricity"]},
+  {"shot": "solar", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
