@@ -1,0 +1,18 @@
+{
+ "title": "How Ovens Evolved",
+ "upload_title": "How Ovens Evolved 🔥 From Campfires to Microwaves #shorts #history",
+ "description": "Why did ovens keep changing? Open fires burned food on the outside and left it raw inside, clay ovens were slow to heat, wood stoves filled homes with smoke and needed constant feeding, and even gas ovens took ages. Each problem led to the next fix, up to the microwave. Follow for more How It Evolved!\n\n#shorts #history #engineering #cooking #howitevolved",
+ "tags": ["shorts", "history", "cooking", "oven", "how it evolved", "microwave", "inventions"],
+ "pronounce": {"1800s": "eighteen hundreds", "1945": "nineteen forty-five"},
+ "fps": 30,
+ "beats": [
+  {"shot": "fire", "text": "Dinner in two minutes? For most of history, cooking took all day.", "hl": ["minutes", "day"]},
+  {"shot": "fire", "text": "Here's how ovens evolved, and why.", "hl": ["why"]},
+  {"shot": "fire", "text": "The first cooking was over an open fire. But flames burned the outside of food while the inside stayed raw.", "hl": ["fire", "raw"]},
+  {"shot": "clay", "text": "So people built clay and brick ovens that trapped heat all around the food, baking it evenly. But they took hours to heat up.", "hl": ["clay", "hours"]},
+  {"shot": "stove", "text": "In the 1800s, cast-iron stoves heated faster and sent smoke up a chimney. But someone had to keep feeding them wood or coal.", "hl": ["cast-iron", "coal"]},
+  {"shot": "gas", "text": "Gas and electric ovens fixed that, with a knob instead of a woodpile. But they still heated slowly from the outside in.", "hl": ["knob", "slowly"]},
+  {"shot": "micro", "text": "In 1945, an engineer noticed radar waves melted a candy bar in his pocket. That led to the microwave, which heats the food itself, in minutes.", "hl": ["radar", "microwave"]},
+  {"shot": "micro", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
