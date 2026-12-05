@@ -22,4 +22,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] phones | How Phones Evolved | 2026-12-04 https://youtube.com/shorts/A0kXtYbK2KQ (public, API)
 - [x] shoes | How Shoes Evolved | 2026-12-04 https://youtube.com/shorts/CUABzny5Zfk (public, API)
 - [x] roofs | How Roofs Evolved | 2026-12-05 https://youtube.com/shorts/1waXKf1G-_Y (public, API)
-- [ ] ovens | How Ovens Evolved
+- [x] ovens | How Ovens Evolved | 2026-12-05 https://youtube.com/shorts/PUgIlBIia9A (public, API)
