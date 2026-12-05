@@ -1,0 +1,18 @@
+{
+ "title": "How Traffic Lights Evolved",
+ "upload_title": "How Traffic Lights Evolved 🚦 From Hand Signals to Smart Lights #shorts #engineering",
+ "description": "Why did traffic lights keep changing? Police waving by hand got tired and hard to see, the first gas signal exploded, early electric lights still needed someone at the switch, and fixed timers made drivers wait at empty roads. Each problem led to the next fix, up to smart lights that sense traffic. Follow for more How It Evolved!\n\n#shorts #history #engineering #traffic #howitevolved",
+ "tags": ["shorts", "history", "engineering", "traffic light", "how it evolved", "roads", "inventions"],
+ "pronounce": {"1868": "eighteen sixty-eight", "1914": "nineteen fourteen", "1920s": "nineteen twenties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "police", "text": "Every day you stop at red and go at green. But who decided that?", "hl": ["red", "green"]},
+  {"shot": "police", "text": "Here's how traffic lights evolved, and why.", "hl": ["why"]},
+  {"shot": "police", "text": "Busy crossings were once controlled by a police officer waving their arms. But at night and in the rain, drivers couldn't see them, and crashes piled up.", "hl": ["arms", "crashes"]},
+  {"shot": "gas", "text": "In 1868, London tried a gas-lit signal. But weeks later the gas leaked and it exploded, injuring the officer running it.", "hl": ["gas", "exploded"]},
+  {"shot": "electric", "text": "So in 1914, electric red and green lights appeared. No flames. But someone still had to sit beside them and flip the switch.", "hl": ["electric", "switch"]},
+  {"shot": "timer", "text": "In the 1920s, automatic timers and the yellow light took over. But a fixed timer made cars wait at red even when the road was empty.", "hl": ["yellow", "empty"]},
+  {"shot": "smart", "text": "So today, sensors and cameras count the cars and change the lights to match the traffic.", "hl": ["sensors", "traffic"]},
+  {"shot": "smart", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
