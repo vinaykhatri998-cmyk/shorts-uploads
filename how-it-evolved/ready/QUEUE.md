@@ -24,4 +24,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] roofs | How Roofs Evolved | 2026-12-05 https://youtube.com/shorts/1waXKf1G-_Y (public, API)
 - [x] ovens | How Ovens Evolved | 2026-12-05 https://youtube.com/shorts/PUgIlBIia9A (public, API)
 - [x] traffic | How Traffic Lights Evolved | 2026-12-06 https://youtube.com/shorts/l1IafDH2_q0 (public, API)
-- [ ] umbrellas | How Umbrellas Evolved
+- [x] umbrellas | How Umbrellas Evolved | 2026-12-06 https://youtube.com/shorts/o2zusiDk1aM (public, API)
