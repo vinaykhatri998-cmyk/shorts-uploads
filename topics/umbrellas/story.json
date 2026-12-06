@@ -1,0 +1,18 @@
+{
+ "title": "How Umbrellas Evolved",
+ "upload_title": "How Umbrellas Evolved ☂️ From Leaves to Folding Umbrellas #shorts #history",
+ "description": "Why did umbrellas keep changing? Leaves tore and wilted, sunshades let rain soak through, waxed umbrellas were heavy wooden monsters, and big steel umbrellas were a pain to carry. Each problem led to the next fix, up to the folding umbrella in your bag. Follow for more How It Evolved!\n\n#shorts #history #inventions #umbrella #howitevolved",
+ "tags": ["shorts", "history", "umbrella", "how it evolved", "inventions", "rain", "engineering"],
+ "pronounce": {"1852": "eighteen fifty-two", "1920s": "nineteen twenties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "leaf", "text": "The umbrella looks simple. But it took thousands of years to get right.", "hl": ["umbrella", "thousands"]},
+  {"shot": "leaf", "text": "Here's how umbrellas evolved, and why.", "hl": ["why"]},
+  {"shot": "leaf", "text": "The first umbrellas were giant leaves. But they tore in the wind and wilted within days.", "hl": ["leaves", "tore"]},
+  {"shot": "parasol", "text": "Ancient China, Egypt and India made parasols of silk and paper on wooden frames. Great for shade, but rain soaked right through.", "hl": ["parasols", "soaked"]},
+  {"shot": "oiled", "text": "So people coated the canopy with oil and wax to make it waterproof. But with ribs of wood or whalebone, they were heavy and clumsy.", "hl": ["waterproof", "heavy"]},
+  {"shot": "steel", "text": "In 1852, Samuel Fox made umbrellas with light, strong steel ribs. But a long umbrella was still awkward to carry around.", "hl": ["steel", "awkward"]},
+  {"shot": "folding", "text": "So in the 1920s, folding umbrellas with telescoping frames shrank small enough to fit in a bag.", "hl": ["folding", "bag"]},
+  {"shot": "folding", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
