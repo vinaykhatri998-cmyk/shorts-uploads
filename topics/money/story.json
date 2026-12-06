@@ -1,0 +1,18 @@
+{
+ "title": "How Money Evolved",
+ "upload_title": "How Money Evolved 💰 From Barter to Tap-to-Pay #shorts #history",
+ "description": "Why did money keep changing? Barter only worked if both people wanted each other's stuff, shells and grain were hard to count and spoiled, heavy coins were a pain to carry, paper cash could be lost or stolen, and cards still needed swiping. Each problem led to the next fix, up to paying with a tap. Follow for more How It Evolved!\n\n#shorts #history #money #finance #howitevolved",
+ "tags": ["shorts", "history", "money", "how it evolved", "coins", "finance", "payments"],
+ "pronounce": {"1950": "nineteen fifty"},
+ "fps": 30,
+ "beats": [
+  {"shot": "barter", "text": "You tap your phone and you've paid. Money used to be a lot harder.", "hl": ["tap", "harder"]},
+  {"shot": "barter", "text": "Here's how money evolved, and why.", "hl": ["why"]},
+  {"shot": "barter", "text": "People first traded goods directly. A goat for some grain. But it only worked if the other person wanted exactly what you had.", "hl": ["traded", "exactly"]},
+  {"shot": "shells", "text": "So people agreed on shared tokens like shells and grain. But grain spoiled, and every shell was a different size.", "hl": ["shells", "spoiled"]},
+  {"shot": "coins", "text": "About 2,600 years ago, kingdoms stamped metal coins with a fixed weight and value. But big payments meant carrying heavy sacks of metal.", "hl": ["coins", "heavy"]},
+  {"shot": "paper", "text": "China started printing paper money, light enough to carry a fortune. But cash could be lost or stolen.", "hl": ["paper", "stolen"]},
+  {"shot": "tap", "text": "So in 1950, the first charge cards appeared. And today, cards and phones pay with a single tap.", "hl": ["cards", "tap"]},
+  {"shot": "tap", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

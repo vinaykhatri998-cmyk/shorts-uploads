@@ -25,3 +25,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] ovens | How Ovens Evolved | 2026-12-05 https://youtube.com/shorts/PUgIlBIia9A (public, API)
 - [x] traffic | How Traffic Lights Evolved | 2026-12-06 https://youtube.com/shorts/l1IafDH2_q0 (public, API)
 - [x] umbrellas | How Umbrellas Evolved | 2026-12-06 https://youtube.com/shorts/o2zusiDk1aM (public, API)
+- [ ] money | How Money Evolved
