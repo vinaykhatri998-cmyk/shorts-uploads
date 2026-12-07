@@ -1,0 +1,18 @@
+{
+ "title": "How Maps Evolved",
+ "upload_title": "How Maps Evolved 🗺️ From Clay Tablets to GPS #shorts #history",
+ "description": "Why did maps keep changing? Memory and word of mouth got travellers lost, hand-drawn maps were rare and full of errors, printed maps couldn't tell you where you were, and paper went out of date. Each problem led to the next fix, up to live GPS on your phone. Follow for more How It Evolved!\n\n#shorts #history #maps #gps #howitevolved",
+ "tags": ["shorts", "history", "maps", "how it evolved", "gps", "navigation", "geography"],
+ "pronounce": {"1400s": "fourteen hundreds", "1990s": "nineteen nineties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "lost", "text": "Today you never get lost. For most of history, getting lost was normal.", "hl": ["lost", "normal"]},
+  {"shot": "lost", "text": "Here's how maps evolved, and why.", "hl": ["why"]},
+  {"shot": "lost", "text": "Travellers once followed memory, stars and directions from strangers. But one wrong turn could mean days of wandering.", "hl": ["memory", "wrong"]},
+  {"shot": "clay", "text": "So people carved routes into clay and drew them on scrolls. But each map was copied by hand, so they were rare and full of mistakes.", "hl": ["scrolls", "mistakes"]},
+  {"shot": "printed", "text": "In the 1400s, printing presses made thousands of identical maps. But a paper map can't tell you where you are on it.", "hl": ["printing", "where"]},
+  {"shot": "gps", "text": "In the 1990s, GPS satellites let a small receiver find its exact position anywhere on Earth. But early units were pricey and maps went out of date.", "hl": ["satellites", "exact"]},
+  {"shot": "phone", "text": "So now, your phone shows a live map with your blue dot, traffic and the fastest route.", "hl": ["live", "route"]},
+  {"shot": "phone", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

@@ -26,3 +26,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] traffic | How Traffic Lights Evolved | 2026-12-06 https://youtube.com/shorts/l1IafDH2_q0 (public, API)
 - [x] umbrellas | How Umbrellas Evolved | 2026-12-06 https://youtube.com/shorts/o2zusiDk1aM (public, API)
 - [x] money | How Money Evolved | 2026-12-07 https://youtube.com/shorts/9D7E5dFNCxA (public, API)
+- [ ] maps | How Maps Evolved
