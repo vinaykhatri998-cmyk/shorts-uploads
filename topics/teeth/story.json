@@ -1,0 +1,18 @@
+{
+ "title": "How Toothbrushes Evolved",
+ "upload_title": "How Toothbrushes Evolved 🪥 From Chew Sticks to Electric Brushes #shorts #history",
+ "description": "Why did toothbrushes keep changing? Chew sticks barely reached between teeth, animal-hair bristles stayed wet and grew germs, and people still brushed too short and too hard. Each problem led to the next fix, up to electric brushes with timers. Follow for more How It Evolved!\n\n#shorts #history #health #toothbrush #howitevolved",
+ "tags": ["shorts", "history", "toothbrush", "how it evolved", "health", "inventions", "teeth"],
+ "pronounce": {"1498": "fourteen ninety-eight", "1938": "nineteen thirty-eight", "1950s": "nineteen fifties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "germs", "text": "Your mouth is full of bacteria. Cleaning it has always been a battle.", "hl": ["bacteria", "battle"]},
+  {"shot": "germs", "text": "Here's how toothbrushes evolved, and why.", "hl": ["why"]},
+  {"shot": "germs", "text": "Left alone, food and bacteria build up on teeth and eat holes in them. That meant pain, and teeth falling out.", "hl": ["holes", "pain"]},
+  {"shot": "stick", "text": "So people chewed twigs until the ends frayed into brushes. But a soft stick couldn't reach between teeth.", "hl": ["twigs", "reach"]},
+  {"shot": "bristle", "text": "In 1498, China recorded a brush with stiff hog bristles on a bone handle. But animal hair stayed damp and grew germs.", "hl": ["bristles", "germs"]},
+  {"shot": "nylon", "text": "In 1938, nylon bristles fixed that. They dried fast and stayed clean.", "hl": ["nylon", "clean"]},
+  {"shot": "electric", "text": "But most people still brushed too fast and too hard. So electric brushes do the scrubbing, with timers for two full minutes.", "hl": ["electric", "minutes"]},
+  {"shot": "electric", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
