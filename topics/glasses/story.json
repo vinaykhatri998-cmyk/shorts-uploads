@@ -1,0 +1,18 @@
+{
+ "title": "How Glasses Evolved",
+ "upload_title": "How Glasses Evolved 👓 From Reading Stones to Contact Lenses #shorts #history",
+ "description": "Why did glasses keep changing? Blurry eyes ended careers, reading stones had to be slid across every line, early spectacles pinched the nose and fell off, two pairs were needed for near and far, and heavy glass lenses shattered. Each problem led to the next fix, up to light lenses and contacts. Follow for more How It Evolved!\n\n#shorts #history #glasses #inventions #howitevolved",
+ "tags": ["shorts", "history", "glasses", "how it evolved", "eyes", "inventions", "vision"],
+ "pronounce": {"1280s": "twelve eighties", "1780s": "seventeen eighties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "blur", "text": "Billions of people need help to see clearly. Before glasses, they just lived with the blur.", "hl": ["blur"]},
+  {"shot": "blur", "text": "Here's how glasses evolved, and why.", "hl": ["why"]},
+  {"shot": "blur", "text": "As eyes aged, close-up text turned fuzzy. Scholars and craftsmen could lose their work halfway through life.", "hl": ["fuzzy", "work"]},
+  {"shot": "stone", "text": "So monks placed a polished dome of glass on the page to magnify the letters. But you had to slide it along every single line.", "hl": ["magnify", "slide"]},
+  {"shot": "rivet", "text": "In the 1280s, Italian craftsmen joined two lenses in a frame that perched on the nose. Hands free! But they pinched, and slipped off.", "hl": ["frame", "slipped"]},
+  {"shot": "temple", "text": "So arms were added that hook over the ears. And in the 1780s, bifocals put near and far lenses in one pair.", "hl": ["ears", "bifocals"]},
+  {"shot": "contact", "text": "But glass lenses were heavy and could shatter. So today's lenses are light plastic, and soft contacts sit right on the eye.", "hl": ["plastic", "contacts"]},
+  {"shot": "contact", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
