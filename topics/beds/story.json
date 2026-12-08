@@ -1,0 +1,18 @@
+{
+ "title": "How Beds Evolved",
+ "upload_title": "How Beds Evolved 🛏️ From Straw Piles to Memory Foam #shorts #history",
+ "description": "Why did beds keep changing? Sleeping on the ground meant cold, damp and crawling bugs, straw mattresses went lumpy and filled with pests, hard frames left people sore, and springs sagged and squeaked. Each problem led to the next fix, up to memory foam. Follow for more How It Evolved!\n\n#shorts #history #sleep #inventions #howitevolved",
+ "tags": ["shorts", "history", "bed", "how it evolved", "sleep", "mattress", "inventions"],
+ "pronounce": {"1870s": "eighteen seventies", "1960s": "nineteen sixties"},
+ "fps": 30,
+ "beats": [
+  {"shot": "ground", "text": "You spend a third of your life in bed. For most of history, that bed was terrible.", "hl": ["third", "terrible"]},
+  {"shot": "ground", "text": "Here's how beds evolved, and why.", "hl": ["why"]},
+  {"shot": "ground", "text": "Early people slept on the bare ground. But it was cold and damp, and insects crawled right in.", "hl": ["ground", "insects"]},
+  {"shot": "straw", "text": "So people piled up grass and straw, and later stuffed it into cloth sacks. Softer! But the straw went flat and lumpy, and filled with fleas.", "hl": ["straw", "fleas"]},
+  {"shot": "frame", "text": "So beds were raised up on wooden frames, away from the cold floor and the bugs. But a sack on hard planks still left people sore.", "hl": ["raised", "sore"]},
+  {"shot": "springs", "text": "In the 1870s, coil spring mattresses made beds bouncy and supportive. But over time the springs sagged and squeaked.", "hl": ["springs", "sagged"]},
+  {"shot": "foam", "text": "In the 1960s, memory foam was invented. It shapes itself to your body and springs back every morning.", "hl": ["foam", "shapes"]},
+  {"shot": "foam", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

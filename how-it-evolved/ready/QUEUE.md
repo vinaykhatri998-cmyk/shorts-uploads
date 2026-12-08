@@ -29,3 +29,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] maps | How Maps Evolved | 2026-12-07 https://youtube.com/shorts/lPNsI20lVy4 (public, API)
 - [x] teeth | How Toothbrushes Evolved | 2026-12-08 https://youtube.com/shorts/3F0tXMay58Y (public, API)
 - [x] glasses | How Glasses Evolved | 2026-12-08 https://youtube.com/shorts/XSEF03JL6JI (public, API)
+- [ ] beds | How Beds Evolved
