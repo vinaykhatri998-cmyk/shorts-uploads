@@ -1,0 +1,18 @@
+{
+ "title": "How Fans Evolved",
+ "upload_title": "How Fans Evolved 🌀 From Hand Fans to Bladeless Fans #shorts #history",
+ "description": "Why did fans keep changing? Hand fans tired your arm and cooled only you, rope-pulled punkahs needed someone pulling all day, desk fans only blew one way, and spinning blades were noisy and dangerous. Each problem led to the next fix, up to the bladeless fan. Follow for more How It Evolved!\n\n#shorts #history #engineering #fan #howitevolved",
+ "tags": ["shorts", "history", "engineering", "fan", "how it evolved", "cooling", "inventions"],
+ "pronounce": {"1882": "eighteen eighty-two", "2009": "two thousand nine"},
+ "fps": 30,
+ "beats": [
+  {"shot": "heat", "text": "On a hot day, a little breeze feels like magic. Making that breeze took centuries.", "hl": ["breeze", "centuries"]},
+  {"shot": "heat", "text": "Here's how fans evolved, and why.", "hl": ["why"]},
+  {"shot": "heat", "text": "People first waved leaves and woven hand fans. But your arm got tired fast, and it only cooled you.", "hl": ["hand", "tired"]},
+  {"shot": "punkah", "text": "So in India, big cloth punkahs hung from the ceiling and cooled a whole room. But someone had to pull the rope for hours.", "hl": ["punkahs", "rope"]},
+  {"shot": "desk", "text": "In 1882, Schuyler Wheeler built an electric fan. No more pulling! But a desk fan only blew one spot.", "hl": ["electric", "spot"]},
+  {"shot": "ceiling", "text": "So ceiling fans and oscillating fans spread the air around the whole room. But fast spinning blades were noisy, and dangerous for fingers.", "hl": ["ceiling", "fingers"]},
+  {"shot": "bladeless", "text": "In 2009, the bladeless fan hid its motor in the base and pushed air out of a smooth ring.", "hl": ["bladeless", "ring"]},
+  {"shot": "bladeless", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

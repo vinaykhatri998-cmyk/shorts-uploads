@@ -30,3 +30,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] teeth | How Toothbrushes Evolved | 2026-12-08 https://youtube.com/shorts/3F0tXMay58Y (public, API)
 - [x] glasses | How Glasses Evolved | 2026-12-08 https://youtube.com/shorts/XSEF03JL6JI (public, API)
 - [x] beds | How Beds Evolved | 2026-12-09 https://youtube.com/shorts/EsOHRJEMK28 (public, API)
+- [ ] fans | How Fans Evolved
