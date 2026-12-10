@@ -31,4 +31,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] glasses | How Glasses Evolved | 2026-12-08 https://youtube.com/shorts/XSEF03JL6JI (public, API)
 - [x] beds | How Beds Evolved | 2026-12-09 https://youtube.com/shorts/EsOHRJEMK28 (public, API)
 - [x] fans | How Fans Evolved | 2026-12-09 https://youtube.com/shorts/hGwLWxyrq-M (public, API)
-- [ ] pens | How Pens Evolved
+- [x] pens | How Pens Evolved | 2026-12-10 https://youtube.com/shorts/RHBv97v0T3A (public, API)
