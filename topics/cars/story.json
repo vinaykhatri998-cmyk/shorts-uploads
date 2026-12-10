@@ -1,0 +1,18 @@
+{
+ "title": "How Cars Evolved",
+ "upload_title": "How Cars Evolved 🚗 From Horse Carriages to Electric Cars #shorts #history",
+ "description": "Why did cars keep changing? Horses were slow and filled streets with manure, the first handmade cars only the rich could buy, cheap mass-produced cars made crashes deadly, and gasoline engines filled the air with smoke. Each problem led to the next fix, up to the electric car. Follow for more How It Evolved!\n\n#shorts #history #engineering #car #howitevolved",
+ "tags": ["shorts", "history", "engineering", "car", "how it evolved", "automobile", "electric car"],
+ "pronounce": {"1886": "eighteen eighty-six", "1913": "nineteen thirteen"},
+ "fps": 30,
+ "beats": [
+  {"shot": "carriage", "text": "Over a billion cars drive on Earth today. But for thousands of years, getting around meant horses.", "hl": ["billion", "horses"]},
+  {"shot": "carriage", "text": "Here's how cars evolved, and why.", "hl": ["why"]},
+  {"shot": "carriage", "text": "Horse carriages were slow, horses needed food and rest, and city streets filled up with manure.", "hl": ["slow", "manure"]},
+  {"shot": "benz", "text": "So in 1886, Karl Benz built a car with a gasoline engine that never got tired. But each one was handmade, so only the rich could buy one.", "hl": ["engine", "rich"]},
+  {"shot": "modelt", "text": "In 1913, Henry Ford's moving assembly line built cars fast and cheap. Millions could drive! But crashes became deadly.", "hl": ["assembly", "crashes"]},
+  {"shot": "safety", "text": "So cars got seatbelts, crumple zones and airbags. But burning gasoline still filled the air with smoke.", "hl": ["seatbelts", "smoke"]},
+  {"shot": "electric", "text": "Today, electric cars run on batteries, with no exhaust at all.", "hl": ["electric", "exhaust"]},
+  {"shot": "electric", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
