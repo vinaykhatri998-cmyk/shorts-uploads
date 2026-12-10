@@ -14,7 +14,7 @@ Format: problem, then a chain of fixes, then today. All told in voiceover; no PR
 - Elevators, Clocks, Air Conditioning, Ships, Bicycles, Roads, Batteries, Fire Starting, Tunnels
 
 ## Up next (pick the first unchecked, then mark it posted above)
-Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, Pipes, Washing, Batteries, Fire, Windows, Bicycles, Cranes, Tunnels, Doors, Cameras, Phones, Shoes, Roofs, Ovens, Traffic Lights, Umbrellas, Money, Maps, Toothbrushes, Glasses, Beds, Fans, Pens (Keys skipped: overlaps Locks).
+Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, Pipes, Washing, Batteries, Fire, Windows, Bicycles, Cranes, Tunnels, Doors, Cameras, Phones, Shoes, Roofs, Ovens, Traffic Lights, Umbrellas, Money, Maps, Toothbrushes, Glasses, Beds, Fans, Pens, Trains, plus earlier Fridges, Locks, Toilets, Light, Running Water, Bridges (Keys skipped: overlaps Locks).
 - How Cameras Evolved (camera obscura, daguerreotype, film roll, digital, phone)
 - How Phones Evolved (shouting/messengers, telegraph, Bell telephone, mobile, smartphone)
 - How Shoes Evolved (bare feet, sandals, leather boots, rubber soles, running shoes)
@@ -47,3 +47,11 @@ Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, 
 - How Bicycles Evolved (draisine, penny-farthing, safety bicycle, gears, e-bike)
 - How Cranes Evolved (lever, Roman treadwheel crane, steam crane, tower crane)
 - How Tunnels Evolved (hand digging, Brunel's shield, dynamite, tunnel boring machine)
+- How Cars Evolved (horse carriage, 1886 Benz motorwagen, Model T assembly line, seatbelts and safety, electric cars)
+- How Airplanes Evolved (gliders, 1903 Wright Flyer, metal propeller planes, jet airliners, quieter efficient jets)
+- How Books Evolved (clay tablets, scrolls, hand-copied codex, printing press, e-readers)
+- How Wheels Evolved (log rollers, solid wooden wheel, spoked wheel, iron rim, air-filled rubber tire)
+- How Paper Evolved (clay and stone, papyrus, parchment, Chinese rag paper, wood-pulp paper)
+- How Mail Evolved (runners, horse relays, postage stamps 1840, airmail, email)
+- How Helmets Evolved (leather caps, bronze helmets, steel helmets, foam bike helmets)
+- How Soap Evolved (ash and fat, olive oil bars, factory soap, liquid soap)
