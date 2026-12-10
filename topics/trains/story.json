@@ -1,0 +1,18 @@
+{
+ "title": "How Trains Evolved",
+ "upload_title": "How Trains Evolved 🚄 From Horse Wagons to Bullet Trains #shorts #history",
+ "description": "Why did trains keep changing? Horses tired out and pulled only a few wagons, steam engines were smoky and needed constant coal and water, diesels were noisy and full of fumes, and ordinary tracks were too curvy for real speed. Each problem led to the next fix, up to the bullet train. Follow for more How It Evolved!\n\n#shorts #history #engineering #train #howitevolved",
+ "tags": ["shorts", "history", "engineering", "train", "how it evolved", "railway", "bullet train"],
+ "pronounce": {"1825": "eighteen twenty-five", "1964": "nineteen sixty-four", "300": "three hundred"},
+ "fps": 30,
+ "beats": [
+  {"shot": "intro", "text": "This train carries a thousand people at 300 kilometers an hour. It all started with a horse.", "hl": ["thousand", "horse"]},
+  {"shot": "intro", "text": "Here's how trains evolved, and why.", "hl": ["why"]},
+  {"shot": "horse", "text": "Miners put wagons on rails so horses could pull them more easily. But a horse got tired, and could only pull a few wagons.", "hl": ["rails", "tired"]},
+  {"shot": "steam", "text": "So in 1825, steam locomotives pulled long trains and never got tired. But they were smoky, and kept stopping for coal and water.", "hl": ["steam", "smoky"]},
+  {"shot": "diesel", "text": "Diesel engines fixed that. One tank of fuel went much farther. But they were loud, and filled cities and tunnels with fumes.", "hl": ["Diesel", "fumes"]},
+  {"shot": "electric", "text": "So electric trains took power from overhead wires. Clean and quiet! But old curvy tracks still kept them slow.", "hl": ["electric", "curvy"]},
+  {"shot": "bullet", "text": "In 1964, Japan built straight new tracks just for its bullet train, with a pointed nose to cut through the air.", "hl": ["bullet", "nose"]},
+  {"shot": "bullet", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
