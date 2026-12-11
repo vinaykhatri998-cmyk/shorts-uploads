@@ -34,4 +34,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] pens | How Pens Evolved | 2026-12-10 https://youtube.com/shorts/RHBv97v0T3A (public, API)
 - [x] trains | How Trains Evolved | 2026-12-10 https://youtube.com/shorts/_TiZcZ0foqs (public, API)
 - [x] cars | How Cars Evolved | 2026-12-11 https://youtube.com/shorts/Z2JQqypdsgE (public, API)
-- [ ] planes | How Airplanes Evolved
+- [x] planes | How Airplanes Evolved | 2026-12-11 https://youtube.com/shorts/csnBuel30l8 (public, API)
