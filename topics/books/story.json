@@ -1,0 +1,18 @@
+{
+ "title": "How Books Evolved",
+ "upload_title": "How Books Evolved 📚 From Clay Tablets to E-Readers #shorts #history",
+ "description": "Why did books keep changing? Clay tablets were heavy and cracked, scrolls had to be unrolled to find one line, hand-copied books took months, and printed books were still heavy to carry. Each problem led to the next fix, up to the e-reader. Follow for more How It Evolved!\n\n#shorts #history #inventions #books #howitevolved",
+ "tags": ["shorts", "history", "inventions", "books", "how it evolved", "printing press", "reading"],
+ "pronounce": {"1450": "fourteen fifty"},
+ "fps": 30,
+ "beats": [
+  {"shot": "tablet", "text": "You can carry a thousand books in your pocket. The first books were as heavy as bricks.", "hl": ["thousand", "bricks"]},
+  {"shot": "tablet", "text": "Here's how books evolved, and why.", "hl": ["why"]},
+  {"shot": "tablet", "text": "Five thousand years ago, people pressed words into clay tablets. But they were heavy, and they cracked when dropped.", "hl": ["clay", "cracked"]},
+  {"shot": "scroll", "text": "So Egyptians wrote on light papyrus scrolls. But to find one line, you had to unroll the whole thing.", "hl": ["scrolls", "unroll"]},
+  {"shot": "codex", "text": "So pages were stacked and sewn into a book you could flip open anywhere. But every copy was written by hand, and took months.", "hl": ["pages", "hand"]},
+  {"shot": "press", "text": "In 1450, Gutenberg's printing press stamped whole pages with metal letters. Books became cheap! But a shelf of them was still heavy.", "hl": ["printing", "heavy"]},
+  {"shot": "ebook", "text": "Today, one thin e-reader holds thousands of books.", "hl": ["thousands"]},
+  {"shot": "ebook", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
