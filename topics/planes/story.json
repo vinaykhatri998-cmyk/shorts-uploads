@@ -1,0 +1,18 @@
+{
+ "title": "How Airplanes Evolved",
+ "upload_title": "How Airplanes Evolved ✈️ From Gliders to Jets #shorts #history",
+ "description": "Why did airplanes keep changing? Gliders had no engine and could only drift down, the first wood-and-cloth planes were fragile and slow, propeller planes couldn't climb above the storms, and early jets were loud and thirsty. Each problem led to the next fix, up to today's efficient jets. Follow for more How It Evolved!\n\n#shorts #history #engineering #airplane #howitevolved",
+ "tags": ["shorts", "history", "engineering", "airplane", "how it evolved", "aviation", "jet"],
+ "pronounce": {"1890s": "eighteen nineties", "1903": "nineteen oh three", "1952": "nineteen fifty-two"},
+ "fps": 30,
+ "beats": [
+  {"shot": "glider", "text": "Right now, about a million people are flying through the sky. For most of history, that was impossible.", "hl": ["million", "impossible"]},
+  {"shot": "glider", "text": "Here's how airplanes evolved, and why.", "hl": ["why"]},
+  {"shot": "glider", "text": "In the 1890s, brave inventors jumped off hills with gliders. But a glider had no engine, so it could only drift down.", "hl": ["gliders", "down"]},
+  {"shot": "wright", "text": "So in 1903, the Wright brothers added an engine and propellers, and flew for twelve seconds. But their wood and cloth plane was fragile and slow.", "hl": ["engine", "fragile"]},
+  {"shot": "metal", "text": "So planes were built from strong metal, with powerful propellers. But they flew low, right through bumpy storms.", "hl": ["metal", "storms"]},
+  {"shot": "jet", "text": "In 1952, jet airliners flew high above the weather, twice as fast. But early jets were loud, and burned huge amounts of fuel.", "hl": ["jet", "fuel"]},
+  {"shot": "today", "text": "So today's jets use giant fans and light bodies, burning far less fuel for every passenger.", "hl": ["fans", "less"]},
+  {"shot": "today", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
