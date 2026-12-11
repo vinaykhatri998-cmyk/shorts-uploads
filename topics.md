@@ -14,7 +14,7 @@ Format: problem, then a chain of fixes, then today. All told in voiceover; no PR
 - Elevators, Clocks, Air Conditioning, Ships, Bicycles, Roads, Batteries, Fire Starting, Tunnels
 
 ## Up next (pick the first unchecked, then mark it posted above)
-Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, Pipes, Washing, Batteries, Fire, Windows, Bicycles, Cranes, Tunnels, Doors, Cameras, Phones, Shoes, Roofs, Ovens, Traffic Lights, Umbrellas, Money, Maps, Toothbrushes, Glasses, Beds, Fans, Pens, Trains, Cars, Airplanes, plus earlier Fridges, Locks, Toilets, Light, Running Water, Bridges (Keys skipped: overlaps Locks).
+Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, Pipes, Washing, Batteries, Fire, Windows, Bicycles, Cranes, Tunnels, Doors, Cameras, Phones, Shoes, Roofs, Ovens, Traffic Lights, Umbrellas, Money, Maps, Toothbrushes, Glasses, Beds, Fans, Pens, Trains, Cars, Airplanes, Books, plus earlier Fridges, Locks, Toilets, Light, Running Water, Bridges (Keys skipped: overlaps Locks).
 - How Cameras Evolved (camera obscura, daguerreotype, film roll, digital, phone)
 - How Phones Evolved (shouting/messengers, telegraph, Bell telephone, mobile, smartphone)
 - How Shoes Evolved (bare feet, sandals, leather boots, rubber soles, running shoes)
