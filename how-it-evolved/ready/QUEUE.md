@@ -37,3 +37,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] planes | How Airplanes Evolved | 2026-12-11 https://youtube.com/shorts/csnBuel30l8 (public, API)
 - [x] books | How Books Evolved | 2026-12-12 https://youtube.com/shorts/PidE50f17a4 (public, API)
 - [x] wheels | How Wheels Evolved | 2026-12-12 https://youtube.com/shorts/pfacDvO1q2o (public, API)
+- [ ] mail | How Mail Evolved

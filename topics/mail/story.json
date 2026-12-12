@@ -1,0 +1,18 @@
+{
+ "title": "How Mail Evolved",
+ "upload_title": "How Mail Evolved ✉️ From Runners to Email #shorts #history",
+ "description": "Why did mail keep changing? Runners got exhausted, horse relays cost a fortune, cheap stamped letters still took weeks to cross the ocean, and airmail still meant waiting for paper. Each problem led to the next fix, up to email. Follow for more How It Evolved!\n\n#shorts #history #inventions #mail #howitevolved",
+ "tags": ["shorts", "history", "inventions", "mail", "how it evolved", "post office", "email"],
+ "pronounce": {"1840": "eighteen forty"},
+ "fps": 30,
+ "beats": [
+  {"shot": "runner", "text": "You can send a message across the world in one second. It used to take months.", "hl": ["second", "months"]},
+  {"shot": "runner", "text": "Here's how mail evolved, and why.", "hl": ["why"]},
+  {"shot": "runner", "text": "Kings sent runners to carry messages on foot. But a runner could only go so far before getting exhausted.", "hl": ["runners", "exhausted"]},
+  {"shot": "relay", "text": "So empires built horse relays, with a fresh horse waiting at every station. Much faster! But sending a letter cost a fortune.", "hl": ["relays", "fortune"]},
+  {"shot": "stamp", "text": "In 1840, Britain's Penny Black stamp made letters cheap for everyone. But crossing an ocean by ship still took weeks.", "hl": ["stamp", "weeks"]},
+  {"shot": "airmail", "text": "So airplanes started carrying mail, crossing oceans in days. But you still had to wait for paper to arrive.", "hl": ["airplanes", "days"]},
+  {"shot": "email", "text": "Today, email reaches anywhere in the world in about one second.", "hl": ["email", "second"]},
+  {"shot": "email", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
