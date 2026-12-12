@@ -1,0 +1,18 @@
+{
+ "title": "How Wheels Evolved",
+ "upload_title": "How Wheels Evolved 🛞 From Log Rollers to Rubber Tires #shorts #history",
+ "description": "Why did wheels keep changing? Log rollers had to be carried from back to front, solid wooden wheels were heavy and slow, spoked rims wore out on rocky roads, and iron rims shook riders on every bump. Each problem led to the next fix, up to the air-filled tire. Follow for more How It Evolved!\n\n#shorts #history #inventions #wheel #howitevolved",
+ "tags": ["shorts", "history", "inventions", "wheel", "how it evolved", "tire", "engineering"],
+ "pronounce": {"5,500": "fifty-five hundred", "1888": "eighteen eighty-eight"},
+ "fps": 30,
+ "beats": [
+  {"shot": "rollers", "text": "Almost everything that moves on land rolls on wheels. But for most of history, there were none.", "hl": ["wheels", "none"]},
+  {"shot": "rollers", "text": "Here's how wheels evolved, and why.", "hl": ["why"]},
+  {"shot": "rollers", "text": "People first moved heavy stones on log rollers. But someone had to keep carrying the back log to the front.", "hl": ["rollers", "carrying"]},
+  {"shot": "solid", "text": "About 5,500 years ago, solid wooden wheels were fixed to an axle, so they rolled along by themselves. But they were heavy and slow.", "hl": ["axle", "heavy"]},
+  {"shot": "spoked", "text": "So spokes replaced the solid wood, making wheels light and fast. But wooden rims wore out quickly on rocky roads.", "hl": ["spokes", "rocky"]},
+  {"shot": "iron", "text": "So blacksmiths wrapped the rim in an iron band that lasted for years. But every bump shook riders to the bone.", "hl": ["iron", "bump"]},
+  {"shot": "tire", "text": "In 1888, John Dunlop made an air filled rubber tire that soaked up the bumps. Smooth at last!", "hl": ["air", "Smooth"]},
+  {"shot": "tire", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
