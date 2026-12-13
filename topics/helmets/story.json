@@ -1,0 +1,18 @@
+{
+ "title": "How Helmets Evolved",
+ "upload_title": "How Helmets Evolved ⛑️ From Leather Caps to Foam #shorts #history",
+ "description": "Why did helmets keep changing? Leather caps let blades straight through, bronze helmets were heavy and hot, steel shells passed the shock right to your head, and foam finally soaked up the hit. Each problem led to the next fix. Follow for more How It Evolved!\n\n#shorts #history #engineering #helmet #howitevolved",
+ "tags": ["shorts", "history", "engineering", "helmet", "how it evolved", "safety", "inventions"],
+ "pronounce": {"1975": "nineteen seventy-five"},
+ "fps": 30,
+ "beats": [
+  {"shot": "leather", "text": "A thin shell on your head can save your life. But helmets took thousands of years to get right.", "hl": ["life", "thousands"]},
+  {"shot": "leather", "text": "Here's how helmets evolved, and why.", "hl": ["why"]},
+  {"shot": "leather", "text": "Early soldiers wore caps of thick leather. But a sharp sword or arrow went right through.", "hl": ["leather", "through"]},
+  {"shot": "bronze", "text": "So ancient Greeks hammered helmets out of bronze. Swords bounced off! But they were heavy, and baking hot.", "hl": ["bronze", "heavy"]},
+  {"shot": "steel", "text": "In World War One, thin steel helmets were light enough for every soldier. But a hard shell passed the shock of a hit straight into the head.", "hl": ["steel", "shock"]},
+  {"shot": "foam", "text": "So in 1975, bike helmets added a layer of foam that crushes and soaks up the hit.", "hl": ["foam", "soaks"]},
+  {"shot": "today", "text": "Today, helmets protect riders, builders and athletes everywhere.", "hl": ["protect"]},
+  {"shot": "today", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}

@@ -38,3 +38,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] books | How Books Evolved | 2026-12-12 https://youtube.com/shorts/PidE50f17a4 (public, API)
 - [x] wheels | How Wheels Evolved | 2026-12-12 https://youtube.com/shorts/pfacDvO1q2o (public, API)
 - [x] mail | How Mail Evolved | 2026-12-13 https://youtube.com/shorts/PhKr9HQpvZg (public, API)
+- [ ] helmets | How Helmets Evolved
