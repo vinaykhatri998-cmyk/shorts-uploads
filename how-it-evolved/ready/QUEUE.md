@@ -39,3 +39,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] wheels | How Wheels Evolved | 2026-12-12 https://youtube.com/shorts/pfacDvO1q2o (public, API)
 - [x] mail | How Mail Evolved | 2026-12-13 https://youtube.com/shorts/PhKr9HQpvZg (public, API)
 - [x] helmets | How Helmets Evolved | 2026-12-13 https://youtube.com/shorts/hsuheHkMDC8 (public, API)
+- [ ] soap | How Soap Evolved

@@ -1,0 +1,18 @@
+{
+ "title": "How Soap Evolved",
+ "upload_title": "How Soap Evolved 🧼 From Ash and Fat to Foaming Pumps #shorts #history",
+ "description": "Why did soap keep changing? Ash-and-fat soap was harsh and smelled awful, gentle olive oil soap was a handmade luxury, cheap factory bars turned slimy in a wet dish, and liquid soap in a pump fixed that. Each problem led to the next fix. Follow for more How It Evolved!\n\n#shorts #history #inventions #soap #howitevolved",
+ "tags": ["shorts", "history", "inventions", "soap", "how it evolved", "hygiene", "chemistry"],
+ "pronounce": {"1800s": "eighteen hundreds", "1865": "eighteen sixty-five"},
+ "fps": 30,
+ "beats": [
+  {"shot": "pot", "text": "Washing with soap saves millions of lives. And it started as a smelly mix of ash and fat.", "hl": ["millions", "ash"]},
+  {"shot": "pot", "text": "Here's how soap evolved, and why.", "hl": ["why"]},
+  {"shot": "pot", "text": "Ancient Babylonians boiled animal fat with wood ash. It cleaned, but it was harsh on skin, and smelled awful.", "hl": ["fat", "smelled"]},
+  {"shot": "olive", "text": "So soapmakers in Aleppo and Spain used olive oil instead. Gentle and sweet! But every bar was made by hand, so it was a luxury.", "hl": ["olive", "luxury"]},
+  {"shot": "factory", "text": "In the 1800s, factories made soap cheap for everyone. But a shared wet bar sat in a soggy, slimy dish.", "hl": ["factories", "slimy"]},
+  {"shot": "liquid", "text": "So in 1865, soap came as a liquid, and pump bottles later gave everyone a clean squirt.", "hl": ["liquid", "pump"]},
+  {"shot": "hands", "text": "Today, twenty seconds of scrubbing with soap washes germs right off your hands.", "hl": ["twenty", "germs"]},
+  {"shot": "hands", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
