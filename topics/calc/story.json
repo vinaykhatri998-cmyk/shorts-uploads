@@ -1,0 +1,18 @@
+{
+ "title": "How Calculators Evolved",
+ "upload_title": "How Calculators Evolved 🧮 From Pebbles to Pocket Calculators #shorts #history",
+ "description": "Why did calculators keep changing? Pebble piles were easy to lose count of, the abacus was slow for big multiplication, the slide rule only gave rough answers, and gear machines were heavy desk monsters. Each problem led to the next fix, up to the pocket calculator. Follow for more How It Evolved!\n\n#shorts #history #inventions #math #howitevolved",
+ "tags": ["shorts", "history", "inventions", "calculator", "how it evolved", "math", "abacus"],
+ "pronounce": {"1620s": "sixteen twenties", "1851": "eighteen fifty-one", "1970s": "nineteen seventies"},
+ "fps": 30,
+ "beats": [
+  {"shot": "stones", "text": "Your phone can do a billion sums every second. People used to count with pebbles.", "hl": ["billion", "pebbles"]},
+  {"shot": "stones", "text": "Here's how calculators evolved, and why.", "hl": ["why"]},
+  {"shot": "stones", "text": "Traders counted with stones and tally marks. But big numbers meant huge piles, and one bump lost the count.", "hl": ["stones", "bump"]},
+  {"shot": "abacus", "text": "So the abacus put beads on rods, one rod for ones, one for tens. Much faster! But big multiplication still took ages.", "hl": ["abacus", "ages"]},
+  {"shot": "sliderule", "text": "So in the 1620s, the slide rule multiplied just by sliding two scales. But it only gave a rough answer.", "hl": ["slide", "rough"]},
+  {"shot": "gears", "text": "In 1851, the arithmometer used gears and a crank for exact answers. But it was a heavy desk machine.", "hl": ["gears", "heavy"]},
+  {"shot": "pocket", "text": "Then in the 1970s, tiny chips put exact answers in your pocket.", "hl": ["chips", "pocket"]},
+  {"shot": "pocket", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
