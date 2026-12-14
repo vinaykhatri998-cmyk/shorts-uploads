@@ -41,3 +41,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] helmets | How Helmets Evolved | 2026-12-13 https://youtube.com/shorts/hsuheHkMDC8 (public, API)
 - [x] soap | How Soap Evolved | 2026-12-14 https://youtube.com/shorts/MaHuySBqdHo (public, API)
 - [x] calc | How Calculators Evolved | 2026-12-14 https://youtube.com/shorts/R9nN30JKvhQ (public, API)
+- [ ] music | How Music Players Evolved
