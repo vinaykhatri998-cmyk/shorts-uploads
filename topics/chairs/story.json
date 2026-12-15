@@ -1,0 +1,18 @@
+{
+ "title": "How Chairs Evolved",
+ "upload_title": "How Chairs Evolved 🪑 From Rocks to Office Chairs #shorts #history",
+ "description": "Why did chairs keep changing? Rocks were cold and lumpy, stools had no back, wooden chairs were hard, and soft armchairs made people slouch at desks. Each problem led to the next fix, up to the office chair. Follow for more How It Evolved!\n\n#shorts #history #design #chairs #howitevolved",
+ "tags": ["shorts", "history", "chairs", "how it evolved", "design", "furniture", "invention"],
+ "pronounce": {"1800s": "eighteen hundreds"},
+ "fps": 30,
+ "beats": [
+  {"shot": "rock", "text": "Most of us spend hours every day sitting. But for most of history, people sat on rocks, logs, and the ground.", "hl": ["sitting", "rocks"]},
+  {"shot": "rock", "text": "Here's how chairs evolved, and why.", "hl": ["why"]},
+  {"shot": "rock", "text": "Rocks and logs were cold, damp, and lumpy. And on bumpy ground, nothing sat level.", "hl": ["cold", "lumpy"]},
+  {"shot": "stool", "text": "So people carved wooden stools. Three legs never wobble, even on a bumpy floor. But with no back to lean on, long sitting made backs ache.", "hl": ["stools", "ache"]},
+  {"shot": "chair", "text": "So chairs got a backrest. But hard wood dug in and hurt after hours of sitting.", "hl": ["backrest", "hurt"]},
+  {"shot": "armchair", "text": "In the 1800s, springs and padding made soft armchairs. But they were heavy, and slumping in one at a desk strained necks and backs.", "hl": ["springs", "desk"]},
+  {"shot": "office", "text": "So office chairs added wheels, swivels, and adjustable support, so you can move around and sit properly all day.", "hl": ["wheels", "adjustable"]},
+  {"shot": "office", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
