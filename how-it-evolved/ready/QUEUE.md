@@ -42,3 +42,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] soap | How Soap Evolved | 2026-12-14 https://youtube.com/shorts/MaHuySBqdHo (public, API)
 - [x] calc | How Calculators Evolved | 2026-12-14 https://youtube.com/shorts/R9nN30JKvhQ (public, API)
 - [x] music | How Music Players Evolved | 2026-12-15 https://youtube.com/shorts/PeIUGx37CzI (public, API)
+- [ ] scopes | How Telescopes Evolved

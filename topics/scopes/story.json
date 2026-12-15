@@ -1,0 +1,18 @@
+{
+ "title": "How Telescopes Evolved",
+ "upload_title": "How Telescopes Evolved 🔭 From Naked Eye to Space Telescopes #shorts #history",
+ "description": "Why did telescopes keep changing? The naked eye couldn't see faint stars, glass lenses made rainbow blur, small mirrors gathered too little light, and Earth's air made stars smear. Each problem led to the next fix, up to telescopes in space. Follow for more How It Evolved!\n\n#shorts #history #science #space #howitevolved",
+ "tags": ["shorts", "history", "science", "telescope", "how it evolved", "space", "astronomy"],
+ "pronounce": {"1609": "sixteen oh nine", "1990": "nineteen ninety"},
+ "fps": 30,
+ "beats": [
+  {"shot": "eye", "text": "Today we can see galaxies billions of light years away. For most of history, all we had were our eyes.", "hl": ["galaxies", "eyes"]},
+  {"shot": "eye", "text": "Here's how telescopes evolved, and why.", "hl": ["why"]},
+  {"shot": "eye", "text": "Stargazers mapped the sky by eye alone. But faint stars, and the moons of other planets, were just too small to see.", "hl": ["eye", "small"]},
+  {"shot": "galileo", "text": "In 1609, Galileo pointed a lens telescope up and found Jupiter's moons. But glass lenses blurred the edges with rainbow colors.", "hl": ["lens", "rainbow"]},
+  {"shot": "newton", "text": "So Isaac Newton used a curved mirror instead, with no rainbow blur. But small mirrors still caught too little light.", "hl": ["mirror", "light"]},
+  {"shot": "dome", "text": "So giant observatories built huge mirrors on mountaintops. But Earth's moving air still made stars twinkle and smear.", "hl": ["huge", "twinkle"]},
+  {"shot": "space", "text": "So in 1990, the Hubble telescope rose above the air, into space, for perfectly sharp pictures.", "hl": ["space", "sharp"]},
+  {"shot": "space", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
