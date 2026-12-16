@@ -1,0 +1,17 @@
+{
+ "title": "How Showers Evolved",
+ "upload_title": "How Showers Evolved 🚿 From Cold Rivers to Hot Showers #shorts #history",
+ "description": "Why did showers keep changing? Rivers were freezing and far away, the first pump showers reused cold dirty water, and early hot showers jumped from scalding to freezing. Each problem led to the next fix, up to the steady shower you use today. Follow for more How It Evolved!\n\n#shorts #history #invention #shower #howitevolved",
+ "tags": ["shorts", "history", "shower", "how it evolved", "plumbing", "invention", "bathroom"],
+ "pronounce": {"1767": "seventeen sixty seven", "1800s": "eighteen hundreds"},
+ "fps": 30,
+ "beats": [
+  {"shot": "river", "text": "Today hot water pours over us with one turn of a handle. But for most of history, washing meant a cold river.", "hl": ["hot", "river"]},
+  {"shot": "river", "text": "Here's how showers evolved, and why.", "hl": ["why"]},
+  {"shot": "river", "text": "Rivers were freezing, far from home, and muddy water washed right back over you.", "hl": ["freezing", "muddy"]},
+  {"shot": "pump", "text": "So in 1767, a hand-pumped shower poured water from a tank overhead. But it pumped the same dirty water round and round, and it was ice cold.", "hl": ["tank", "cold"]},
+  {"shot": "heater", "text": "So in the 1800s, pipes and gas heaters brought hot showers indoors. But the water jumped from scalding to freezing whenever someone else used a tap.", "hl": ["hot", "scalding"]},
+  {"shot": "modern", "text": "So modern mixing valves balance hot and cold by themselves, for a steady, warm shower every time.", "hl": ["mixing", "steady"]},
+  {"shot": "modern", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
