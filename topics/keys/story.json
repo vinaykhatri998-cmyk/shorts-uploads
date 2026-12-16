@@ -1,0 +1,17 @@
+{
+ "title": "How Keyboards Evolved",
+ "upload_title": "How Keyboards Evolved ⌨️ From Pen to Touchscreen #shorts #history",
+ "description": "Why did keyboards keep changing? Handwriting was slow and hard to read, typewriter typos were stuck in ink, and computer keyboards were tied to a desk. Each problem led to the next fix, up to the keyboard in your pocket. Follow for more How It Evolved!\n\n#shorts #history #technology #keyboard #howitevolved",
+ "tags": ["shorts", "history", "technology", "keyboard", "how it evolved", "typewriter", "invention"],
+ "pronounce": {"1870s": "eighteen seventies", "2007": "two thousand seven"},
+ "fps": 30,
+ "beats": [
+  {"shot": "pen", "text": "Billions of us type every single day. But for most of history, every word was written by hand.", "hl": ["type", "hand"]},
+  {"shot": "pen", "text": "Here's how keyboards evolved, and why.", "hl": ["why"]},
+  {"shot": "pen", "text": "Handwriting was slow, ink smudged, and messy writing was hard for others to read.", "hl": ["slow", "read"]},
+  {"shot": "typewriter", "text": "So in the 1870s, typewriters stamped neat letters with every key press. But one typo was stuck in ink, and often the whole page had to be typed again.", "hl": ["neat", "typo"]},
+  {"shot": "computer", "text": "So computer keyboards put words on a screen first, where any mistake could be erased. But they were wired to a desk.", "hl": ["screen", "desk"]},
+  {"shot": "phone", "text": "So in 2007, touchscreen phones turned the screen itself into a keyboard you can carry anywhere.", "hl": ["touchscreen", "anywhere"]},
+  {"shot": "phone", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
