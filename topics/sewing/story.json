@@ -1,0 +1,17 @@
+{
+ "title": "How Sewing Evolved",
+ "upload_title": "How Sewing Evolved 🧵 From Bone Needles to Sewing Machines #shorts #history",
+ "description": "Why did sewing keep changing? Bone needles were brittle and left big holes, hand stitching took hours for one shirt, and the first machines needed one hand on the crank. Each problem led to the next fix, up to machines that stitch designs by themselves. Follow for more How It Evolved!\n\n#shorts #history #sewing #invention #howitevolved",
+ "tags": ["shorts", "history", "sewing", "how it evolved", "sewing machine", "invention", "clothes"],
+ "pronounce": {"1846": "eighteen forty six"},
+ "fps": 30,
+ "beats": [
+  {"shot": "bone", "text": "Every piece of clothing you wear is held together by stitches. The very first ones were made with needles of bone.", "hl": ["stitches", "bone"]},
+  {"shot": "bone", "text": "Here's how sewing evolved, and why.", "hl": ["why"]},
+  {"shot": "bone", "text": "Bone needles were thick and brittle. They snapped easily, and punched big holes that let the cold right in.", "hl": ["brittle", "holes"]},
+  {"shot": "steel", "text": "So needles were made of thin, strong steel. But sewing one shirt by hand still took more than ten hours.", "hl": ["steel", "hours"]},
+  {"shot": "crank", "text": "So in 1846, the sewing machine stitched many times faster. But turning its crank left just one hand to guide the cloth.", "hl": ["machine", "crank"]},
+  {"shot": "electric", "text": "So foot pedals, and then electric motors, drove the needle, freeing both hands. Today, machines even stitch whole designs by themselves.", "hl": ["motors", "designs"]},
+  {"shot": "electric", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
