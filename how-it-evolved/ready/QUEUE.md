@@ -45,4 +45,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] scopes | How Telescopes Evolved | 2026-12-15 https://youtube.com/shorts/_d6jzjiMYQQ (public, API)
 - [x] chairs | How Chairs Evolved | 2026-12-16 https://youtube.com/shorts/bE4KiD3cyjA (public, API)
 - [x] keys | How Keyboards Evolved | 2026-12-16 https://youtube.com/shorts/1yU3vFuXcnI (public, API)
-- [ ] shower | How Showers Evolved
+- [x] shower | How Showers Evolved | 2026-12-17 https://youtube.com/shorts/1fLJBFuWFhA (public, API)
