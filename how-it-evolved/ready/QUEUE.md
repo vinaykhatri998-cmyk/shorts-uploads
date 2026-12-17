@@ -47,3 +47,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] keys | How Keyboards Evolved | 2026-12-16 https://youtube.com/shorts/1yU3vFuXcnI (public, API)
 - [x] shower | How Showers Evolved | 2026-12-17 https://youtube.com/shorts/1fLJBFuWFhA (public, API)
 - [ ] sewing | How Sewing Evolved
+- [ ] scissors | How Scissors Evolved
