@@ -1,0 +1,19 @@
+{
+ "title": "How Engineers Built Taipei 101",
+ "upload_title": "How Engineers Built Taipei 101 🌀 The Giant Ball That Stops a Skyscraper Swaying #shorts #engineering",
+ "description": "Taipei 101 stands where typhoons hit every year and earthquakes shake the ground. Here's how engineers kept it standing: a 660 ton steel ball that swings against the sway, a bamboo-like frame of giant columns that can flex, and 380 piles reaching 80 meters down. Follow for more engineering marvels!\n\n#shorts #engineering #taipei101 #taiwan #skyscraper",
+ "tags": ["shorts", "engineering", "taipei 101", "tuned mass damper", "skyscraper", "earthquake", "typhoon"],
+ "pronounce": {},
+ "phonemes": {"Taipei 101": "tˌaɪpˈeɪ wˈʌn ˈoʊ wˈʌn"},
+ "fps": 30,
+ "beats": [
+  {"shot": "tower", "text": "Taipei 101 is 508 meters tall, and it stands where typhoons strike every year and earthquakes shake the ground.", "hl": ["typhoons", "earthquakes"]},
+  {"shot": "storm", "text": "In a typhoon, the wind pushes the top of the tower back and forth, enough to make people inside feel seasick.", "hl": ["wind", "seasick"]},
+  {"shot": "damper", "text": "So engineers hung a 660 ton steel ball near the top. When the tower sways one way, the heavy ball lags behind and pulls the other way, and giant pistons soak up the motion.", "hl": ["ball", "pistons"]},
+  {"shot": "damper", "text": "It cuts the swaying by up to 40 percent.", "hl": ["40"]},
+  {"shot": "quake", "text": "Earthquakes are the next problem. A stiff tower can crack, but a floppy one sways too far.", "hl": ["crack", "floppy"]},
+  {"shot": "quake", "text": "So it's built like bamboo, in eight stacked sections. Eight giant columns filled with concrete are tied together by steel trusses, strong but able to flex.", "hl": ["bamboo", "flex"]},
+  {"shot": "piles", "text": "And underneath, 380 piles reach 80 meters down, anchoring it to the bedrock.", "hl": ["380", "bedrock"]},
+  {"shot": "piles", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
