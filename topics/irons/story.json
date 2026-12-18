@@ -1,0 +1,17 @@
+{
+ "title": "How Clothes Irons Evolved",
+ "upload_title": "How Clothes Irons Evolved 👕 From Hot Stones to Steam Irons #shorts #history",
+ "description": "Why did irons keep changing? Hot stones cooled in minutes, heavy flatirons were sooty with no way to tell the heat, and the first electric irons scorched clothes. Each problem led to the next fix, up to the steam iron. Follow for more How It Evolved!\n\n#shorts #history #invention #iron #howitevolved",
+ "tags": ["shorts", "history", "iron", "how it evolved", "invention", "laundry", "everyday things"],
+ "pronounce": {"1882": "eighteen eighty two"},
+ "fps": 30,
+ "beats": [
+  {"shot": "stone", "text": "Today you can smooth out a wrinkled shirt in seconds. But for centuries, it took hot stones and hard work.", "hl": ["wrinkled", "stones"]},
+  {"shot": "stone", "text": "Here's how irons evolved, and why.", "hl": ["why"]},
+  {"shot": "stone", "text": "People pressed cloth with smooth stones warmed by the fire. But a stone cooled in minutes, so it was back to the fire again and again.", "hl": ["cooled", "fire"]},
+  {"shot": "sad", "text": "So heavy iron blocks were heated on a stove, swapping in a hot one as each cooled. But they smeared soot, and there was no way to tell how hot they were.", "hl": ["iron", "soot"]},
+  {"shot": "electric", "text": "So in 1882, the electric iron heated itself from inside. But with no way to control the heat, it easily scorched clothes.", "hl": ["electric", "scorched"]},
+  {"shot": "steam", "text": "So modern irons added a dial that holds the right heat for each fabric, and steam that relaxes wrinkles fast.", "hl": ["dial", "steam"]},
+  {"shot": "steam", "text": "Follow to see how everything evolved.", "hl": ["Follow"]}
+ ]
+}
