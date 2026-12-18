@@ -1,0 +1,86 @@
+{
+ "title": "How Engineers Built the Burj Khalifa",
+ "upload_title": "How Engineers Built the Burj Khalifa 🏙️ 3 Huge Problems Solved #shorts #engineering",
+ "description": "The Burj Khalifa is 828 m tall, but Dubai has no solid bedrock, desert winds push tall towers side to side, and concrete cracks in 40 degree heat. Here's how engineers solved each problem: friction piles, a spiralling Y shape that confuses the wind, and concrete poured at night with ice. Follow for more engineering marvels!\n\n#shorts #engineering #burjkhalifa #dubai #howitevolved",
+ "tags": [
+  "shorts",
+  "engineering",
+  "burj khalifa",
+  "dubai",
+  "skyscraper",
+  "how it evolved",
+  "construction"
+ ],
+ "pronounce": {
+  "828": "eight hundred twenty eight",
+  "192": "one hundred ninety two",
+  "40": "forty",
+  "600": "six hundred"
+ },
+ "fps": 30,
+ "beats": [
+  {
+   "shot": "tower",
+   "text": "The Burj Khalifa is 828 meters tall, the tallest building on Earth. To build it, engineers had to solve three huge problems.",
+   "hl": [
+    "828",
+    "three"
+   ]
+  },
+  {
+   "shot": "ground",
+   "text": "First, the ground. Dubai sits on soft, sandy rock, with no solid bedrock to stand on.",
+   "hl": [
+    "soft",
+    "bedrock"
+   ]
+  },
+  {
+   "shot": "ground",
+   "text": "So they drilled 192 concrete piles, 50 meters deep. Their rough sides grip the rock around them by friction, like a nail in wood.",
+   "hl": [
+    "piles",
+    "friction"
+   ]
+  },
+  {
+   "shot": "wind",
+   "text": "Next, the wind. Air rushing past a tall tower swirls off each side in turn, rocking it back and forth.",
+   "hl": [
+    "wind",
+    "swirls"
+   ]
+  },
+  {
+   "shot": "wind",
+   "text": "So the tower is Y-shaped and steps back in a spiral as it rises. Every level has a new shape, so the swirls never line up into one big push.",
+   "hl": [
+    "spiral",
+    "never"
+   ]
+  },
+  {
+   "shot": "pour",
+   "text": "Then, the heat. In 40 degree sun, concrete dries too fast and cracks. So crews poured at night, mixed in ice, and pumped it a record 600 meters up.",
+   "hl": [
+    "cracks",
+    "ice"
+   ]
+  },
+  {
+   "shot": "spire",
+   "text": "Finally, the steel spire was built inside the tower, then jacked up through the roof.",
+   "hl": [
+    "spire",
+    "jacked"
+   ]
+  },
+  {
+   "shot": "spire",
+   "text": "Follow for more engineering marvels.",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}
