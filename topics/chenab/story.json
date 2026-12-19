@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Chenab Bridge",
+ "upload_title": "How Engineers Built the World's Highest Rail Bridge 🌉 Chenab Bridge #shorts #engineering",
+ "description": "The Chenab Bridge in Jammu and Kashmir carries trains 359 meters above the river, higher than the Eiffel Tower. Here's how engineers built it: a cable crane strung between the cliffs so the arch could grow from both sides, an open truss of concrete-filled steel boxes that lets 266 km/h winds pass through, and blast-resistant steel with a design that stays standing even if a pier is lost. Follow for more engineering marvels!\n\n#shorts #engineering #chenabbridge #india #kashmir #bridge",
+ "tags": ["shorts", "engineering", "chenab bridge", "india", "kashmir", "railway", "arch bridge", "highest bridge"],
+ "pronounce": {},
+ "phonemes": {"Chenab": "tʃənˈɑːb"},
+ "fps": 30,
+ "beats": [
+  {"shot": "gorge", "text": "The Chenab Bridge in Kashmir is the highest railway arch in the world, 359 meters above the river. That's taller than the Eiffel Tower.", "hl": ["highest", "Eiffel"]},
+  {"shot": "build", "text": "The first problem: the gorge is far too deep to put supports in the river.", "hl": ["deep"]},
+  {"shot": "build", "text": "So engineers strung a cable crane between the two cliffs. It carried steel out over the gap, and the arch grew from both sides, held back by cables, until the halves met in the middle.", "hl": ["crane", "middle"]},
+  {"shot": "wind", "text": "Next, Himalayan winds can reach 266 kilometers an hour.", "hl": ["winds"]},
+  {"shot": "wind", "text": "So the arch is an open truss of steel boxes filled with concrete. Wind blows through the gaps, the heavy boxes stay put, and sensors stop trains if it gets too strong.", "hl": ["concrete", "sensors"]},
+  {"shot": "blast", "text": "And it stands in a conflict zone. So the steel is blast resistant, and even if one pier is destroyed, the bridge stays up and trains can still cross slowly.", "hl": ["blast", "stays"]},
+  {"shot": "blast", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
