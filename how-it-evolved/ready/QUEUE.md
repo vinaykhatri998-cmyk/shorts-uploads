@@ -54,3 +54,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] chenab | How Engineers Built the Chenab Bridge | 2026-12-19 https://youtube.com/shorts/-QGrxmWZ9cQ (public, API)
 - [x] lighthouses | How Lighthouses Evolved | 2026-12-19 https://youtube.com/shorts/ZKOzs20YASU (public, API)
 - [x] panama | How Engineers Built the Panama Canal | 2026-12-19 https://youtube.com/shorts/RYw0uDlYUGE (public, API)
+- [ ] windmills | How Windmills Evolved
