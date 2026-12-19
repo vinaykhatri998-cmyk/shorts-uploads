@@ -1,0 +1,17 @@
+{
+ "title": "How Lighthouses Evolved",
+ "upload_title": "How Lighthouses Evolved 🔦 From Bonfires to Beams Seen 30 km Away #shorts #engineering",
+ "description": "For thousands of years, ships wrecked on rocks they couldn't see. Here's how lighthouses evolved: hilltop bonfires, tall towers that see over the curve of the Earth, mirrors behind oil lamps, Fresnel's glass prisms that bend light into one beam, and spinning lenses floating on mercury that give every lighthouse its own flash. Follow for more!\n\n#shorts #howitevolved #lighthouse #history #engineering #science",
+ "tags": ["shorts", "how it evolved", "lighthouse", "fresnel lens", "history", "engineering", "science"],
+ "pronounce": {},
+ "phonemes": {"Fresnel": "fɹeɪnˈɛl", "Fresnel's": "fɹeɪnˈɛlz"},
+ "fps": 30,
+ "beats": [
+  {"shot": "night", "text": "At night, ships kept crashing into rocks they couldn't see. So people lit bonfires on hills. But a fire low on the coast vanished behind waves and fog.", "hl": ["rocks", "bonfires"]},
+  {"shot": "pharos", "text": "So they raised the fire up high. The higher the light, the farther it shows over the curve of the Earth.", "hl": ["high", "curve"]},
+  {"shot": "lamp", "text": "But a flame shines in every direction, and most of its light was wasted on the sky. Mirrors behind oil lamps helped, but still lost most of it.", "hl": ["wasted", "Mirrors"]},
+  {"shot": "fresnel", "text": "In 1822, Fresnel fixed it with rings of glass prisms. Each ring bends stray light into one flat beam, so a single lamp could be seen over 30 kilometers away.", "hl": ["prisms", "beam"]},
+  {"shot": "beam", "text": "Then sailors needed to know which lighthouse they were seeing. So the lens was spun on a bath of mercury, giving each lighthouse its own flash pattern.", "hl": ["spun", "flash"]},
+  {"shot": "beam", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
