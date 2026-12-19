@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the Golden Gate Bridge",
+ "upload_title": "How Engineers Built the Golden Gate Bridge 🌉 Cables Spun Wire by Wire #shorts #engineering",
+ "description": "When it opened in 1937, the Golden Gate Bridge had the longest main span in the world. Here's how engineers built it: a concrete fence in the open sea that was pumped dry so a tower could stand on the seabed, main cables spun on site from 27,000 thin wires, and a safety net under the deck that saved 19 workers. Follow for more engineering marvels!\n\n#shorts #engineering #goldengatebridge #sanfrancisco #bridge #history",
+ "tags": ["shorts", "engineering", "golden gate bridge", "suspension bridge", "san francisco", "history"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "bridge", "text": "In 1937, the Golden Gate Bridge opened with the longest main span in the world, 1,280 meters across a stormy strait.", "hl": ["longest", "1,280"]},
+  {"shot": "fender", "text": "The first problem: the south tower had to stand in open sea, where strong tides and waves smashed everything.", "hl": ["tides"]},
+  {"shot": "fender", "text": "So engineers built a giant concrete fence around the spot, pumped the water out, and poured the tower's base on dry seabed inside it.", "hl": ["fence", "pumped"]},
+  {"shot": "cable", "text": "Next, the deck hangs from two main cables, far too heavy to lift. So they spun them in place: wheels ran back and forth between the towers, laying 27,000 thin wires, then squeezed them into one thick cable.", "hl": ["spun", "27,000"]},
+  {"shot": "net", "text": "And working high above the water was deadly. So a huge safety net hung under the deck. It caught 19 workers who fell.", "hl": ["net", "19"]},
+  {"shot": "net", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
