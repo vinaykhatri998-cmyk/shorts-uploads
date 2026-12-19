@@ -68,7 +68,7 @@ Already made (skip): Elevators, Roads, Clocks, Air Conditioning, Ships, Brakes, 
 rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each one: the marvel, then 3 problems engineers faced and HOW each fix works. Detailed Blender models, cut-aways, full-quality render (render3.sh). Mark each one done here after publishing.
 - [x] Burj Khalifa (soft ground and friction piles, wind and the spiralling Y shape, heat and night pours with ice)
 - [x] Taipei 101 (typhoons and earthquakes, the giant tuned mass damper ball)
-- [ ] Chenab Rail Bridge (highest rail arch, Himalayan winds, blast-proof steel)
+- [x] Chenab Rail Bridge (highest rail arch, Himalayan winds, blast-proof steel)
 - [ ] Panama Canal (mountains in the way, locks that lift ships, landslides)
 - [ ] Golden Gate Bridge (deep fast water, fog, building the towers at sea)
 - [ ] Channel Tunnel (digging under the sea, chalk marl layer, meeting in the middle)
