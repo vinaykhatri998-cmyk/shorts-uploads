@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the Panama Canal",
+ "upload_title": "How Engineers Built the Panama Canal 🚢 Lifting Ships Over a Mountain #shorts #engineering",
+ "description": "The Panama Canal saves ships a 13,000 km trip around South America. Here's how engineers built it: locks that lift ships 26 meters using only gravity, a giant dammed lake that refills them with rainwater, and a mountain cut whose slopes were dug back until they stopped sliding. Follow for more engineering marvels!\n\n#shorts #engineering #panamacanal #panama #ships #history",
+ "tags": ["shorts", "engineering", "panama canal", "canal locks", "ships", "history", "megaproject"],
+ "pronounce": {},
+ "phonemes": {"Gatun": "ɡɑːtˈuːn", "Chagres": "tʃˈɑːɡɹɛs", "Culebra": "kuːlˈeɪbɹə"},
+ "fps": 30,
+ "beats": [
+  {"shot": "canal", "text": "The Panama Canal lets ships cut across a continent, saving a 13,000 kilometer trip around South America.", "hl": ["13,000"]},
+  {"shot": "canal", "text": "The first problem: mountains stood in the way, and a flat sea-level canal had already failed. So engineers decided to lift ships over them.", "hl": ["mountains", "lift"]},
+  {"shot": "lock", "text": "Locks are giant water steps. A ship enters a chamber, the gates close, and water flows in from the lake above through tunnels in the walls. No pumps, just gravity, floating the ship up 26 meters.", "hl": ["gravity", "26"]},
+  {"shot": "lake", "text": "But every ship drains about 200 million liters of fresh water. So they dammed the Chagres River, creating Gatun Lake, which the rain keeps refilling.", "hl": ["dammed", "rain"]},
+  {"shot": "cut", "text": "And through the mountains, the walls of the Culebra Cut kept sliding back in. So engineers dug the slopes back to a gentler angle, until the soil could no longer slump.", "hl": ["sliding", "gentler"]},
+  {"shot": "cut", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}

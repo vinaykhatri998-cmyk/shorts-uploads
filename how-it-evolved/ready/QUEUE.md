@@ -53,3 +53,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] taipei | How Engineers Built Taipei 101 | 2026-12-19 https://youtube.com/shorts/v9_36Itv_y8 (public, API)
 - [x] chenab | How Engineers Built the Chenab Bridge | 2026-12-19 https://youtube.com/shorts/-QGrxmWZ9cQ (public, API)
 - [x] lighthouses | How Lighthouses Evolved | 2026-12-19 https://youtube.com/shorts/ZKOzs20YASU (public, API)
+- [ ] panama | How Engineers Built the Panama Canal
