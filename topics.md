@@ -84,7 +84,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 ## How It Evolved (new detailed style, from 2026-12-19)
 rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both in the new Blender 3D style. Each stage: what was wrong with the old version, the new design, and HOW it works (like Bridges: "its curve pushes the weight down into the ground"). Never reuse a topic from the "Already made" line above. Mark each one done here after publishing.
 - [x] Lighthouses (bonfires on hills, oil lamps, Fresnel lens that bends light into one beam, rotating beams, GPS buoys)
-- [ ] Windmills to Wind Turbines (post mills, tower mills that turn their caps, Dutch drainage mills, 3-blade turbines)
+- [x] Windmills to Wind Turbines (post mills, tower mills that turn their caps, Dutch drainage mills, 3-blade turbines)
 - [ ] Dams (earth banks, Roman stone dams, arch dams that push water into the canyon walls, concrete gravity dams)
 - [ ] Submarines (Drebbel's rowing boat, Turtle, ballast tanks, diesel-electric, nuclear)
 - [ ] Parachutes (da Vinci pyramid, silk canopy, vent holes stop the swinging, square ram-air wings)
