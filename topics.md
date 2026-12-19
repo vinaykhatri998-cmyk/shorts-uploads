@@ -69,7 +69,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Burj Khalifa (soft ground and friction piles, wind and the spiralling Y shape, heat and night pours with ice)
 - [x] Taipei 101 (typhoons and earthquakes, the giant tuned mass damper ball)
 - [x] Chenab Rail Bridge (highest rail arch, Himalayan winds, blast-proof steel)
-- [ ] Panama Canal (mountains in the way, locks that lift ships, landslides)
+- [x] Panama Canal (mountains in the way, locks that lift ships, landslides)
 - [ ] Golden Gate Bridge (deep fast water, fog, building the towers at sea)
 - [ ] Channel Tunnel (digging under the sea, chalk marl layer, meeting in the middle)
 - [ ] Hoover Dam (diverting the river, cooling concrete with pipes)
