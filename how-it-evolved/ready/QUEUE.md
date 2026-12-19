@@ -56,3 +56,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] panama | How Engineers Built the Panama Canal | 2026-12-19 https://youtube.com/shorts/RYw0uDlYUGE (public, API)
 - [ ] windmills | How Windmills Evolved
 - [ ] goldengate | How Engineers Built the Golden Gate Bridge
+- [ ] submarines | How Submarines Evolved

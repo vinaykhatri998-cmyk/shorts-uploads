@@ -1,0 +1,16 @@
+{
+ "title": "How Submarines Evolved",
+ "upload_title": "How Submarines Evolved 🌊 From a Leather Rowing Boat to Months Underwater #shorts #engineering",
+ "description": "The first submarine was a wooden rowing boat wrapped in greased leather. Here's how submarines evolved: ballast tanks that let a sub sink or rise by swapping water for air, battery power because engines can't breathe underwater, and nuclear reactors plus machines that make oxygen from seawater, so subs can stay down for months. Follow for more!\n\n#shorts #howitevolved #submarine #history #engineering #ocean",
+ "tags": ["shorts", "how it evolved", "submarine", "ballast tank", "history", "engineering", "nuclear submarine"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "drebbel", "text": "Around 1620, the first submarine was a wooden rowing boat wrapped in greased leather, rowed a few meters under the Thames.", "hl": ["leather", "Thames"]},
+  {"shot": "ballast", "text": "But it couldn't control how deep it went. So subs got ballast tanks. Open the valves and seawater floods in, the sub gets heavier and sinks. Blow in compressed air, the water is pushed out, and it rises.", "hl": ["ballast", "rises"]},
+  {"shot": "battery", "text": "Next, engines burn air, and there's none underwater. So subs ran diesel engines on the surface to charge huge batteries, then dived on battery power, but had to come up again to recharge.", "hl": ["batteries", "recharge"]},
+  {"shot": "nuclear", "text": "Nuclear subs fixed that. A reactor makes power without any air, and machines split seawater to make oxygen, so they can stay hidden underwater for months.", "hl": ["reactor", "months"]},
+  {"shot": "nuclear", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
