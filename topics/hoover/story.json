@@ -1,0 +1,16 @@
+{
+ "title": "How Engineers Built the Hoover Dam",
+ "upload_title": "How Engineers Built the Hoover Dam 🏗️ Moving a River and Cooling Concrete #shorts #engineering",
+ "description": "Hoover Dam holds back the Colorado River with a 221 meter wall of concrete. Here's how engineers built it: four giant tunnels blasted through the canyon walls to send the river around the site, columns of concrete blocks cooled by pipes of ice-cold water so it wouldn't take 125 years to cool and crack, and a curved shape that pushes the river's force sideways into the canyon rock. Follow for more engineering marvels!\n\n#shorts #engineering #hooverdam #dam #colorado #history",
+ "tags": ["shorts", "engineering", "hoover dam", "dam", "concrete", "colorado river", "megaproject"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "dam", "text": "Hoover Dam holds back the Colorado River with a wall of concrete 221 meters tall, as high as a 60 story building.", "hl": ["221", "concrete"]},
+  {"shot": "divert", "text": "The first problem: you can't build a dam in a flowing river. So workers blasted four giant tunnels through the canyon walls, and sent the whole river around the building site.", "hl": ["tunnels", "around"]},
+  {"shot": "cool", "text": "Next, setting concrete gets hot. Poured in one piece, it would take 125 years to cool, and crack as it shrank. So they built it as columns of blocks, with pipes of ice-cold water pulling the heat out.", "hl": ["125", "ice-cold"]},
+  {"shot": "arch", "text": "And the river pushes with enormous force. So the dam is curved, and 200 meters thick at the base. The curve passes that push sideways into the solid canyon rock.", "hl": ["curved", "sideways"]},
+  {"shot": "arch", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
