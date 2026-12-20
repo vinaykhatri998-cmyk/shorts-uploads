@@ -58,3 +58,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] goldengate | How Engineers Built the Golden Gate Bridge | 2026-12-20 https://youtube.com/shorts/DZaBV_ffGzA (public, API)
 - [ ] submarines | How Submarines Evolved
 - [ ] chunnel | How Engineers Built the Channel Tunnel
+- [ ] parachutes | How Parachutes Evolved

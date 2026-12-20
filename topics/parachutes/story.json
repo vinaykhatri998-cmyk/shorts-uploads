@@ -1,0 +1,16 @@
+{
+ "title": "How Parachutes Evolved",
+ "upload_title": "How Parachutes Evolved 🪂 From a Silk Umbrella to a Flying Wing #shorts #engineering",
+ "description": "The first parachute jump was from a hot-air balloon in 1797 under a silk canopy shaped like an umbrella. Here's how parachutes evolved: a vent in the top that stopped the wild swinging, a backpack with a ripcord and a spring pilot chute so pilots could bail out fast, and today's ram-air wing that inflates with air so jumpers can glide, steer and land softly. Follow for more!\n\n#shorts #howitevolved #parachute #skydiving #history #engineering",
+ "tags": ["shorts", "how it evolved", "parachute", "skydiving", "history", "engineering", "ram air"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "balloon", "text": "In 1797, a Frenchman cut himself loose from a hot-air balloon, hanging under a silk canopy shaped like a giant umbrella.", "hl": ["1797", "silk"]},
+  {"shot": "vent", "text": "But trapped air kept spilling out from one edge, then the other, so he swung wildly all the way down. So a hole was cut in the top. Air escapes straight up through the middle, and the swinging stops.", "hl": ["swung", "hole"]},
+  {"shot": "pack", "text": "Next, pilots in falling planes had no time to unroll a chute. So it was packed into a backpack. Pull the ripcord, a spring throws out a small pilot chute, and the wind drags the main canopy open.", "hl": ["ripcord", "spring"]},
+  {"shot": "ramair", "text": "But round chutes only drop straight down. Today's chute is a wing: two layers of fabric split into cells. Air rams in the front and inflates it, so jumpers glide, steer and land softly.", "hl": ["wing", "glide"]},
+  {"shot": "ramair", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
