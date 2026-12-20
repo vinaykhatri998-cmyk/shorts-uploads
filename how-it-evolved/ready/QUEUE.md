@@ -57,3 +57,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] windmills | How Windmills Evolved | 2026-12-20 https://youtube.com/shorts/CIOfDiCccM4 (public, API)
 - [ ] goldengate | How Engineers Built the Golden Gate Bridge
 - [ ] submarines | How Submarines Evolved
+- [ ] chunnel | How Engineers Built the Channel Tunnel

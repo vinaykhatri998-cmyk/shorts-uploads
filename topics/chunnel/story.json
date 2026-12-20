@@ -1,0 +1,16 @@
+{
+ "title": "How Engineers Built the Channel Tunnel",
+ "upload_title": "How Engineers Built the Channel Tunnel 🚄 Digging 38 km Under the Sea #shorts #engineering",
+ "description": "The Channel Tunnel links Britain and France with 38 kilometers under the sea, the longest undersea stretch of any tunnel. Here's how engineers built it: they followed a soft but waterproof chalk layer, giant boring machines dug and lined the tunnel at the same time, and lasers kept both sides on course so they met almost perfectly in the middle. Follow for more engineering marvels!\n\n#shorts #engineering #channeltunnel #eurotunnel #tunnel #history",
+ "tags": ["shorts", "engineering", "channel tunnel", "eurotunnel", "tunnel boring machine", "history"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "overview", "text": "The Channel Tunnel joins Britain and France, with 38 kilometers under the sea, the longest undersea tunnel stretch in the world.", "hl": ["38", "longest"]},
+  {"shot": "layers", "text": "The first problem: dig through the wrong rock and the sea pours in. So engineers followed one special layer, chalk marl. It's soft enough to cut easily, but full of clay, so water can't seep through.", "hl": ["chalk", "clay"]},
+  {"shot": "tbm", "text": "Next, the loose rock could collapse behind the cutter. So giant boring machines did two jobs at once: a spinning head chewed through the chalk, while arms behind it bolted concrete rings into place to hold the tunnel up.", "hl": ["spinning", "rings"]},
+  {"shot": "meet", "text": "And digging from both coasts, they had to meet blind under the sea. Lasers and satellite surveys kept them on course, and in 1990 the two sides met just 36 centimeters apart.", "hl": ["Lasers", "36"]},
+  {"shot": "meet", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
