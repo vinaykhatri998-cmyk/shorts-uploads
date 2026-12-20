@@ -56,6 +56,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] panama | How Engineers Built the Panama Canal | 2026-12-19 https://youtube.com/shorts/RYw0uDlYUGE (public, API)
 - [x] windmills | How Windmills Evolved | 2026-12-20 https://youtube.com/shorts/CIOfDiCccM4 (public, API)
 - [x] goldengate | How Engineers Built the Golden Gate Bridge | 2026-12-20 https://youtube.com/shorts/DZaBV_ffGzA (public, API)
-- [ ] submarines | How Submarines Evolved
+- [x] submarines | How Submarines Evolved | 2026-12-20 https://youtube.com/shorts/31SwaKTVac0 (public, API)
 - [ ] chunnel | How Engineers Built the Channel Tunnel
 - [ ] parachutes | How Parachutes Evolved
