@@ -87,7 +87,7 @@ rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both
 - [x] Windmills to Wind Turbines (post mills, tower mills that turn their caps, Dutch drainage mills, 3-blade turbines)
 - [ ] Dams (earth banks, Roman stone dams, arch dams that push water into the canyon walls, concrete gravity dams)
 - [x] Submarines (Drebbel's rowing boat, Turtle, ballast tanks, diesel-electric, nuclear)
-- [ ] Parachutes (da Vinci pyramid, silk canopy, vent holes stop the swinging, square ram-air wings)
+- [x] Parachutes (da Vinci pyramid, silk canopy, vent holes stop the swinging, square ram-air wings)
 - [ ] Skyscrapers (thick stone walls, steel frame carries the weight, elevators, tube structures, outrigger cores)
 - [ ] Rockets (Chinese fire arrows, Goddard's liquid fuel, staging, reusable boosters that land)
 - [ ] Ploughs (digging sticks, ard, iron mouldboard that turns the soil, steel plough, tractors)
