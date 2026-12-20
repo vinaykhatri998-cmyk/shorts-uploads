@@ -1,0 +1,16 @@
+{
+ "title": "How Skyscrapers Evolved",
+ "upload_title": "How Skyscrapers Evolved 🏙️ From Stone Walls to Steel and Wind-Proof Towers #shorts #engineering",
+ "description": "Tall stone buildings needed walls so thick at the bottom there was hardly room inside. Here's how skyscrapers evolved: a steel skeleton that carries the weight so walls can be thin glass, safety elevators whose spring brakes grab the rails if the cable snaps, and a stiff concrete core tied to the outer columns by giant outrigger trusses so the tower resists the wind as one piece. Follow for more!\n\n#shorts #howitevolved #skyscraper #architecture #engineering #history",
+ "tags": ["shorts", "how it evolved", "skyscraper", "steel frame", "elevator", "engineering", "architecture"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "stone", "text": "Tall buildings used to be stacked stone. Every floor sat on the walls below, so the higher you built, the thicker the bottom walls had to be, until there was hardly any room inside.", "hl": ["stone", "thicker"]},
+  {"shot": "steel", "text": "So in 1885, Chicago tried a steel skeleton. Beams and columns carry all the weight down to the ground, so the walls just hang on the frame, thin and full of windows.", "hl": ["steel", "windows"]},
+  {"shot": "lift", "text": "But no one wants to climb thirty floors. So came the safety elevator. If the cable snaps, spring-loaded brakes swing out, bite into the rails, and stop the car.", "hl": ["elevator", "brakes"]},
+  {"shot": "wind", "text": "Higher still, wind became the enemy. So today's towers tie a stiff concrete core to the outer columns with giant trusses, and the whole building fights the wind as one piece.", "hl": ["wind", "core"]},
+  {"shot": "wind", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
