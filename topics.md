@@ -71,7 +71,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Chenab Rail Bridge (highest rail arch, Himalayan winds, blast-proof steel)
 - [x] Panama Canal (mountains in the way, locks that lift ships, landslides)
 - [x] Golden Gate Bridge (deep fast water, fog, building the towers at sea)
-- [ ] Channel Tunnel (digging under the sea, chalk marl layer, meeting in the middle)
+- [x] Channel Tunnel (digging under the sea, chalk marl layer, meeting in the middle)
 - [ ] Hoover Dam (diverting the river, cooling concrete with pipes)
 - [ ] Millau Viaduct (tallest piers, pushing the deck out over the valley)
 - [ ] Atal Tunnel (snow and avalanches, digging through broken rock)
