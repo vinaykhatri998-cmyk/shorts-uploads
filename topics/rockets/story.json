@@ -1,0 +1,17 @@
+{
+ "title": "How Rockets Evolved",
+ "upload_title": "How Rockets Evolved 🚀 From Fire Arrows to Boosters That Land #shorts #engineering",
+ "description": "Let go of a balloon and it shoots forward as the air rushes out backward. Every rocket works the same way. Here's how rockets evolved: Chinese fire arrows that flew wherever they liked, Goddard's 1926 liquid-fuel rocket with a flame that could be controlled, stages that drop their empty weight, and today's boosters that flip around and land to fly again. Follow for more!\n\n#shorts #howitevolved #rocket #space #history #engineering",
+ "tags": ["shorts", "how it evolved", "rocket", "space", "spacex", "history", "engineering"],
+ "pronounce": {},
+ "phonemes": {"Goddard": "ɡˈɑːdɚd"},
+ "fps": 30,
+ "beats": [
+  {"shot": "balloon", "text": "Let go of a balloon and it shoots forward, because the air rushes out the back. Every rocket works the same way.", "hl": ["back", "rocket"]},
+  {"shot": "arrow", "text": "In the 1200s, China tied tubes of gunpowder to arrows. But gunpowder burns all at once, like a firecracker, and the arrows flew wherever they liked.", "hl": ["gunpowder", "firecracker"]},
+  {"shot": "liquid", "text": "So in 1926, Robert Goddard pumped liquid fuel and oxygen into a chamber. Like turning up a gas stove, he could control the flame.", "hl": ["liquid", "control"]},
+  {"shot": "stages", "text": "But a rocket hauling its empty tanks is too heavy for space. So rockets were stacked in stages. Each empty stage drops off, like dumping luggage, and the rest flies faster.", "hl": ["heavy", "stages"]},
+  {"shot": "landing", "text": "And every rocket was thrown away after one flight. Today, boosters flip around, fire their engines, and land upright to fly again.", "hl": ["thrown", "land"]},
+  {"shot": "landing", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
