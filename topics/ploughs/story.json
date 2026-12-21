@@ -1,0 +1,17 @@
+{
+ "title": "How Ploughs Evolved",
+ "upload_title": "How Ploughs Evolved 🚜 From Digging Sticks to Tractors #shorts #history",
+ "description": "Try planting a garden with just a stick and you'll see why farmers needed something better. Here's how ploughs evolved: the ox-drawn ard that only scratched the soil, the curved mouldboard that flips the soil and buries the weeds, John Deere's 1837 polished steel plough that sticky soil slid right off, and tractors that pull many blades at once. Follow for more!\n\n#shorts #howitevolved #plough #farming #history #engineering",
+ "tags": ["shorts", "how it evolved", "plough", "farming", "agriculture", "history", "tractor"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "stick", "text": "Try planting a garden with just a stick. You scratch one tiny hole at a time, and your back gives up first.", "hl": ["stick", "hole"]},
+  {"shot": "ard", "text": "So farmers tied a pointed wooden ard behind an ox. It scratched a line through the soil, but the weeds stayed right on top.", "hl": ["ox", "weeds"]},
+  {"shot": "mould", "text": "So a curved board was added, the mouldboard. Like a spatula flipping a pancake, it turns the soil upside down and buries the weeds.", "hl": ["mouldboard", "flipping"]},
+  {"shot": "steel", "text": "But in sticky prairie soil, iron ploughs clogged with mud. In 1837, John Deere made a polished steel plough, and the soil slid right off.", "hl": ["clogged", "steel"]},
+  {"shot": "tractor", "text": "Still, oxen and horses got tired. Tractors now pull many blades at once, turning a whole field in a single day.", "hl": ["tired", "Tractors"]},
+  {"shot": "tractor", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
