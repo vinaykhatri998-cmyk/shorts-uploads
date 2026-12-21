@@ -1,0 +1,16 @@
+{
+ "title": "How Engineers Built the Millau Viaduct",
+ "upload_title": "How Engineers Built the Millau Viaduct 🌉 The World's Tallest Bridge #shorts #engineering",
+ "description": "The Millau Viaduct in France is the tallest bridge in the world, 343 meters at its highest mast, taller than the Eiffel Tower. Here's how engineers built it: piers cast by self-climbing formwork and kept straight by GPS, a 36,000 ton steel deck pushed out over the valley 60 centimeters at a time, and a deck shaped like an upside-down wing with wind screens to tame the strong winds. Follow for more engineering marvels!\n\n#shorts #engineering #millauviaduct #bridge #france #megaproject",
+ "tags": ["shorts", "engineering", "millau viaduct", "bridge", "france", "tallest bridge", "megaproject"],
+ "pronounce": {},
+ "phonemes": {"Millau": "miːjˈoʊ"},
+ "fps": 30,
+ "beats": [
+  {"shot": "overview", "text": "The Millau Viaduct in France is the tallest bridge in the world. Its highest mast reaches 343 meters, taller than the Eiffel Tower.", "hl": ["tallest", "343"]},
+  {"shot": "piers", "text": "The first problem: building concrete piers up to 245 meters tall, perfectly straight. So each pier was poured inside formwork that climbed itself, rising 4 meters every three days, while GPS checked it never leaned.", "hl": ["climbed", "GPS"]},
+  {"shot": "launch", "text": "Next, no crane could lift a 36,000 ton deck that high. So it was built on land at both ends and pushed out over the valley, 60 centimeters at a time, by hydraulic jacks on top of every pier.", "hl": ["pushed", "jacks"]},
+  {"shot": "wind", "text": "And up there, the wind is fierce. So the deck is shaped like an upside-down aircraft wing that slices through the wind, and screens along the edges shield the cars.", "hl": ["wing", "screens"]},
+  {"shot": "wind", "text": "Follow for more engineering marvels.", "hl": ["Follow"]}
+ ]
+}
