@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Atal Tunnel",
+ "upload_title": "How Engineers Built the Atal Tunnel 🏔️ 9 km Under the Himalayas #shorts #engineering",
+ "description": "Every winter, snow buried the Rohtang Pass and cut a whole Himalayan valley off for six months. So India dug the Atal Tunnel, 9 km straight under the pass, at about 3,000 m. Here's how engineers held up broken rock with sprayed concrete and steel bolts, stopped an icy flood at a fault zone, and roofed the entrances so avalanches slide over the road. Follow for more!\n\n#shorts #engineering #ataltunnel #himalayas #india #tunnel #megaprojects",
+ "tags": ["shorts", "engineering", "atal tunnel", "rohtang", "himalayas", "india", "tunnel", "megaprojects"],
+ "pronounce": {},
+ "phonemes": {"Atal": "ˈʌtəl", "Rohtang": "ɹˈoʊtɑːŋ"},
+ "fps": 30,
+ "beats": [
+  {"shot": "snow", "text": "Every winter, snow buries the Rohtang Pass in the Himalayas, and the valley behind it was cut off for six months.", "hl": ["snow", "cut"]},
+  {"shot": "mountain", "text": "So India dug the Atal Tunnel, nine kilometers straight under the pass.", "hl": ["Tunnel", "nine"]},
+  {"shot": "rock", "text": "But this rock is broken, like a stack of crushed biscuits. Dig too much at once, and the roof caves in.", "hl": ["broken", "caves"]},
+  {"shot": "natm", "text": "So they blasted only a few meters at a time, sprayed concrete onto the fresh rock, and drove long steel bolts deep inside, pinning the loose pieces together.", "hl": ["sprayed", "bolts"]},
+  {"shot": "water", "text": "Then they hit a fault, and icy water gushed in, like a burst pipe. Pumps drained it, and grout sealed the cracks.", "hl": ["water", "sealed"]},
+  {"shot": "avalanche", "text": "Avalanches roar down onto the entrances, so concrete snow sheds let the snow slide right over the road.", "hl": ["Avalanches", "over"]},
+  {"shot": "avalanche", "text": "Now a drive that took hours takes ten minutes, all year round. Follow for more.", "hl": ["ten", "Follow"]}
+ ]
+}
