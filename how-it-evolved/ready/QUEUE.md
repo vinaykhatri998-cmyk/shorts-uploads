@@ -60,6 +60,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] chunnel | How Engineers Built the Channel Tunnel | 2026-12-20 https://youtube.com/shorts/VnOV8k0uT4c (public, API)
 - [x] parachutes | How Parachutes Evolved | 2026-12-21 https://youtube.com/shorts/6-X36JBNUIc (public, API)
 - [x] hoover | How Engineers Built the Hoover Dam | 2026-12-21 https://youtube.com/shorts/Y7HNoQVSQ3U (public, API)
-- [ ] skyscrapers | How Skyscrapers Evolved
+- [x] skyscrapers | How Skyscrapers Evolved | 2026-12-21 https://youtube.com/shorts/MB8rxWKu2mU (public, API)
 - [ ] millau | How Engineers Built the Millau Viaduct
 - [ ] rockets | How Rockets Evolved
