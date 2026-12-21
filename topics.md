@@ -73,7 +73,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Golden Gate Bridge (deep fast water, fog, building the towers at sea)
 - [x] Channel Tunnel (digging under the sea, chalk marl layer, meeting in the middle)
 - [x] Hoover Dam (diverting the river, cooling concrete with pipes)
-- [ ] Millau Viaduct (tallest piers, pushing the deck out over the valley)
+- [x] Millau Viaduct (tallest piers, pushing the deck out over the valley)
 - [ ] Atal Tunnel (snow and avalanches, digging through broken rock)
 - [ ] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
 - [ ] Palm Jumeirah (building islands from sand, waves, breakwater)
