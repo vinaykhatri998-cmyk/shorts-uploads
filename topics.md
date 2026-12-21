@@ -90,7 +90,7 @@ rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both
 - [x] Parachutes (da Vinci pyramid, silk canopy, vent holes stop the swinging, square ram-air wings)
 - [x] Skyscrapers (thick stone walls, steel frame carries the weight, elevators, tube structures, outrigger cores)
 - [x] Rockets (Chinese fire arrows, Goddard's liquid fuel, staging, reusable boosters that land)
-- [ ] Ploughs (digging sticks, ard, iron mouldboard that turns the soil, steel plough, tractors)
+- [x] Ploughs (digging sticks, ard, iron mouldboard that turns the soil, steel plough, tractors)
 - [ ] Water Pumps (shaduf, Archimedes screw, piston hand pump, steam pumps, electric centrifugal pump)
 - [ ] Microscopes (water drop lens, Hooke's compound microscope, Leeuwenhoek, achromatic lenses, electron microscope)
 - [ ] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
