@@ -2006,7 +2006,7 @@ def shot_wind():
     label(cams, "TWIST", 31, 59, bad=True)
     label(cams, "SHAKES APART", 98, 128, bad=True)
     label(cams, "OPEN TRUSS", 176, 197)
-    label(cams, "LETS WIND THROUGH", 240, N)
+    label(cams, "WIND PASSES", 240, N)
 
 
 def shot_tower():
