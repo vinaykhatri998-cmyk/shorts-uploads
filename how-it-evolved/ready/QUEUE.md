@@ -63,5 +63,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] skyscrapers | How Skyscrapers Evolved | 2026-12-21 https://youtube.com/shorts/MB8rxWKu2mU (public, API)
 - [x] millau | How Engineers Built the Millau Viaduct | 2026-12-21 https://youtube.com/shorts/uZ1YfXF9LJM (public, API)
 - [x] rockets | How Rockets Evolved | 2026-12-22 https://youtube.com/shorts/X8ipHuEdD8w (public, API)
-- [ ] atal | How Engineers Built the Atal Tunnel
+- [x] atal | How Engineers Built the Atal Tunnel | 2026-12-22 https://youtube.com/shorts/oYf_Q-Cb5cg (public, API)
 - [ ] ploughs | How Ploughs Evolved
