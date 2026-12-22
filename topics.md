@@ -76,7 +76,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Millau Viaduct (tallest piers, pushing the deck out over the valley)
 - [x] Atal Tunnel (snow and avalanches, digging through broken rock)
 - [x] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
-- [ ] Palm Jumeirah (building islands from sand, waves, breakwater)
+- [x] Palm Jumeirah (building islands from sand, waves, breakwater)
 - [ ] Gotthard Base Tunnel (heat deep under the Alps, hard rock)
 - [ ] Bandra-Worli Sea Link (building in the sea, monsoon waves)
 - [ ] Three Gorges Dam (ship lift, flood control)
