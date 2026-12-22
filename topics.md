@@ -75,7 +75,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Hoover Dam (diverting the river, cooling concrete with pipes)
 - [x] Millau Viaduct (tallest piers, pushing the deck out over the valley)
 - [x] Atal Tunnel (snow and avalanches, digging through broken rock)
-- [ ] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
+- [x] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
 - [ ] Palm Jumeirah (building islands from sand, waves, breakwater)
 - [ ] Gotthard Base Tunnel (heat deep under the Alps, hard rock)
 - [ ] Bandra-Worli Sea Link (building in the sea, monsoon waves)
