@@ -91,7 +91,7 @@ rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both
 - [x] Skyscrapers (thick stone walls, steel frame carries the weight, elevators, tube structures, outrigger cores)
 - [x] Rockets (Chinese fire arrows, Goddard's liquid fuel, staging, reusable boosters that land)
 - [x] Ploughs (digging sticks, ard, iron mouldboard that turns the soil, steel plough, tractors)
-- [ ] Water Pumps (shaduf, Archimedes screw, piston hand pump, steam pumps, electric centrifugal pump)
+- [x] Water Pumps (shaduf, Archimedes screw, piston hand pump, steam pumps, electric centrifugal pump)
 - [ ] Microscopes (water drop lens, Hooke's compound microscope, Leeuwenhoek, achromatic lenses, electron microscope)
 - [ ] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
 - [ ] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
