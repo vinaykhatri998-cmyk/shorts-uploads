@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Akashi Kaikyo Bridge",
+ "upload_title": "How Engineers Built the Akashi Kaikyo Bridge 🌉 Japan's 2 km Span #shorts #engineering",
+ "description": "Hang a rope between two chairs and it sags and swings at the slightest push. Now stretch it nearly 2 km over a stormy sea. Here's how engineers built Japan's Akashi Kaikyo Bridge: steel caissons filled with concrete that stays together underwater, an open truss deck with fins so typhoon winds pass through, pendulum dampers inside the towers, and an earthquake that made the bridge a meter longer. Follow for more!\n\n#shorts #engineering #akashikaikyo #bridge #japan #megaprojects",
+ "tags": ["shorts", "engineering", "akashi kaikyo bridge", "suspension bridge", "japan", "bridge", "megaprojects"],
+ "pronounce": {},
+ "phonemes": {"Akashi": "ɑːkˈɑːʃi", "Kaikyo": "kˈaɪkjoʊ"},
+ "fps": 30,
+ "beats": [
+  {"shot": "rope", "text": "Hang a rope between two chairs and it sags and swings at the slightest push. Now stretch it two kilometers over a stormy sea.", "hl": ["sags", "two"]},
+  {"shot": "rope", "text": "That's Japan's Akashi Kaikyo Bridge.", "hl": ["Akashi"]},
+  {"shot": "caisson", "text": "Its towers stand in deep water with currents like a flooded river. Normal concrete would just wash away, so engineers sank giant steel cans and filled them with special concrete that stays together underwater, like honey.", "hl": ["wash", "honey"]},
+  {"shot": "wind", "text": "Typhoon winds can twist a long, solid deck until it shakes apart. So the deck is an open steel truss, like a fence that lets the wind pass through.", "hl": ["twist", "truss"]},
+  {"shot": "tower", "text": "The tall towers swayed too, so heavy pendulums inside swing the opposite way and cancel the motion.", "hl": ["swayed", "pendulums"]},
+  {"shot": "quake", "text": "Then in 1995, an earthquake pushed the towers almost a meter apart. So the bridge was simply built a meter longer.", "hl": ["earthquake", "longer"]},
+  {"shot": "quake", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

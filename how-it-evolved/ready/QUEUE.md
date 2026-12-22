@@ -65,3 +65,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] rockets | How Rockets Evolved | 2026-12-22 https://youtube.com/shorts/X8ipHuEdD8w (public, API)
 - [x] atal | How Engineers Built the Atal Tunnel | 2026-12-22 https://youtube.com/shorts/oYf_Q-Cb5cg (public, API)
 - [ ] ploughs | How Ploughs Evolved
+- [ ] akashi | How Engineers Built the Akashi Kaikyo Bridge
