@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Palm Jumeirah",
+ "upload_title": "How Engineers Built the Palm Jumeirah 🌴 An Island Made of Sand #shorts #engineering",
+ "description": "Build a sandcastle by the sea and one wave flattens it. So how did Dubai build a whole island out of sand? Ships sprayed sand from the sea floor in a high arc, placed by GPS. An 11 km wall of rock breaks the waves before they reach the sand. Giant vibrating probes shook the loose sand until it packed tight enough to hold buildings. And gaps cut into the wall let the tide flush the trapped water clean. Follow for more!\n\n#shorts #engineering #palmjumeirah #dubai #megaprojects #island",
+ "tags": ["shorts", "engineering", "palm jumeirah", "dubai", "artificial island", "megaprojects"],
+ "pronounce": {},
+ "phonemes": {"Jumeirah": "dʒuːmˈɛəɹə", "Dubai": "duːbˈaɪ"},
+ "fps": 30,
+ "beats": [
+  {"shot": "castle", "text": "Build a sandcastle by the sea and one wave flattens it. Yet in Dubai, engineers built an island the size of a town, out of sand.", "hl": ["flattens", "island"]},
+  {"shot": "castle", "text": "That's the Palm Jumeirah.", "hl": ["Palm"]},
+  {"shot": "spray", "text": "Sand dumped from a ship just drifts away in the current. So dredger ships sprayed it high through the air, like a garden hose, landing it exactly where GPS said.", "hl": ["drifts", "sprayed"]},
+  {"shot": "wall", "text": "But waves would wash the island away, like your sandcastle. So an eleven kilometer wall of rock was built around it, breaking each wave before it reaches the sand.", "hl": ["wash", "rock"]},
+  {"shot": "probe", "text": "Loose sand is like sugar in a jar. Shake it and it settles, so buildings would sink. So giant vibrating probes shook the sand until the grains packed tight.", "hl": ["sink", "packed"]},
+  {"shot": "flush", "text": "The wall also trapped the water inside, and it went stale. So gaps were cut in it, letting the tide flush it clean.", "hl": ["stale", "flush"]},
+  {"shot": "flush", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

@@ -67,3 +67,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] ploughs | How Ploughs Evolved | 2026-12-22 https://youtube.com/shorts/rZ00V0kI6tE (public, API)
 - [x] akashi | How Engineers Built the Akashi Kaikyo Bridge | 2026-12-22 https://youtube.com/shorts/Uxrs916_9UY (public, API)
 - [ ] pumps | How Water Pumps Evolved
+- [ ] palm | How Engineers Built the Palm Jumeirah

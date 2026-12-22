@@ -1,0 +1,2792 @@
+# ---------------------------------------------------------------- Taipei 101 shots (detailed style)
+def facade(name, glass="#6E95B8", frame="#A9B4BF", scale=(22, 22, 60), emit_win=0.0, win_col="#FFD27A"):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    p = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = scale
+    br = nt.nodes.new("ShaderNodeTexBrick")
+    br.offset = 0.0
+    br.inputs["Color1"].default_value = lin(glass)
+    br.inputs["Color2"].default_value = lin(glass)
+    br.inputs["Mortar"].default_value = lin(frame)
+    br.inputs["Mortar Size"].default_value = 0.035
+    br.inputs["Brick Width"].default_value = 0.5
+    br.inputs["Row Height"].default_value = 0.25
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], br.inputs["Vector"])
+    nt.links.new(br.outputs["Color"], p.inputs["Base Color"])
+    p.inputs["Metallic"].default_value = 0.55
+    p.inputs["Roughness"].default_value = 0.18
+    if emit_win:
+        br.inputs["Color1"].default_value = lin("#10161F")
+        br.inputs["Color2"].default_value = lin(win_col)
+        br.inputs["Bias"].default_value = -0.35
+        nt.links.new(br.outputs["Color"], p.inputs["Emission Color"])
+        p.inputs["Emission Strength"].default_value = emit_win
+    return m
+
+
+GLASS = facade("glass_b")
+GLASSN = facade("glassn_b", glass="#1E2A3A", frame="#3A434E", emit_win=3.0)
+STEELB = mat("steel_b", "#C9CED4", rough=0.25, metal=0.9)
+CONC = mat("conc_b", "#B9B4AA", rough=0.8, noise=("#A8A398", 30))
+CONCD = mat("concd_b", "#8E8A82", rough=0.8, noise=("#7E7A72", 30))
+SANDB = mat("sand_b", "#E2C48E", rough=0.9, noise=("#D3B27A", 3))
+DUNE = mat("dune_b", "#D9B57A", rough=0.9, noise=("#C9A46A", 2))
+SOFT1 = mat("soft1_b", "#C9A06A", noise=("#B88F5A", 8))
+SOFT2 = mat("soft2_b", "#B08A5A", noise=("#9C784C", 8))
+SOFT3 = mat("soft3_b", "#9C7A52", noise=("#8A6A44", 8))
+SALT = mat("salt_b", "#7FB0C8", noise=("#6E9FB8", 6))
+ROAD = mat("road_b", "#3A3D42", rough=0.7)
+BLDG = [mat("bl%d" % i, c, rough=0.7) for i, c in enumerate(["#E9DCC6", "#D8CBB2", "#CFC6B8", "#E3D5BC"])]
+BLDG_G = [facade("blg%d" % i, glass=c, scale=(8, 8, 16)) for i, c in enumerate(["#6F94B4", "#7D9DB0"])]
+FRICT = mat("frict_b", "#4FD8FF", emit=2.5)
+FRICT.shadow_method = "NONE"
+WINDM = mat("wind_b", "#BFE9FF", emit=1.5, alpha=0.85)
+WINDM.shadow_method = "NONE"
+VORT = mat("vort_b", "#FFFFFF", emit=1.2, alpha=0.6)
+VORT.shadow_method = "NONE"
+CONCF = mat("concf_b", "#C9C3B6", emit=0.8)
+CONCF.shadow_method = "NONE"
+ICE = mat("ice_b", "#D8F3FF", rough=0.05, alpha=0.6, emit=0.4)
+YELLOW = mat("yel_b", "#F2B632", rough=0.4)
+REDL = mat("redl_b", "#FF3B30", emit=6.0)
+REDL.shadow_method = "NONE"
+LAMP = mat("lamp_b", "#FFE7B0", emit=8.0)
+LAMP.shadow_method = "NONE"
+YEARB = mat("yr_b", "#F2C14E", emit=1.2)
+YEARB.shadow_method = "NONE"
+
+def empty(loc):
+    bpy.ops.object.empty_add(location=loc)
+    return bpy.context.object
+
+
+def show_at(o, f):
+    o.hide_render = True
+    o.keyframe_insert("hide_render", frame=1)
+    o.keyframe_insert("hide_render", frame=max(1, f - 1))
+    o.hide_render = False
+    o.keyframe_insert("hide_render", frame=f)
+
+
+def hide_at(o, f):
+    o.hide_render = False
+    o.keyframe_insert("hide_render", frame=1)
+    o.keyframe_insert("hide_render", frame=max(1, f - 1))
+    o.hide_render = True
+    o.keyframe_insert("hide_render", frame=f)
+
+
+def sunset(strength=0.9, sun_e=4.0):
+    w = bpy.context.scene.world.node_tree
+    ramp = [n for n in w.nodes if n.type == "VALTORGB"][0]
+    ramp.color_ramp.elements[0].color = lin("#F3C79A")
+    ramp.color_ramp.elements[1].color = lin("#6F98C8")
+    w.nodes["Background"].inputs["Strength"].default_value = strength
+    s = sun_obj()
+    s.rotation_euler = (math.radians(70), 0, math.radians(-50))
+    s.data.energy = sun_e
+    s.data.color = (1.0, 0.85, 0.68)
+
+
+# ---------------------------------------------------------------- Rockets (new story style: fail first, analogy, fast cuts, labels)
+GRASSR = mat("grass_r", "#7E9A56", rough=0.95, noise=("#6A8648", 4))
+DIRT = mat("dirt_r", "#A88A62", rough=0.95, noise=("#94764E", 6))
+SNOWR = mat("snow_r", "#F2F5F8", rough=0.6, noise=("#E2E6EA", 5))
+CONCR = mat("conc_r", "#B9B4AA", rough=0.8, noise=("#A8A398", 20))
+SEA = flowing("sea_r", "#2B6E96", "#4F94BA", scale=1.5, speed=(0.4, 0.2, 0))
+BODYW = mat("body_r", "#F2F2EE", rough=0.35)
+BODYB = mat("bodyb_r", "#2C2F33", rough=0.4, metal=0.4)
+SOOT = mat("soot_r", "#5A5650", rough=0.8, noise=("#3E3A36", 10))
+FLAME = mat("flame_r", "#FF8A2A", emit=8.0, alpha=0.9)
+FLAME.shadow_method = "NONE"
+FCORE = mat("fcore_r", "#FFF2C8", emit=14.0)
+FCORE.shadow_method = "NONE"
+SMK = mat("smk_r", "#D8D6D2", rough=1.0, alpha=0.75)
+SMK.shadow_method = "NONE"
+AIRJ = mat("airj_r", "#BFF3FF", emit=2.4, alpha=0.85)
+AIRJ.shadow_method = "NONE"
+BALL = mat("balloon_r", "#E8352C", rough=0.25, spec=0.6)
+BAMBOO = mat("bamboo_r", "#C9A45A", rough=0.6, noise=("#B08A44", 12))
+PAPERR = mat("paper_r", "#B8282A", rough=0.7)
+FEATH = mat("feath_r", "#F2EEE4", rough=0.9)
+SPARKR = mat("spark_r", "#FFD27A", emit=10.0)
+SPARKR.shadow_method = "NONE"
+FLASHR = mat("flash_r", "#FFE7A0", emit=16.0, alpha=0.85)
+FLASHR.shadow_method = "NONE"
+LOXB = mat("lox_r", "#6FC3FF", emit=1.2, alpha=0.8)
+LOXB.shadow_method = "NONE"
+FUELR = mat("fuel_r", "#FF6A3C", emit=1.2, alpha=0.8)
+FUELR.shadow_method = "NONE"
+TANKG = mat("tankg_r", "#CFEFFF", alpha=0.25, rough=0.1)
+TANKG.shadow_method = "NONE"
+PIPER = mat("pipe_r", "#B8BEC4", rough=0.3, metal=0.9)
+STOVE = mat("stove_r", "#2C2F33", rough=0.4, metal=0.6)
+BLUEF = mat("bluef_r", "#4FA8FF", emit=6.0, alpha=0.85)
+BLUEF.shadow_method = "NONE"
+LBAD = mat("lbad_r", "#FF4A3A", emit=3.0)
+LGOOD = mat("lgood_r", "#FFD24A", emit=3.0)
+SUIT = [mat("suit%d_r" % i, c, rough=0.5) for i, c in enumerate(("#8A4A2A", "#2E5EAA", "#4A6A3A"))]
+TREER = mat("tree_r", "#3E6A36", rough=0.9)
+
+
+def cuts(spec):
+    """Hard camera cuts. spec: [(frame, loc, target, lens, loc_end, target_end)] - each camera drifts until the next cut."""
+    sc = bpy.context.scene
+    cams = []
+    for i, (f, l, t, lens, l2, t2) in enumerate(spec):
+        f1 = spec[i + 1][0] - 1 if i + 1 < len(spec) else N
+        cam, tg = camera(l, t, lens)
+        key(cam, "location", max(1, f), l)
+        key(cam, "location", f1, l2 or l)
+        key(tg, "location", max(1, f), t)
+        key(tg, "location", f1, t2 or t)
+        m = sc.timeline_markers.new("cut%d" % i, frame=max(1, f))
+        m.camera = cam
+        cams.append((f, f1, cam, lens))
+    sc.camera = cams[0][2]
+    return cams
+
+
+def label(cams, text, f0, f1, bad=False, size=0.42):
+    """Keyword label pinned near the top of whichever camera is live at f0."""
+    cam = [c for c in cams if c[0] <= f0 <= c[1]][-1]
+    dist = 5.0
+    half = dist * 19.85 / cam[3]
+    t = text3d(text, (0, half * 0.5, -dist), size=size * half / 3.5, m=LBAD if bad else LGOOD, rot=(0, 0, 0), extrude=0.03)
+    t.parent = cam[2]
+    pop_in(t, f0, 6)
+    pop_out(t, min(f1, cam[1] - 1), 5)
+    return t
+
+
+def puffs(src, f0, f1, every=2, m=SMK, r=(0.2, 0.45), drift=(0, 0, 1.2), spread=0.4, life=36, seed=0):
+    rnd = random.Random(seed)
+    f = f0
+    while f < f1:
+        x, y, z = src(f) if callable(src) else src
+        b = ball(rnd.uniform(*r), (x, y, z), m, seg=10)
+        key(b, "scale", 1, (0, 0, 0))
+        key(b, "scale", f, (0, 0, 0))
+        key(b, "scale", f + 3, (1, 1, 1))
+        key(b, "location", f, (x, y, z))
+        key(b, "location", f + life, (x + drift[0] + rnd.uniform(-spread, spread), y + drift[1] + rnd.uniform(-spread, spread), z + drift[2]))
+        key(b, "scale", f + life - 6, (2.2, 2.2, 2.2))
+        key(b, "scale", f + life, (0, 0, 0))
+        f += every
+
+
+def flame(parent, z, r=0.25, L=1.2, f0=1, f1=None, flicker=True, down=True):
+    f1 = f1 or N
+    F = empty((0, 0, z))
+    F.parent = parent
+    F.location = (0, 0, z)
+    o = cyl(r, L, (0, 0, -L / 2 if down else L / 2), FLAME, verts=16, r2=0.02)
+    o.parent = F
+    o.location = (0, 0, -L / 2 if down else L / 2)
+    if not down:
+        o.rotation_euler = (math.pi, 0, 0)
+    c = cyl(r * 0.5, L * 0.55, (0, 0, 0), FCORE, verts=12, r2=0.01)
+    c.parent = F
+    c.location = (0, 0, -L * 0.27 if down else L * 0.27)
+    if not down:
+        c.rotation_euler = (math.pi, 0, 0)
+    key(F, "scale", 1, (0, 0, 0))
+    key(F, "scale", max(1, f0 - 1), (0, 0, 0))
+    k = 0
+    f = f0
+    while f < f1:
+        s = 1.0 + (0.12 if k % 2 else -0.08) if flicker else 1.0
+        key(F, "scale", f, (1, 1, s))
+        f += 3
+        k += 1
+    key(F, "scale", f1, (1, 1, 1))
+    key(F, "scale", f1 + 3, (0, 0, 0))
+    return F
+
+
+def rocket(h=4.0, r=0.3, stages=1, fins=True, legs=False, gridfins=False):
+    """Modern rocket along +z, base at origin. Returns (group, [stage groups bottom->top])."""
+    R = empty((0, 0, 0))
+    st = []
+    z = 0.0
+    for s in range(stages):
+        hs = h * (0.62 if (stages > 1 and s == 0) else (0.38 if stages > 1 else 1.0))
+        S = empty((0, 0, z))
+        S.parent = R
+        S.location = (0, 0, z)
+        b = cyl(r, hs, (0, 0, hs / 2), BODYW, verts=32)
+        b.parent = S
+        b.location = (0, 0, hs / 2)
+        band = cyl(r * 1.01, 0.08, (0, 0, hs - 0.1), BODYB, verts=32)
+        band.parent = S
+        band.location = (0, 0, hs - 0.1)
+        if s == 0:
+            n = cyl(r * 0.6, 0.3, (0, 0, -0.1), SOOT, verts=20, r2=r * 0.9)
+            n.parent = S
+            n.location = (0, 0, -0.1)
+            if fins:
+                for k in range(4):
+                    a = k * math.pi / 2
+                    fn = box((0.04, 0.4, 0.6), (math.cos(a) * (r + 0.15), math.sin(a) * (r + 0.15), 0.3), BODYB)
+                    fn.rotation_euler = (0, 0, a + math.pi / 2)
+                    fn.parent = S
+                    fn.location = (math.cos(a) * (r + 0.15), math.sin(a) * (r + 0.15), 0.3)
+            if gridfins:
+                for k in range(4):
+                    a = k * math.pi / 2 + math.pi / 4
+                    g = box((0.35, 0.05, 0.3), (math.cos(a) * (r + 0.17), math.sin(a) * (r + 0.17), hs - 0.35), BODYB)
+                    g.rotation_euler = (0, 0, a + math.pi / 2)
+                    g.parent = S
+                    g.location = (math.cos(a) * (r + 0.17), math.sin(a) * (r + 0.17), hs - 0.35)
+        if s == stages - 1:
+            cone = cyl(r, r * 3.2, (0, 0, hs + r * 1.6), BODYW, verts=32, r2=0.02)
+            cone.parent = S
+            cone.location = (0, 0, hs + r * 1.6)
+        st.append(S)
+        z += hs
+    return R, st
+
+
+def sky_day(strength=1.0, top="#4F8CC9", bottom="#DCEAF4"):
+    w = bpy.context.scene.world.node_tree
+    ramp = [n for n in w.nodes if n.type == "VALTORGB"][0]
+    ramp.color_ramp.elements[0].color = lin(bottom)
+    ramp.color_ramp.elements[1].color = lin(top)
+    w.nodes["Background"].inputs["Strength"].default_value = strength
+    s = sun_obj()
+    s.rotation_euler = (math.radians(45), 0, math.radians(-35))
+    s.data.energy = 3.8
+
+
+def field(m=GRASSR, trees=200, seed=1, size=200):
+    box((size, size, 0.02), (0, 0, -0.01), m)
+    rnd = random.Random(seed)
+    tv, tf = [], []
+    for i in range(trees):
+        x, y = rnd.uniform(-60, 60), rnd.uniform(8, 80)
+        h = rnd.uniform(1.0, 2.4)
+        n0 = len(tv)
+        tv += [(x - h * 0.4, y, 0), (x + h * 0.4, y - h * 0.3, 0), (x + h * 0.1, y + h * 0.4, 0), (x, y, h * 1.6)]
+        tf += [(n0, n0 + 1, n0 + 3), (n0 + 1, n0 + 2, n0 + 3), (n0 + 2, n0, n0 + 3)]
+    me = bpy.data.meshes.new("trees")
+    me.from_pydata(tv, [], tf)
+    me.materials.append(TREER)
+    o = bpy.data.objects.new("trees", me)
+    bpy.context.collection.objects.link(o)
+
+
+def along(o, pts, f0, f1, roll=0.0):
+    """Move o through pts between f0 and f1, nose (+z) pointing along the path."""
+    n = len(pts) - 1
+    for i, p in enumerate(pts):
+        f = f0 + round((f1 - f0) * i / n)
+        q = Vector(pts[min(i + 1, n)]) - Vector(pts[max(i - 1, 0)])
+        key(o, "location", f, p)
+        e = q.to_track_quat("Z", "Y").to_euler()
+        e.z += roll * i
+        key(o, "rotation_euler", f, tuple(e))
+
+
+def shot_balloon():
+    sky_day()
+    field()
+    fs, fb, fr = 45, 99, 140
+    B = empty((-3.0, 0, 1.6))
+    bl = ball(0.45, (0, 0, 0), BALL, seg=32)
+    bl.scale = (1.25, 1, 1)
+    bl.parent = B
+    kn = cyl(0.08, 0.2, (-0.6, 0, 0), BALL, verts=12, r2=0.03, rot=(0, math.radians(90), 0))
+    kn.parent = B
+    pts = [(-3.0 + 0.09 * i, 0.25 * math.sin(i * 0.5), 1.6 + 0.2 * math.sin(i * 0.3)) for i in range(0, 140)]
+    for i, p in enumerate(pts):
+        if i % 6 == 0:
+            key(B, "location", fs + i, p)
+    key(B, "location", 1, pts[0])
+    key(B, "scale", fs, (1, 1, 1))
+    key(B, "scale", fs + 140, (0.6, 0.6, 0.6))
+    # air rushing out of the back
+    for i in range(140):
+        f = fs + i
+        k = min(len(pts) - 1, f - fs)
+        x, y, z = pts[k]
+        b = ball(0.035, (x - 0.7, y, z), AIRJ, seg=8)
+        key(b, "scale", 1, (0, 0, 0))
+        key(b, "scale", f, (0, 0, 0))
+        key(b, "scale", f + 1, (1, 1, 1))
+        key(b, "location", f, (x - 0.7, y, z))
+        key(b, "location", f + 14, (x - 2.2, y + random.Random(i).uniform(-0.3, 0.3), z + random.Random(i + 9).uniform(-0.3, 0.3)))
+        key(b, "scale", f + 14, (0, 0, 0))
+    # same idea: a rocket lifting off, exhaust down, rocket up
+    R, st = rocket(h=3.0, r=0.22)
+    R.location = (40.0, 0, 0)
+    key(R, "location", fr + 10, (40.0, 0, 0.3))
+    key(R, "location", N, (40.0, 0, 3.0))
+    flame(R, -0.2, r=0.22, L=2.4, f0=fr + 4)
+    puffs((40.0, 0, 0.2), fr + 4, N, every=2, drift=(0, 0, 0.6), spread=1.6, seed=2)
+    box((3, 3, 0.2), (40, 0, -0.05), CONCR)
+    cams = cuts([(1, (-2.0, -2.8, 1.9), (-3.0, 0, 1.6), 35, (-1.8, -2.8, 1.9), (-2.8, 0, 1.6)),
+                 (fs, (-1.0, -6.0, 2.2), (-3.0, 0, 1.6), 30, (1.5, -6.0, 2.2), (1.0, 0, 1.6)),
+                 (fb - 8, (pts[60][0] - 3.2, -1.2, 1.9), (pts[60][0], 0, 1.6), 32, (pts[95][0] - 3.2, -1.2, 1.9), (pts[95][0], 0, 1.6)),
+                 (fr, (43.5, -6.0, 1.2), (40.0, 0, 2.0), 26, (43.5, -6.0, 2.4), (40.0, 0, 3.4))])
+    label(cams, "AIR OUT BACK", fb, fr - 2)
+    label(cams, "SAME PUSH", fr + 12, N)
+
+
+def fire_arrow():
+    A = empty((0, 0, 0))
+    s = cyl(0.025, 1.6, (0, 0, 0), BAMBOO, verts=8)
+    s.parent = A
+    tip = cyl(0.05, 0.14, (0, 0, 0.86), mat("iron_r", "#4A4C50", metal=0.8), verts=8, r2=0.0)
+    tip.parent = A
+    tube = cyl(0.07, 0.36, (0.07, 0, 0.45), PAPERR, verts=16)
+    tube.parent = A
+    for k in range(3):
+        a = k * math.tau / 3
+        fe = box((0.01, 0.12, 0.26), (math.cos(a) * 0.05, math.sin(a) * 0.05, -0.68), FEATH)
+        fe.rotation_euler = (0, 0, a)
+        fe.parent = A
+    return A
+
+
+def sparks_from(o_path, f0, f1, seed=0, n_per=2):
+    rnd = random.Random(seed)
+    for f in range(f0, f1, 2):
+        p = o_path(f)
+        for k in range(n_per):
+            b = ball(0.025, p, SPARKR, seg=6)
+            key(b, "scale", 1, (0, 0, 0))
+            key(b, "scale", f, (0, 0, 0))
+            key(b, "scale", f + 1, (1, 1, 1))
+            key(b, "location", f, p)
+            key(b, "location", f + 10, (p[0] + rnd.uniform(-0.4, 0.4), p[1] + rnd.uniform(-0.4, 0.4), p[2] - rnd.uniform(0.1, 0.5)))
+            key(b, "scale", f + 10, (0, 0, 0))
+
+
+def shot_arrow():
+    sky_day(top="#6E8EB8", bottom="#F2D8B0")
+    field(m=DIRT, trees=120, seed=3)
+    f1200, ftube, fall, ffire, fwild = 15, 46, 133, 196, 248
+    # a wall and a straw target the arrows will miss
+    for i in range(10):
+        box((1.0, 0.5, 1.2), (-4.5 + i * 1.02, 14, 0.6), mat("wall_r", "#B8A88A", noise=("#A09070", 8)), bevel=0.04)
+    tg = cyl(1.0, 0.25, (3.0, 9.0, 1.4), mat("straw_r", "#D6B46A", noise=("#B8964E", 10)), verts=32, rot=(math.radians(90), 0, 0))
+    torus(0.6, 0.05, (3.0, 8.87, 1.4), LBAD, rot=(math.radians(90), 0, 0))
+    stand = box((0.1, 0.1, 1.4), (3.0, 9.2, 0.7), BAMBOO)
+    # close-up arrow on a rack
+    A0 = fire_arrow()
+    A0.location = (0, 0, 1.2)
+    A0.rotation_euler = (0, math.radians(80), 0)
+    t = text3d("1200s", (-0.5, 0.6, 2.3), size=0.45, m=YEARB, rot=(math.radians(90), 0, 0), extrude=0.06)
+    pop_in(t, f1200, 6)
+    pop_out(t, fall - 20, 6)
+    # firecracker: everything burns at once
+    FC = empty((20, 0, 0.3))
+    fc = cyl(0.12, 0.5, (0, 0, 0), PAPERR, verts=20)
+    fc.parent = FC
+    fuse = cyl(0.01, 0.2, (0, 0, 0.35), mat("fuse_r", "#5A3A22"), verts=6)
+    fuse.parent = FC
+    pop_out(fc, ffire + 16, 2)
+    fl = ball(0.6, (20, 0, 0.3), FLASHR, seg=16)
+    key(fl, "scale", 1, (0, 0, 0))
+    key(fl, "scale", ffire + 16, (0, 0, 0))
+    key(fl, "scale", ffire + 20, (1.8, 1.8, 1.8))
+    key(fl, "scale", ffire + 30, (0, 0, 0))
+    rnd = random.Random(5)
+    for i in range(30):
+        d = ball(0.05, (20, 0, 0.3), PAPERR, seg=6)
+        key(d, "scale", 1, (0, 0, 0))
+        key(d, "scale", ffire + 16, (0, 0, 0))
+        key(d, "scale", ffire + 17, (1, 1, 1))
+        key(d, "location", ffire + 16, (20, 0, 0.3))
+        key(d, "location", ffire + 40, (20 + rnd.uniform(-2, 2), rnd.uniform(-2, 2), rnd.uniform(0.0, 2.5)))
+    puffs((20, 0, 0.4), ffire + 18, ffire + 30, every=2, spread=1.2, seed=7)
+    sparks_from(lambda f: (20, 0, 0.6 - 0.2 * (f - ffire) / 16), ffire, ffire + 16, seed=3, n_per=1)
+    # three arrows flying wherever they like
+    paths = []
+    for k in range(3):
+        rr = random.Random(10 + k)
+        pts = []
+        x, y, z = -1.5 + k * 0.6, -1.0, 1.0
+        vx, vy, vz = rr.uniform(-0.05, 0.08), 0.22, 0.1
+        for i in range(40):
+            vx += rr.uniform(-0.05, 0.05)
+            vz += rr.uniform(-0.05, 0.035)
+            vy += rr.uniform(-0.03, 0.02)
+            x, y, z = x + vx, y + vy, max(0.05, z + vz)
+            pts.append((x, y, z))
+        paths.append(pts)
+        A = fire_arrow()
+        show_at_list = [A] + list(A.children)
+        along(A, pts, fwild, fwild + 70)
+        for o in A.children:
+            show_at(o, fwild)
+        sparks_from(lambda f, p=pts: p[min(39, max(0, int((f - fwild) / 70 * 39)))], fwild, fwild + 68, seed=k, n_per=1)
+    cams = cuts([(1, (1.4, -2.4, 1.6), (0.0, 0, 1.2), 32, (1.2, -2.2, 1.5), (0.1, 0, 1.2)),
+                 (ftube, (0.9, -0.9, 1.35), (0.06, 0, 1.25), 40, (0.8, -0.8, 1.3), (0.06, 0, 1.25)),
+                 (fall - 10, (21.4, -2.0, 0.8), (20.0, 0, 0.4), 32, (21.6, -2.2, 1.0), (20.0, 0, 0.6)),
+                 (fwild - 4, (-1.0, -5.5, 2.6), (0.5, 3.0, 1.3), 26, (0.0, -5.0, 3.0), (1.5, 5.0, 1.0))])
+    label(cams, "ALL AT ONCE", ffire + 14, fwild - 6, bad=True)
+    label(cams, "NO CONTROL", fwild + 36, N, bad=True)
+
+
+def goddard():
+    G = empty((0, 0, 0))
+    def p(o):
+        o.parent = G
+        return o
+    for s in (-1, 1):
+        p(beam((s * 0.35, 0, 0), (s * 0.3, 0, 3.0), 0.03, PIPER))
+        p(beam((0, s * 0.35, 0), (0, s * 0.3, 3.0), 0.03, PIPER))
+    lox = p(cyl(0.16, 0.7, (-0.12, 0, 0.6), TANKG, verts=20))
+    fu = p(cyl(0.16, 0.7, (0.12, 0, 0.6), TANKG, verts=20))
+    lq1 = p(cyl(0.15, 0.68, (-0.12, 0, 0.6), LOXB, verts=20))
+    lq2 = p(cyl(0.15, 0.68, (0.12, 0, 0.6), FUELR, verts=20))
+    ch = p(cyl(0.12, 0.3, (0, 0, 3.0), PIPER, verts=20))
+    nz = p(cyl(0.05, 0.25, (0, 0, 2.72), PIPER, verts=16, r2=0.12))
+    for sx, m in ((-0.12, LOXB), (0.12, FUELR)):
+        p(beam((sx, 0, 0.95), (sx * 0.4, 0, 2.85), 0.015, PIPER))
+    return G, lq1, lq2
+
+
+def shot_liquid():
+    sky_day(top="#7E9EC8", bottom="#EEF2F6")
+    field(m=SNOWR, trees=160, seed=5)
+    f26, fpump, fst, fctl = 13, 59, 159, 223
+    G, l1, l2 = goddard()
+    t = text3d("1926", (-0.9, 0.0, 2.6), size=0.45, m=YEARB, rot=(math.radians(90), 0, math.radians(20)), extrude=0.06)
+    pop_in(t, f26, 6)
+    pop_out(t, fpump - 6, 6)
+    for o, sx in ((l1, -0.12), (l2, 0.12)):
+        key(o, "scale", fpump, (1, 1, 1))
+        key(o, "location", fpump, (sx, 0, 0.6))
+        key(o, "scale", N, (1, 1, 0.45))
+        key(o, "location", N, (sx, 0, 0.6 - 0.68 * 0.275))
+    stream([(-0.12, 0, 0.95), (-0.05, 0, 2.85)], 40, LOXB, t0=fpump, every=3, travel=24, r=0.03)
+    stream([(0.12, 0, 0.95), (0.05, 0, 2.85)], 40, FUELR, t0=fpump + 1, every=3, travel=24, r=0.03)
+    # steady flame pointing down from the motor on top, size set by the valve
+    F = flame(G, 2.6, r=0.1, L=0.9, f0=fpump + 20)
+    key(F, "scale", fctl, (1, 1, 1))
+    key(F, "scale", fctl + 25, (1.6, 1.6, 1.8))
+    key(F, "scale", fctl + 45, (0.7, 0.7, 0.7))
+    key(F, "scale", fctl + 65, (1.4, 1.4, 1.6))
+    wheel = torus(0.12, 0.02, (0.4, -0.2, 1.4), mat("valve_r", "#C8463A"), rot=(math.radians(90), 0, 0))
+    wheel.parent = G
+    key(wheel, "rotation_euler", fctl, (math.radians(90), 0, 0))
+    key(wheel, "rotation_euler", N, (math.radians(90), math.radians(540), 0))
+    key(G, "location", fctl + 50, (0, 0, 0))
+    key(G, "location", N, (0, 0, 0.8))
+    # gas stove: the everyday version of a controlled flame
+    S = empty((30, 0, 0))
+    top = box((2.0, 1.4, 0.8), (0, 0, 0.4), STOVE, bevel=0.04)
+    top.parent = S
+    burner = torus(0.3, 0.05, (0, 0, 0.85), PIPER)
+    burner.parent = S
+    knob = cyl(0.09, 0.08, (0.6, -0.72, 0.6), PIPER, verts=16, rot=(math.radians(90), 0, 0))
+    knob.parent = S
+    key(knob, "rotation_euler", fst, (math.radians(90), 0, 0))
+    key(knob, "rotation_euler", fst + 40, (math.radians(90), math.radians(120), 0))
+    for k in range(16):
+        a = k * math.tau / 16
+        fl = cyl(0.03, 0.12, (math.cos(a) * 0.3, math.sin(a) * 0.3, 0.92), BLUEF, verts=8, r2=0.0)
+        fl.parent = S
+        key(fl, "scale", fst, (0.5, 0.5, 0.3))
+        key(fl, "scale", fst + 40, (1.4, 1.4, 2.6))
+    cams = cuts([(1, (1.7, -2.7, 1.7), (0, 0, 1.6), 26, (1.5, -2.4, 1.9), (0, 0, 1.7)),
+                 (fpump, (0.7, -1.1, 1.0), (0, 0, 1.0), 32, (0.7, -1.0, 2.4), (0, 0, 2.4)),
+                 (fpump + 50, (1.0, -1.4, 2.5), (0, 0, 2.6), 30, None, None),
+                 (fst - 6, (31.0, -1.6, 1.6), (30.0, 0, 0.9), 32, (30.8, -1.4, 1.5), (30.0, 0, 0.9)),
+                 (fctl - 6, (1.6, -2.6, 2.0), (0, 0, 2.0), 26, (1.8, -2.9, 2.6), (0, 0, 2.6))])
+    label(cams, "LIQUID FUEL", fpump + 4, fpump + 48)
+    label(cams, "CONTROLLED", fctl + 10, N)
+
+
+def space_sky(strength=0.6):
+    w = bpy.context.scene.world.node_tree
+    ramp = [n for n in w.nodes if n.type == "VALTORGB"][0]
+    ramp.color_ramp.elements[0].color = lin("#6FA8DC")
+    ramp.color_ramp.elements[1].color = lin("#05081A")
+    ramp.color_ramp.elements[1].position = 0.55
+    w.nodes["Background"].inputs["Strength"].default_value = strength
+    s = sun_obj()
+    s.rotation_euler = (math.radians(60), 0, math.radians(-40))
+    s.data.energy = 4.0
+
+
+def vis(o, f_on, f_off):
+    for f, h in ((1, True), (f_on - 1, True), (f_on, False), (f_off - 1, False), (f_off, True)):
+        o.hide_render = h
+        o.keyframe_insert("hide_render", frame=max(1, f))
+
+
+def suitcase(m, s=0.4):
+    C = empty((0, 0, 0))
+    b = box((s, s * 0.35, s * 0.75), (0, 0, 0), m, bevel=0.03)
+    b.parent = C
+    h = torus(s * 0.15, s * 0.03, (0, 0, s * 0.45), mat("handle_r", "#2C2F33"), rot=(math.radians(90), 0, 0))
+    h.parent = C
+    return C
+
+
+def shot_stages():
+    sky_day()
+    field(trees=120, seed=7)
+    fheavy, fst, fdrop, flug, ffast = 78, 117, 216, 241, 282
+    pad = box((4, 4, 0.25), (0, 0, 0.12), CONCR)
+    tower = box((0.3, 0.3, 6.0), (-1.2, 0.3, 3.0), mat("tow_r", "#C8463A", metal=0.3))
+    # the problem: one big heavy rocket barely lifts and sinks back
+    R, st = rocket(h=5.0, r=0.4, stages=1)
+    R.location = (0, 0, 0.25)
+    flame(R, -0.25, r=0.35, L=2.2, f0=10, f1=fst - 20)
+    key(R, "location", 20, (0, 0, 0.25))
+    key(R, "location", 70, (0, 0, 1.0))
+    key(R, "location", 100, (0, 0, 0.6))
+    key(R, "rotation_euler", 80, (0, 0, 0))
+    key(R, "rotation_euler", fst - 10, (0, math.radians(14), 0))
+    puffs((0, 0, 0.4), 10, fst - 20, every=2, drift=(0, 0, 0.5), spread=2.0, seed=4)
+    # high above: a two-stage rocket drops its empty first stage
+    Z0 = 80.0
+    sky = box((400, 400, 0.1), (0, 60, Z0 - 40), mat("cloudsea_r", "#F2F4F8", rough=1.0, noise=("#DCE2EA", 4)))
+    show_at(sky, fst)
+    R2, st2 = rocket(h=5.0, r=0.4, stages=2)
+    R2.location = (0, 0, Z0)
+    for o in [R2] + list(R2.children_recursive):
+        if o.type != "EMPTY":
+            show_at(o, fst)
+    lower, upper = st2
+    F1 = flame(lower, -0.25, r=0.35, L=2.4, f0=fst, f1=fdrop)
+    F2 = flame(upper, -0.05, r=0.25, L=1.8, f0=fdrop + 14)
+    key(R2, "location", fst, (0, 0, Z0))
+    key(R2, "location", fdrop, (0, 0, Z0 + 3.0))
+    key(R2, "location", N, (0, 0, Z0 + 12.0))
+    # separation: lower stage falls away and tumbles
+    key(lower, "location", fdrop, (0, 0, 0))
+    key(lower, "location", fdrop + 60, (0.6, 0, -6.0))
+    key(lower, "rotation_euler", fdrop, (0, 0, 0))
+    key(lower, "rotation_euler", fdrop + 60, (0, math.radians(70), 0))
+    key(lower, "location", N, (1.5, 0, -20.0))
+    up_z = upper.location.z
+    key(upper, "location", fdrop, (0, 0, up_z))
+    key(upper, "location", N, (0, 0, up_z + 6.0))
+    puffs(lambda f: (0, 0, Z0 + 3.0 + up_z - 0.1), fdrop, fdrop + 8, every=1, m=SMK, r=(0.1, 0.25), drift=(0, 0, -0.2), spread=1.0, life=20, seed=9)
+    # luggage tumbling off with it: the dead weight
+    rnd = random.Random(2)
+    for i in range(6):
+        c = suitcase(SUIT[i % 3])
+        x0, z0 = rnd.uniform(-0.6, 0.6), Z0 + 3.0 + rnd.uniform(0.5, 2.5)
+        key(c, "location", 1, (x0, -0.8, z0))
+        key(c, "location", flug - 4, (x0, -0.8, z0))
+        key(c, "location", flug + 50, (x0 * 3, -1.4, z0 - 8.0))
+        key(c, "rotation_euler", flug - 4, (0, 0, 0))
+        key(c, "rotation_euler", flug + 50, (rnd.uniform(-3, 3), rnd.uniform(-3, 3), 0))
+        for o in c.children:
+            vis(o, flug - 4, ffast)
+    cams = cuts([(1, (5.0, -9.0, 2.4), (0, 0, 2.8), 24, (4.6, -8.4, 2.6), (0, 0, 3.0)),
+                 (fheavy - 8, (3.4, -5.0, 1.4), (0, 0, 2.2), 26, (3.2, -4.8, 1.3), (0, 0, 2.0)),
+                 (fst, (4.0, -8.0, Z0 + 1.0), (0, 0, Z0 + 3.0), 26, (4.0, -8.0, Z0 + 3.0), (0, 0, Z0 + 5.0)),
+                 (fdrop - 4, (2.4, -5.0, Z0 + 4.0), (0, 0, Z0 + 4.0), 28, (2.4, -5.4, Z0 + 2.0), (0, 0, Z0 + 1.0)),
+                 (flug - 6, (2.2, -6.4, Z0 + 3.4), (0, 0, Z0 + 2.4), 26, (2.0, -6.0, Z0 + 0.5), (0, 0, Z0 + 0.0)),
+                 (ffast, (3.0, -7.0, Z0 + 6.0), (0, 0, Z0 + 9.0), 24, (3.0, -7.0, Z0 + 12.0), (0, 0, Z0 + 15.0))])
+    label(cams, "TOO HEAVY", fheavy, fst - 2, bad=True)
+    label(cams, "DROP THE WEIGHT", flug, ffast - 2)
+
+
+def shot_landing():
+    sky_day(top="#5A8CC4", bottom="#EAF2F8")
+    fthrow, ftoday, fflip, ffire, fland = 35, 95, 126, 152, 205
+    sea = box((400, 400, 0.05), (0, 0, 0.0), SEA)
+    # the problem: a used booster falls into the sea and is lost
+    B0, st0 = rocket(h=5.0, r=0.4, stages=1, fins=False)
+    key(B0, "location", 1, (0, 30, 9.0))
+    key(B0, "rotation_euler", 1, (0, math.radians(160), 0))
+    key(B0, "location", 50, (0, 30, 1.0))
+    key(B0, "rotation_euler", 50, (0, math.radians(110), 0))
+    key(B0, "location", 80, (0, 30, -1.6))
+    key(B0, "rotation_euler", 80, (0, math.radians(95), 0))
+    rnd = random.Random(3)
+    splash = mat("splash_r", "#F2FAFF", rough=0.6, alpha=0.85)
+    for i in range(40):
+        d = ball(rnd.uniform(0.15, 0.4), (0, 30, 0.2), splash, seg=8)
+        key(d, "scale", 1, (0, 0, 0))
+        key(d, "scale", 48, (0, 0, 0))
+        key(d, "scale", 50, (1, 1, 1))
+        key(d, "location", 48, (rnd.uniform(-1.5, 1.5), 30 + rnd.uniform(-1, 1), 0.2))
+        key(d, "location", 70, (rnd.uniform(-3, 3), 30 + rnd.uniform(-2, 2), rnd.uniform(1.5, 4.0)))
+        key(d, "location", 90, (rnd.uniform(-3.5, 3.5), 30 + rnd.uniform(-2, 2), 0.0))
+        key(d, "scale", 92, (0, 0, 0))
+    hide_all(B0, ftoday)
+    # landing pad on a drone ship
+    ship = box((10, 6, 0.8), (0, 0, 0.1), mat("ship_r", "#2C2F33", metal=0.4))
+    deck = box((9.6, 5.6, 0.05), (0, 0, 0.52), CONCR)
+    ring = torus(1.6, 0.07, (0, 0, 0.56), LGOOD)
+    for a in (45, -45):
+        x = box((3.4, 0.14, 0.02), (0, 0, 0.56), LGOOD)
+        x.rotation_euler = (0, 0, math.radians(a))
+    # booster: flips, fires, legs out, touches down
+    B, st = rocket(h=5.0, r=0.4, stages=1, fins=False, gridfins=True)
+    S = st[0]
+    legs = []
+    for k in range(4):
+        a = k * math.pi / 2 + math.pi / 4
+        H = empty((math.cos(a) * 0.4, math.sin(a) * 0.4, 0.8))
+        H.parent = S
+        L = beam((0, 0, 0), (0, 0, -1.3), 0.08, BODYB)
+        L.parent = H
+        foot = box((0.28, 0.28, 0.06), (0, 0, -1.3), BODYB)
+        foot.parent = H
+        ax = Vector((-math.sin(a), math.cos(a), 0))
+        key(H, "rotation_euler", 1, tuple(Matrix.Rotation(math.radians(-10), 3, ax).to_euler()))
+        key(H, "rotation_euler", fland - 30, tuple(Matrix.Rotation(math.radians(-10), 3, ax).to_euler()))
+        key(H, "rotation_euler", fland - 15, tuple(Matrix.Rotation(math.radians(35), 3, ax).to_euler()))
+        legs.append(H)
+    key(B, "location", 1, (0, 0, 40.0))
+    key(B, "location", ftoday, (2.0, 0, 34.0))
+    key(B, "rotation_euler", ftoday, (0, math.radians(-100), 0))
+    key(B, "rotation_euler", fflip, (0, math.radians(-100), 0))
+    key(B, "location", fflip, (1.6, 0, 28.0))
+    key(B, "rotation_euler", ffire - 6, (0, 0, 0))
+    key(B, "location", ffire, (0.6, 0, 18.0))
+    key(B, "location", fland - 20, (0.1, 0, 2.6))
+    key(B, "location", fland, (0, 0, 0.92))
+    key(B, "location", N, (0, 0, 0.92))
+    for o in [B] + list(B.children_recursive):
+        if o.type != "EMPTY":
+            show_at(o, ftoday)
+    flame(S, -0.25, r=0.3, L=2.6, f0=ffire, f1=fland)
+    puffs((0, 0, 0.7), fland - 12, fland + 30, every=1, m=SMK, r=(0.3, 0.6), drift=(0, 0, 0.4), spread=3.0, life=40, seed=5)
+    cams = cuts([(1, (5.0, 22.0, 3.0), (0, 30, 3.0), 26, (5.0, 22.5, 1.6), (0, 30, 1.0)),
+                 (ftoday, (6.0, -8.0, 32.0), (2.0, 0, 33.0), 26, (5.0, -8.0, 28.0), (1.6, 0, 28.5)),
+                 (ffire - 4, (4.0, -6.0, 18.0), (0.6, 0, 20.0), 26, (4.0, -7.0, 4.0), (0.1, 0, 5.0)),
+                 (fland - 26, (2.6, -4.0, 1.2), (0, 0, 1.6), 26, (2.4, -3.8, 1.2), (0, 0, 1.8)),
+                 (fland + 30, (7.0, -11.0, 3.8), (0, 0, 3.2), 26, (8.0, -13.0, 4.6), (0, 0, 3.4))])
+    label(cams, "THROWN AWAY", 52, ftoday - 3, bad=True)
+    label(cams, "LAND AGAIN", fland + 32, N)
+
+
+def hide_all(o, f):
+    for x in [o] + list(o.children_recursive):
+        if x.type != "EMPTY":
+            hide_at(x, f)
+
+
+# ---------------------------------------------------------------- Atal Tunnel (story style: fail first, analogy, cuts, labels)
+import bmesh
+from mathutils import Euler, noise as mnoise
+ROCKA = mat("rock_a", "#857F76", rough=0.9, noise=("#6C665E", 6))
+ROCKB = mat("rock_b2", "#6E6860", rough=0.9, noise=("#58524B", 9))
+ROCKC = mat("rock_c", "#9A948A", rough=0.9, noise=("#827C72", 7))
+FAULTM = mat("fault_a", "#4A433C", rough=0.95, noise=("#3A342E", 14))
+SNOWA = mat("snow_a", "#F4F7FA", rough=0.55, noise=("#E1E7EE", 4))
+SNOWF = mat("snowf_a", "#FFFFFF", emit=0.6)
+SNOWF.shadow_method = "NONE"
+SHOTC = mat("shotc_a", "#ABA8A1", rough=0.85, noise=("#9A978F", 25))
+SPRAYM = mat("spray_a", "#C9C6BE", emit=0.8, alpha=0.9)
+SPRAYM.shadow_method = "NONE"
+GHOSTM = mat("ghost_a", "#9FBAD6", alpha=0.38, rough=0.4)
+GHOSTR = mat("ghostr_a", "#9A948A", alpha=0.3, rough=0.6)
+TUNG = mat("tung_a", "#FFC94A", emit=5.0)
+TUNG.shadow_method = "NONE"
+OLDR = mat("oldr_a", "#FF4A3A", emit=3.0)
+OLDR.shadow_method = "NONE"
+WATERA = mat("water_a", "#6FC3FF", emit=1.4, alpha=0.85)
+WATERA.shadow_method = "NONE"
+WPOOL = mat("wpool_a", "#3F86BC", rough=0.1, alpha=0.8)
+GROUTM = mat("grout_a", "#E8E2D2", emit=1.5)
+GROUTM.shadow_method = "NONE"
+BOLTM = mat("bolt_a", "#C9CED4", rough=0.25, metal=0.9)
+BOLTG = mat("boltg_a", "#FFD24A", rough=0.3, metal=0.5)
+RINGG = mat("ring_a", "#FFD24A", emit=3.5, alpha=0.7)
+RINGG.shadow_method = "NONE"
+BISC = mat("bisc_a", "#D9A55A", rough=0.8, noise=("#C08A44", 18))
+TABLE = mat("table_a", "#8A5A34", rough=0.6, noise=("#6E4626", 10))
+CARS = [mat("car%d_a" % i, c, rough=0.3, metal=0.3) for i, c in enumerate(("#C8302C", "#2E5EAA", "#E8E4DA"))]
+TYRE = mat("tyre_a", "#1E1F22", rough=0.7)
+WIN = mat("win_a", "#24303C", rough=0.1, metal=0.5)
+HEADL = mat("headl_a", "#FFF2C8", emit=8.0)
+HEADL.shadow_method = "NONE"
+DARKA = mat("dark_a", "#08090B", rough=1.0)
+SIGNG = mat("sign_a", "#1F6B3A", rough=0.5)
+WHITEA = mat("white_a", "#F2F2EE", rough=0.5)
+COPPER = mat("copper_a", "#B87333", rough=0.3, metal=0.9)
+DUSTA = mat("dust_a", "#8A7A62", rough=1.0, alpha=0.6)
+DUSTA.shadow_method = "NONE"
+TILEA = mat("tile_a", "#E6E2DA", rough=0.3, noise=("#D6D2CA", 40))
+
+
+def mesh_obj(name, verts, faces, mats, mi=None, smooth=False, recalc=True):
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    for m in mats:
+        me.materials.append(m)
+    if mi:
+        for p, k in zip(me.polygons, mi):
+            p.material_index = k
+    if recalc:
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+        bm.to_mesh(me)
+        bm.free()
+    for p in me.polygons:
+        p.use_smooth = smooth
+    o = bpy.data.objects.new(name, me)
+    bpy.context.collection.objects.link(o)
+    return o
+
+
+CUBE_F = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+
+
+def cube_verts(c, s, r):
+    R = Euler(r).to_matrix()
+    out = []
+    for dx in (-1, 1):
+        for dy in (-1, 1):
+            for dz in (-1, 1):
+                out.append(tuple(Vector(c) + R @ Vector((dx * s[0] / 2, dy * s[1] / 2, dz * s[2] / 2))))
+    return out
+
+
+def rubble(cubes, mats, name="rubble"):
+    """cubes: [(center, size, rot, mat_index)] -> ONE mesh."""
+    v, f, mi = [], [], []
+    for c, s, r, k in cubes:
+        n0 = len(v)
+        v += cube_verts(c, s, r)
+        for q in CUBE_F:
+            f.append(tuple(n0 + i for i in q))
+            mi.append(k)
+    return mesh_obj(name, v, f, mats, mi)
+
+
+def rock_piece(c, s, r, m):
+    o = mesh_obj("piece", [tuple(Vector(p) - Vector(c)) for p in cube_verts(c, s, r)], CUBE_F, [m])
+    o.location = c
+    return o
+
+
+def gen_cubes(x0, x1, y0, y1, z0, z1, step=0.9, seed=1, keep=None, nm=3):
+    rnd = random.Random(seed)
+    out = []
+    x = x0
+    while x <= x1:
+        y = y0
+        while y <= y1:
+            z = z0
+            while z <= z1:
+                c = (x + rnd.uniform(-0.25, 0.25) * step, y + rnd.uniform(-0.25, 0.25) * step, z + rnd.uniform(-0.25, 0.25) * step)
+                s = tuple(rnd.uniform(0.85, 1.35) * step for _ in range(3))
+                r = tuple(math.radians(rnd.uniform(-22, 22)) for _ in range(3))
+                if keep is None or keep(c):
+                    out.append((c, s, r, rnd.randrange(nm)))
+                z += step
+            y += step
+        x += step
+    return out
+
+
+def in_void(c, r=2.0, zc=2.0, m=0.45, ymax=1e9, ymin=-1e9):
+    x, y, z = c
+    if y > ymax or y < ymin or z < -0.35:
+        return False
+    R = r + m
+    return (abs(x) < R and z < zc) or (x * x + (z - zc) ** 2 < R * R)
+
+
+def arch_shell(y0, y1, r0=1.95, r1=2.12, zc=2.0, m=SHOTC, seg=20):
+    v, f = [], []
+    prof = [(-r0, 0.0), (-r1, 0.0)]
+    pin, pout = [(-r0, 0.0)], [(-r1, 0.0)]
+    for i in range(seg + 1):
+        a = math.pi - math.pi * i / seg
+        pin.append((r0 * math.cos(a), zc + r0 * math.sin(a)))
+        pout.append((r1 * math.cos(a), zc + r1 * math.sin(a)))
+    pin.append((r0, 0.0))
+    pout.append((r1, 0.0))
+    n = len(pin)
+    for y in (y0, y1):
+        for p in pin:
+            v.append((p[0], y, p[1]))
+        for p in pout:
+            v.append((p[0], y, p[1]))
+    A, B = 0, 2 * n          # y0 ring start, y1 ring start; inner = +0, outer = +n
+    for i in range(n - 1):
+        f.append((A + i, A + i + 1, B + i + 1, B + i))                  # inner surface
+        f.append((A + n + i, B + n + i, B + n + i + 1, A + n + i + 1))  # outer surface
+        f.append((A + i, A + n + i, A + n + i + 1, A + i + 1))          # end cap y0
+        f.append((B + i, B + i + 1, B + n + i + 1, B + n + i))          # end cap y1
+    return mesh_obj("shell", v, f, [m], smooth=False)
+
+
+def terrain(name, fn, x0, x1, y0, y1, step, snow=0.0, steep=0.7, mats=None):
+    mats = mats or [ROCKA, SNOWA, GRASSR]
+    nx, ny = int((x1 - x0) / step) + 1, int((y1 - y0) / step) + 1
+    v, f, mi = [], [], []
+    for j in range(ny):
+        for i in range(nx):
+            x, y = x0 + i * step, y0 + j * step
+            v.append((x, y, fn(x, y)))
+    for j in range(ny - 1):
+        for i in range(nx - 1):
+            a = j * nx + i
+            q = (a, a + 1, a + nx + 1, a + nx)
+            f.append(q)
+            zs = [v[k][2] for k in q]
+            dz = (max(zs) - min(zs)) / step
+            mi.append(0 if dz > steep * 1.6 else (1 if sum(zs) / 4 >= snow else 2))
+    o = mesh_obj(name, v, f, mats, mi, smooth=True, recalc=False)
+    return o
+
+
+def nz(x, y, s=0.15, a=1.0, seed=0.0):
+    return a * mnoise.noise(Vector((x * s, y * s, seed)))
+
+
+def car(loc, m, rotz=0.0, s=1.0, lights=True):
+    C = empty(loc)
+    C.rotation_euler = (0, 0, rotz)
+    parts = [box((2.0 * s, 0.95 * s, 0.45 * s), (0, 0, 0.42 * s), m, bevel=0.06 * s),
+             box((1.05 * s, 0.86 * s, 0.4 * s), (-0.15 * s, 0, 0.84 * s), m, bevel=0.08 * s),
+             box((1.0 * s, 0.88 * s, 0.3 * s), (-0.15 * s, 0, 0.84 * s), WIN)]
+    for dx in (-0.62, 0.62):
+        for dy in (-0.45, 0.45):
+            parts.append(cyl(0.2 * s, 0.16 * s, (dx * s, dy * s, 0.2 * s), TYRE, rot=(math.radians(90), 0, 0), verts=20))
+    if lights:
+        for dy in (-0.3, 0.3):
+            parts.append(box((0.04, 0.2 * s, 0.1 * s), (1.0 * s, dy * s, 0.5 * s), HEADL))
+    for p in parts:
+        p.parent = C
+    return C
+
+
+def snowfall(cx, cy, cz, w, d, h, n, seed=0, life=80, drift=(0.8, 0.3)):
+    rnd = random.Random(seed)
+    for i in range(n):
+        x, y = cx + rnd.uniform(-w / 2, w / 2), cy + rnd.uniform(-d / 2, d / 2)
+        b = ball(rnd.uniform(0.02, 0.05), (x, y, cz + h), SNOWF, seg=6)
+        s0 = rnd.randint(1, life)
+        key(b, "location", s0, (x, y, cz + h))
+        key(b, "location", s0 + life, (x + drift[0], y + drift[1], cz))
+        for fc in b.animation_data.action.fcurves:
+            for k in fc.keyframe_points:
+                k.interpolation = "LINEAR"
+            fc.modifiers.new("CYCLES")
+
+
+def rod(p1, d, L, r, m):
+    """Rod from p1 along unit dir d, grows with pivot scale z."""
+    P = empty(p1)
+    P.rotation_euler = Vector(d).to_track_quat("Z", "Y").to_euler()
+    c = cyl(r, L, (0, 0, 0), m, verts=10)
+    c.parent = P
+    c.location = (0, 0, L / 2)
+    return P
+
+
+def grow(P, f0, f1):
+    key(P, "scale", 1, (1, 1, 0.001))
+    key(P, "scale", f0, (1, 1, 0.001))
+    key(P, "scale", f1, (1, 1, 1))
+
+
+def tunnel_lights(y0, y1, every=2.5, z=3.6, energy=60):
+    y = y0
+    while y <= y1:
+        L = point_light((0, y, z), energy, (1.0, 0.88, 0.7), radius=0.3, flicker=False)
+        L.data.use_shadow = False
+        y += every
+
+
+# ---- shot 1: snow buries the pass, the valley is cut off
+def pass_z(x, y):
+    if y > 3:
+        z = (y - 3) * 0.75 + nz(x, y, 0.12, 2.5) + 2.5 * max(0, math.sin(x * 0.09 + 1)) * min(1, (y - 3) / 8)
+    elif y < -3:
+        z = -(-y - 3) * 0.5 + nz(x, y, 0.2, 0.6)
+    else:
+        z = 0.0
+    if x > 12:
+        z -= min(3.0, (x - 12) * 0.35) * (1 if abs(y) <= 3 else 0.7)
+    return z
+
+
+def shot_snow():
+    sky_day(0.9, top="#7F9DBA", bottom="#E4EAF0")
+    sun_obj().data.energy = 2.6
+    terrain("pass", pass_z, -40, 45, -20, 40, 0.6, snow=-99, steep=1.2)
+    rz = lambda x: pass_z(x, 0) + 0.03
+    v, f = [], []
+    for i in range(0, 141):
+        x = -40 + i * 0.6
+        v += [(x, -1.6, rz(x)), (x, 1.6, rz(x))]
+        if i:
+            f.append((2 * i - 2, 2 * i, 2 * i + 1, 2 * i - 1))
+    mesh_obj("road", v, f, [ROAD], recalc=False)
+    for x in range(-30, 12, 3):
+        if -5 < x < 5:
+            continue
+        for yy in (-1.85, 1.85):
+            box((0.1, 0.1, 0.9), (x, yy, rz(x) + 0.45), YELLOW)
+            box((0.105, 0.105, 0.18), (x, yy, rz(x) + 0.75), BODYB)
+    # sign
+    box((0.1, 0.1, 2.2), (-3.2, 2.5, 1.1), STEELB)
+    box((0.08, 2.4, 1.0), (-3.2, 2.5, 2.4), SIGNG)
+    t = text3d("ROHTANG PASS", (-3.14, 2.5, 2.6), size=0.32, m=WHITEA, rot=(math.radians(90), 0, math.radians(90)))
+    t2 = text3d("3978 m", (-3.14, 2.5, 2.2), size=0.26, m=WHITEA, rot=(math.radians(90), 0, math.radians(90)))
+    C = car((-6.0, -0.6, 0.0), CARS[0])
+    key(C, "location", 1, (-9.0, -0.6, 0.0))
+    key(C, "location", 70, (-1.0, -0.6, 0.0))
+    # snow piling up over the road and the car
+    S = box((50, 7.0, 1.0), (-14, 0, -0.55), SNOWA, bevel=0.2)
+    key(S, "location", 1, (-14, 0, -0.55))
+    key(S, "location", 40, (-14, 0, -0.5))
+    key(S, "location", 150, (-14, 0, 0.25))
+    for k in range(5):
+        box((0.3, 0.3, 1.0), (12.8, -1.6 + k * 0.8, pass_z(12.8, 0) + 0.5), WHITEA)
+    box((0.2, 4.0, 0.35), (12.6, 0, pass_z(12.8, 0) + 0.85), LBAD)
+    box((0.21, 4.0, 0.12), (12.6, 0, pass_z(12.8, 0) + 0.85), WHITEA)
+    drift_ = ball(1.0, (10.5, 0, 0), SNOWA, seg=24)
+    drift_.scale = (2.0, 4.0, 2.6)
+    pop_in(drift_, 120, 14, final=(2.0, 4.0, 2.6))
+    # village cut off beyond the pass
+    for i, (hx, hy) in enumerate([(20, -5), (22.5, -6.5), (25, -4.5), (21, -8.5), (27, -7), (24, -9.5)]):
+        z = pass_z(hx, hy)
+        H = empty((hx, hy, z))
+        for o in (box((1.4, 1.2, 1.0), (0, 0, 0.5), BLDG[i % 4], bevel=0.03), prism(1.6, 1.4, 0.7, (0, 0, 1.0), SNOWA)):
+            o.parent = H
+    snowfall(-4, 0, -0.5, 18, 10, 6, 260, seed=1)
+    snowfall(18, -4, -3, 16, 12, 8, 120, seed=2)
+    cams = cuts([(1, (-13.0, -9.0, 3.2), (-3.0, 3.0, 2.0), 24, (-12.0, -8.4, 3.0), (-2.5, 3.0, 2.0)),
+                 (56, (3.4, -2.4, 1.1), (-1.0, -0.6, 0.6), 30, (3.2, -2.3, 1.3), (-1.0, -0.6, 0.7)),
+                 (134, (29.0, -9.0, 2.5), (10.0, 0.5, 1.0), 26, (30.0, -9.5, 3.0), (10.0, 0.5, 1.0))])
+    label(cams, "SNOW", 27, 54, bad=True)
+    label(cams, "CUT OFF", 156, N, bad=True)
+
+
+# ---- shot 2: x-ray of the mountain, the old pass road over the top vs the tunnel through the base
+def mtn_z(x, y):
+    return 12.0 * math.exp(-(x / 13.0) ** 2) * math.exp(-(y / 16.0) ** 2) + nz(x, y, 0.2, 1.0) * min(1.0, 0.2 + abs(x) / 10) + 0.3
+
+
+def shot_mountain():
+    sky_day(1.0, top="#3F78B8", bottom="#D6E4F0")
+    # cut-away mountain: back half opaque, a rock section face at y = 0 shows the tunnel inside
+    terrain("mtn", mtn_z, -32, 32, 0, 16, 0.5, snow=-99, steep=1.3)
+    terrain("far", lambda x, y: 1 + (y - 30) * 0.45 + nz(x, y, 0.1, 3.0, 4.0), -80, 80, 30, 70, 1.0, snow=-99, steep=1.2)
+    v, f = [], []
+    xs = [-32 + 0.5 * i for i in range(129)]
+    for i, x in enumerate(xs):
+        v += [(x, 0.0, -0.5), (x, 0.0, mtn_z(x, 0.0))]
+        if i:
+            f.append((2 * i - 2, 2 * i, 2 * i + 1, 2 * i - 1))
+    mesh_obj("section", v, f, [ROCKB], recalc=False)
+    for k in range(1, 5):
+        zz = k * 2.2
+        pts = [(x, -0.02, min(zz, mtn_z(x, 0) - 0.1)) for x in xs if mtn_z(x, 0) > zz + 0.2]
+        if len(pts) > 2:
+            curve_tube([(pts[0][0], -0.02, zz), (pts[-1][0], -0.02, zz)], 0.03, ROCKA)
+    box((160, 60, 0.1), (0, -30, 0.25), DIRT)
+    pts = []
+    for i in range(26):
+        t = i / 25
+        x = -18 + 36 * t
+        y = 4.0 + 2.6 * math.sin(t * math.pi * 7)
+        pts.append((x, y, mtn_z(x, y) + 0.2))
+    curve_tube(pts, 0.16, OLDR)
+    P = empty((-15.0, 0, 0.9))
+    tb = cyl(0.45, 30.0, (0, 0, 0), TUNG, rot=(0, math.radians(90), 0), verts=24)
+    tb.parent = P
+    tb.location = (15.0, 0, 0)
+    key(P, "scale", 1, (0.001, 1, 1))
+    key(P, "scale", 28, (0.001, 1, 1))
+    key(P, "scale", 70, (1, 1, 1))
+    for xx in (-15.0, 15.0):
+        box((0.6, 1.8, 1.6), (xx, 0.4, 0.9), CONCR, bevel=0.05)
+    cams = cuts([(1, (0.0, -32.0, 4.0), (0.0, 0.0, 5.5), 26, (3.0, -30.5, 3.8), (1.0, 0.0, 5.2)),
+                 (84, (-24.0, -14.0, 3.0), (-4.0, 2.0, 3.0), 30, (-22.0, -13.0, 2.6), (-3.0, 2.0, 2.8))])
+    label(cams, "9 KM", 55, 83)
+    label(cams, "UNDER, NOT OVER", 88, N)
+
+
+# ---- shot 3: broken rock, crushed biscuits, the roof caves in
+def shot_rock():
+    sky_day(0.8)
+    # cut 1 + 3 rock mass with a tunnel, seen from the front (y < 0)
+    falling = []
+    def keep(c):
+        if in_void(c, ymax=9):
+            return False
+        x, y, z = c
+        if abs(x) < 2.6 and 3.6 < z < 6.2 and 0.2 < y < 4.5:
+            falling.append(c)
+            return False
+        return True
+    cubes = gen_cubes(-8, 8, 0.3, 10, -1.2, 8.5, step=0.75, seed=3, keep=keep)
+    rubble(cubes, [ROCKA, ROCKB, ROCKC])
+    box((6, 12, 0.2), (0, 4, -0.1), DIRT)
+    box((40, 30, 0.2), (0, -15, -0.6), DIRT)
+    rnd = random.Random(7)
+    pieces = []
+    for c in falling:
+        s = tuple(rnd.uniform(0.8, 1.2) * 0.75 for _ in range(3))
+        r = tuple(math.radians(rnd.uniform(-22, 22)) for _ in range(3))
+        o = rock_piece(c, s, r, [ROCKA, ROCKB, ROCKC][rnd.randrange(3)])
+        f0 = 140 + rnd.randint(0, 14)
+        key(o, "location", f0, c)
+        land = (c[0] * 0.8 + rnd.uniform(-0.5, 0.5), c[1] + rnd.uniform(-0.5, 0.8), rnd.uniform(0.3, 1.2))
+        key(o, "location", f0 + 12, land)
+        key(o, "rotation_euler", f0, r)
+        key(o, "rotation_euler", f0 + 12, tuple(a + rnd.uniform(-1.2, 1.2) for a in r))
+        pieces.append(o)
+    puffs((0, 1.5, 1.0), 150, N, every=2, m=DUSTA, r=(0.4, 0.9), drift=(0, -2.5, 1.0), spread=2.0, life=36, seed=4)
+    # digger pushing deep
+    D = empty((0, 6.0, 0))
+    for o in (box((1.6, 2.2, 1.0), (0, 0, 0.7), YELLOW, bevel=0.05), box((1.0, 1.0, 0.8), (0, -0.4, 1.6), YELLOW, bevel=0.05),
+              box((1.8, 2.4, 0.4), (0, 0, 0.2), BODYB), beam((0, 1.0, 1.2), (0, 2.2, 2.4), 0.25, YELLOW)):
+        o.parent = D
+    key(D, "location", 1, (0, -8.0, 0))
+    key(D, "location", 92, (0, -3.0, 0))
+    key(D, "location", 138, (0, 7.5, 0))
+    tunnel_lights(0.5, 9, every=3, z=3.4, energy=40)
+    point_light((0, -3, 3.5), 200, (1.0, 0.95, 0.85), radius=1.0, flicker=False)
+    # cut 2: crushed biscuits on a table, far away
+    BX = 60.0
+    box((6, 4, 0.3), (BX, 0, -0.15), TABLE, bevel=0.04)
+    rnd = random.Random(11)
+    for k in range(6):
+        z = 0.05 + k * 0.105
+        a0 = rnd.uniform(0, 6.28)
+        cutsA = sorted(rnd.uniform(0, 6.28) for _ in range(3))
+        for q in range(3):
+            a, b = cutsA[q], cutsA[(q + 1) % 3] + (6.28 if q == 2 else 0)
+            v = [(BX, 0, z - 0.045), (BX, 0, z + 0.045)]
+            ff = []
+            steps = 8
+            for s_ in range(steps + 1):
+                t = a + (b - a) * s_ / steps
+                v += [(BX + 0.55 * math.cos(t), 0.55 * math.sin(t), z - 0.045), (BX + 0.55 * math.cos(t), 0.55 * math.sin(t), z + 0.045)]
+            for s_ in range(steps):
+                i0 = 2 + 2 * s_
+                ff += [(0, i0 + 2, i0), (1, i0 + 1, i0 + 3), (i0, i0 + 2, i0 + 3, i0 + 1)]
+            ff += [(0, 2, 3, 1), (0, 1, 2 * steps + 3, 2 * steps + 2)]
+            cen = Vector((BX, 0, z))
+            o = mesh_obj("bisc", [tuple(Vector(p) - cen) for p in v], ff, [BISC])
+            o.location = cen
+            mid = (a + b) / 2
+            off = Vector((math.cos(mid), math.sin(mid), 0)) * rnd.uniform(0.02, 0.06)
+            o.location = cen + off
+            o.rotation_euler = (rnd.uniform(-0.06, 0.06), rnd.uniform(-0.06, 0.06), rnd.uniform(-0.05, 0.05))
+            if k >= 3:
+                key(o, "location", 66 + (5 - k) * 3, cen + off)
+                slide = Vector((math.cos(mid), math.sin(mid), 0)) * rnd.uniform(0.35, 0.7)
+                key(o, "location", 80 + (5 - k) * 3, (cen.x + slide.x, cen.y + slide.y, 0.05 + rnd.uniform(0, 0.12)))
+                key(o, "rotation_euler", 66 + (5 - k) * 3, tuple(o.rotation_euler))
+                key(o, "rotation_euler", 80 + (5 - k) * 3, (rnd.uniform(-0.5, 0.5), rnd.uniform(-0.5, 0.5), rnd.uniform(-1, 1)))
+    F = cyl(0.15, 1.0, (BX, 0, 1.6), mat("skin_a", "#D9A07A", rough=0.6), verts=16, rot=(0, math.radians(-20), 0))
+    tip = ball(0.15, (0, 0, -0.5), F.data.materials[0], seg=16)
+    tip.parent = F
+    key(F, "location", 50, (BX + 0.1, 0, 1.6))
+    key(F, "location", 66, (BX + 0.1, 0, 1.2))
+    key(F, "location", 80, (BX + 0.1, 0, 1.15))
+    point_light((BX - 1, -2, 3), 300, (1.0, 0.92, 0.8), radius=1.0, flicker=False)
+    cams = cuts([(1, (1.6, -3.2, 5.2), (-0.5, 1.5, 4.6), 30, (1.2, -3.0, 5.0), (-0.7, 1.5, 4.6)),
+                 (38, (BX + 1.9, -2.4, 1.3), (BX, 0, 0.35), 32, (BX + 1.7, -2.2, 1.4), (BX, 0, 0.3)),
+                 (92, (6.0, -10.0, 3.2), (0, 2.0, 2.6), 26, (5.5, -9.5, 3.0), (0, 2.0, 2.4))])
+    label(cams, "BROKEN ROCK", 20, 37, bad=True)
+    label(cams, "ROOF CAVES IN", 146, N, bad=True)
+
+
+# ---- shot 4: blast a little, spray concrete, bolt it (NATM)
+YF0, YF1 = 6.0, 8.6
+
+
+def natm_rock(seed=5, ghost_front=False):
+    """Rock around a tunnel open to y=YF1 (front slab y<2.4 kept separate)."""
+    blast = []
+    def keep(c):
+        x, y, z = c
+        if in_void(c, ymax=YF0):
+            return False
+        if YF0 < y <= YF1 and in_void(c, m=0.2):
+            blast.append(c)
+            return False
+        return True
+    cubes = gen_cubes(-8, 8, -0.2, 14, -1.2, 8.5, step=0.95, seed=seed, keep=keep)
+    front = [c for c in cubes if c[0][1] < 2.4]
+    back = [c for c in cubes if c[0][1] >= 2.4]
+    Fr = rubble(front, [ROCKA, ROCKB, ROCKC], "front")
+    rubble(back, [ROCKA, ROCKB, ROCKC], "back")
+    G = rubble(front, [GHOSTR, GHOSTR, GHOSTR], "front_ghost")
+    box((5.2, 30, 0.2), (0, 6, -0.1), DIRT)
+    return Fr, G, blast
+
+
+def shot_natm():
+    sky_day(0.6)
+    Fr, G, blast = natm_rock()
+    rnd = random.Random(9)
+    fb = 18
+    for c in blast:
+        s = tuple(rnd.uniform(0.85, 1.25) * 0.95 for _ in range(3))
+        r = tuple(math.radians(rnd.uniform(-22, 22)) for _ in range(3))
+        o = rock_piece(c, s, r, [ROCKA, ROCKB, ROCKC][rnd.randrange(3)])
+        key(o, "location", fb, c)
+        key(o, "location", fb + 10, (c[0] * 1.3, c[1] - rnd.uniform(1.5, 3.5), max(0.3, c[2] - 1.5)))
+        key(o, "scale", fb + 8, (1, 1, 1))
+        key(o, "scale", fb + 14, (0, 0, 0))
+    fl = ball(1.6, (0, YF0 + 0.8, 2.0), FLASHR, seg=16)
+    key(fl, "scale", 1, (0, 0, 0))
+    key(fl, "scale", fb - 1, (0, 0, 0))
+    key(fl, "scale", fb + 2, (1.2, 1.2, 1.2))
+    key(fl, "scale", fb + 8, (0, 0, 0))
+    puffs((0, YF0 + 0.5, 1.6), fb, 60, every=3, m=DUSTA, r=(0.3, 0.6), drift=(0, -2.2, 0.8), spread=2.0, life=30, seed=3)
+    # spray robot and lining in rings along y
+    shells = []
+    for i in range(10):
+        y0 = -0.2 + i * (YF1 - 0.4 + 0.2) / 10
+        y1 = y0 + (YF1 - 0.4 + 0.2) / 10
+        sh = arch_shell(y0, y1)
+        shells.append(sh)
+    fs0 = 86
+    order = list(range(9, -1, -1))
+    for n_, i in enumerate(order):
+        f = fs0 + n_ * 7
+        pop_in(shells[i], f, 5)
+    R = empty((1.0, 4.0, 0))
+    for o in (box((1.2, 2.0, 0.8), (0, 0, 0.55), YELLOW, bevel=0.05), box((1.4, 2.2, 0.3), (0, 0, 0.15), BODYB)):
+        o.parent = R
+    arm = empty((0, 0, 1.0))
+    arm.parent = R
+    a1 = beam((0, 0, 0), (-0.9, 1.6, 1.6), 0.18, YELLOW)
+    a1.parent = arm
+    noz = cyl(0.09, 0.4, (-0.9, 1.6, 1.6), PIPER, verts=12)
+    noz.parent = arm
+    key(R, "location", 80, (1.0, YF1 - 2.0, 0))
+    key(R, "location", 156, (1.0, 1.0, 0))
+    for n_, i in enumerate(order):
+        f = fs0 + n_ * 7
+        yc = -0.2 + (i + 0.5) * (YF1 - 0.2) / 10
+        for k in range(5):
+            a = math.radians(20 + 35 * k)
+            tgt = (1.95 * math.cos(a) * (-1 if k % 2 else 1), yc, 2.0 + 1.95 * math.sin(a))
+            stream([(0.1, yc - 0.6, 2.6), tgt], 2, SPRAYM, t0=f - 4 + k, every=3, travel=6, r=0.07, t1=f + 8)
+    # bolts radiating into the rock at y = 1.2 (seen through the ghost front slab)
+    bolts = []
+    angs = [0, 25, 50, 75, 90, 105, 130, 155, 180]
+    fbolt = 176
+    for yb in (1.2, 3.4, 5.6):
+        for j, ad in enumerate(angs):
+            a = math.radians(ad)
+            d = Vector((math.cos(a), 0, math.sin(a)))
+            p1 = Vector((0, yb, 2.0)) + d * 2.05
+            P = rod(tuple(p1), d, 2.6, 0.05, BOLTG)
+            grow(P, fbolt + j * 3, fbolt + j * 3 + 10)
+            pl = box((0.3, 0.3, 0.05), (0, 0, 0), BOLTM)
+            pl.parent = P
+            pl.location = (0, 0, 0.02)
+            bolts.append(P)
+        for side in (-1, 1):
+            for zw in (0.7,):
+                d = Vector((side, 0, 0))
+                P = rod((side * 2.05, yb, zw), d, 2.6, 0.05, BOLTG)
+                grow(P, fbolt + 30, fbolt + 40)
+    glow_ramp(BOLTG, 226, 236, 3.0)
+    # rock "holds itself": a glowing ring in the rock around the tunnel
+    ring = torus(3.3, 0.09, (0, 1.2, 2.0), RINGG, rot=(math.radians(90), 0, 0))
+    pop_in(ring, 262, 10)
+    hide_at(Fr, 170)
+    vis(G, 170, N + 5)
+    tunnel_lights(0.5, 9, every=2.5, z=3.4, energy=40)
+    point_light((1.0, YF0 - 1.0, 2.0), 80, (1.0, 0.85, 0.6), radius=0.5, flicker=False)
+    point_light((0, -6, 3), 250, (1.0, 0.95, 0.85), radius=1.0, flicker=False)
+    cams = cuts([(1, (1.3, 0.6, 1.8), (0, YF0 + 2, 2.0), 22, (1.1, 1.2, 1.8), (0, YF0 + 2, 2.0)),
+                 (80, (1.3, 1.4, 1.0), (-0.8, 6.5, 3.2), 20, (1.2, 1.8, 1.0), (-0.8, 6.5, 3.2)),
+                 (170, (0.0, -8.5, 2.6), (0, 1.2, 2.4), 28, (0.0, -8.0, 2.6), (0, 1.2, 2.4))])
+    label(cams, "FEW METERS", 42, 79)
+    label(cams, "SPRAY CONCRETE", 92, 169)
+    label(cams, "STEEL BOLTS", 186, 222)
+    label(cams, "PINNED TOGETHER", 230, N)
+
+
+# ---- shot 5: icy water bursts in at a fault, a burst pipe, pumps and grout
+def shot_water():
+    sky_day(0.6)
+    def keep(c):
+        return not in_void(c, ymax=11.5)
+    cubes = gen_cubes(-7, 7, -0.2, 14, -1.2, 7.5, step=0.95, seed=8, keep=keep)
+    cubes = [(c, s, r, 3 if 6.0 < c[1] < 8.6 else k) for c, s, r, k in cubes]
+    rubble(cubes, [ROCKA, ROCKB, ROCKC, FAULTM])
+    box((5.2, 30, 0.2), (0, 6, -0.1), DIRT)
+    arch_shell(-0.2, 5.8)
+    arch_shell(8.8, 11.4)
+    srcs = [(-1.6, 6.6, 3.3), (1.2, 7.2, 3.8), (-1.9, 7.8, 1.8), (1.9, 6.9, 2.4), (0.3, 8.0, 3.95), (-0.9, 6.4, 3.7), (1.7, 8.2, 3.0)]
+    fburst, fstop = 50, 158
+    cracks = []
+    for i, (x, y, z) in enumerate(srcs):
+        cr = box((0.5, 0.08, 0.08), (x * 0.98, y, z * 0.99), WATERA, rot=(0, 0, random.Random(i).uniform(0, 3)))
+        vis(cr, fburst - 4, fstop)
+        cracks.append(cr)
+        gp = box((0.55, 0.12, 0.12), (x * 0.97, y, z * 0.985), GROUTM, rot=(0, 0, random.Random(i).uniform(0, 3)))
+        pop_in(gp, fstop - 6 + i, 5)
+        inward = Vector((-x, 0, 2.0 - z)).normalized()
+        p0 = Vector((x, y, z))
+        path = [tuple(p0), tuple(p0 + inward * 0.6 + Vector((0, -0.2, 0))), tuple(p0 + inward * 1.0 + Vector((0, -0.4, -z * 0.5))), (p0.x * 0.5, y - 0.6, 0.2)]
+        stream(path, 60, WATERA, t0=fburst + i, every=1, travel=16, r=0.11, t1=fstop)
+    pool = box((3.9, 12, 0.5), (0, 5.0, -0.3), WPOOL)
+    key(pool, "location", 1, (0, 5.0, -0.3))
+    key(pool, "location", fburst + 4, (0, 5.0, -0.3))
+    key(pool, "location", 112, (0, 5.0, 0.05))
+    key(pool, "location", 125, (0, 5.0, 0.05))
+    key(pool, "location", 165, (0, 5.0, -0.3))
+    # pumps and hoses
+    for x in (-1.2, 1.2):
+        P = box((0.7, 0.9, 0.6), (x, 3.2, 0.3), YELLOW, bevel=0.04)
+        curve_tube([(x, 3.6, 0.4), (x * 1.1, 5.0, 0.05), (x, 6.5, 0.05)], 0.07, BODYB)
+        curve_tube([(x, 2.8, 0.4), (x * 1.3, 1.0, 0.2), (x * 1.5, -2.0, 0.2)], 0.07, BODYB)
+        pop_in(P, 117, 6)
+    # grout machine + pipes into the cracks
+    GM = box((0.8, 1.2, 0.8), (1.4, 4.6, 0.4), mat("gm_a", "#3A6EA5", rough=0.5), bevel=0.04)
+    pop_in(GM, 140, 6)
+    for i, (x, y, z) in enumerate(srcs[:4]):
+        t = curve_tube([(1.4, 4.6, 0.8), (x * 0.6, y - 0.6, z * 0.6), (x * 0.95, y, z * 0.97)], 0.04, GROUTM)
+        vis(t, 145 + i * 2, N + 5)
+    # burst-pipe close-up, far away
+    PX = 60.0
+    box((6, 0.2, 4), (PX, 0.4, 1.0), TILEA)
+    cyl(0.12, 5.0, (PX, 0, 1.4), COPPER, rot=(0, math.radians(90), 0), verts=20)
+    box((0.08, 0.2, 0.05), (PX, -0.09, 1.45), DARKA)
+    for k in range(6):
+        a = math.radians(-60 + 24 * k)
+        path = [(PX, -0.1, 1.45), (PX + 0.4 * math.sin(a) - 0.3, -0.5, 1.6 + 0.3 * math.cos(a)), (PX + 0.9 * math.sin(a) - 0.6, -0.8, 0.9)]
+        stream(path, 40, WATERA, t0=60 + k, every=1, travel=12, r=0.045, t1=N)
+    point_light((PX - 1, -2.5, 2.5), 250, (1.0, 0.95, 0.85), radius=1.0, flicker=False)
+    tunnel_lights(0.5, 12, every=2.5, z=3.4, energy=40)
+    point_light((0, -6, 3), 200, (1.0, 0.95, 0.85), radius=1.0, flicker=False)
+    cams = cuts([(1, (1.1, 1.0, 1.6), (-0.2, 7.5, 2.6), 22, (1.0, 1.8, 1.6), (-0.2, 7.5, 2.6)),
+                 (76, (PX + 0.9, -1.9, 1.5), (PX, -0.5, 1.35), 30, (PX + 0.8, -1.8, 1.5), (PX, -0.5, 1.35)),
+                 (116, (1.5, -1.2, 2.4), (-0.3, 6.5, 2.0), 22, (1.3, -0.6, 2.2), (-0.3, 6.5, 2.2))])
+    label(cams, "WATER BURST", 56, 75, bad=True)
+    label(cams, "SEALED", 164, N)
+
+
+# ---- shot 6: avalanches at the entrance, the snow shed, then the drive
+def av_z(x, y):
+    side = (y - 2.4) * 1.05 if y > 2.4 else (-(-y - 2.9) * 0.9 if y < -2.9 else 0.0)
+    ridge = x * 1.4 if x > 0.3 else 0.0
+    z = max(side, ridge) + nz(x, y, 0.25, 0.4) * (0 if -2.9 <= y <= 2.4 and x < 0.3 else 1)
+    return z
+
+
+def av_balls(n, f0, path_fn, seed, settle=None):
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        x = rnd.uniform(-9.0, -0.8)
+        s0 = f0 + rnd.randint(0, 22)
+        pts = path_fn(x, rnd)
+        b = ball(rnd.uniform(0.25, 0.6), pts[0], SNOWA, seg=10)
+        key(b, "scale", 1, (0, 0, 0))
+        key(b, "scale", s0 - 1, (0, 0, 0))
+        key(b, "scale", s0, (1, 1, 1))
+        for q, p in enumerate(pts):
+            key(b, "location", s0 + q * 9, p)
+        out.append(b)
+    puffs(lambda f: (rnd.uniform(-9, -1), 5.5, 4.0), f0, f0 + 40, every=1, m=SMK, r=(0.5, 1.1), drift=(0, -5, 0.5), spread=2.5, life=30, seed=seed + 1)
+    return out
+
+
+def shot_avalanche():
+    sky_day(0.7, top="#4F86C4", bottom="#D8E4F0")
+    sun_obj().data.energy = 2.8
+    terrain("av", av_z, -40, 20, -25, 24, 0.5, snow=-99, steep=1.1, mats=[ROCKA, SNOWA, SNOWA])
+    box((40, 5.0, 0.06), (-20, -0.25, 0.02), ROAD)
+    # portal headwall with the tunnel mouth
+    hw = box((1.0, 6.0, 5.0), (0.3, -0.25, 2.5), CONCR, bevel=0.05)
+    cutter = cyl(1.9, 3.0, (0.3, -0.25, 1.6), rot=(0, math.radians(90), 0), verts=32)
+    cut(hw, cutter)
+    cutter2 = box((3.0, 3.8, 1.6), (0.3, -0.25, 0.8))
+    cut(hw, cutter2)
+    box((6.0, 3.6, 3.4), (3.5, -0.25, 1.7), DARKA)
+    for k in range(4):
+        ball(0.08, (1.2 + k * 1.2, -0.25, 3.0), LAMP, seg=8)
+    t = text3d("ATAL TUNNEL", (-0.25, -0.25, 4.3), size=0.5, m=YEARB, rot=(math.radians(90), 0, math.radians(-90)))
+    # first avalanche buries the road and a parked car
+    Cb = car((-4.5, -1.0, 0.0), CARS[2], rotz=0, lights=False)
+    hide_all(Cb, 80)
+    def path1(x, rnd):
+        y0 = rnd.uniform(12, 16)
+        return [(x, y0, av_z(x, y0) + 0.5), (x, 7.0, av_z(x, 7.0) + 0.5), (x, 2.8, 0.9), (x + rnd.uniform(-0.5, 0.5), rnd.uniform(-2.0, 1.5), rnd.uniform(0.3, 1.2))]
+    b1 = av_balls(170, 16, path1, seed=1)
+    for b in b1:
+        hide_at(b, 80)
+    pile = ball(1.0, (-4.5, -0.3, 0.0), SNOWA, seg=24)
+    pile.scale = (5.0, 3.0, 1.5)
+    pop_in(pile, 50, 14, final=(5.0, 3.0, 1.5))
+    hide_at(pile, 80)
+    # snow shed: back wall against the slope, columns on the valley side, sloping roof
+    shed = []
+    for xx in [-9.0 + 1.5 * k for k in range(7)]:
+        c = box((0.35, 0.35, 3.0), (xx, -2.55, 1.5), CONCR, bevel=0.03)
+        pop_in(c, 84 + int((xx + 9) * 1.2), 6)
+    wall = box((9.6, 0.5, 3.2), (-4.5, 2.25, 1.6), CONCR, bevel=0.03)
+    pop_in(wall, 82, 8)
+    roof = box((9.8, 5.6, 0.4), (-4.5, -0.15, 3.25), CONCR, bevel=0.04, rot=(math.radians(-7), 0, 0))
+    pop_in(roof, 98, 8)
+    fill = box((9.8, 2.0, 1.2), (-4.5, 3.4, 3.2), SNOWA, rot=(math.radians(-25), 0, 0))
+    pop_in(fill, 104, 8)
+    def path2(x, rnd):
+        y0 = rnd.uniform(12, 16)
+        return [(x, y0, av_z(x, y0) + 0.5), (x, 7.0, av_z(x, 7.0) + 0.5), (x, 2.6, 3.9), (x, -2.6, 3.4), (x + rnd.uniform(-0.4, 0.4), -6.5, av_z(x, -6.5) + 0.4)]
+    b2 = av_balls(170, 136, path2, seed=2)
+    for b in b2:
+        hide_at(b, 209)
+    # the drive: headlights out of the tunnel, under the shed
+    C = car((1.0, -1.2, 0.0), CARS[0], rotz=math.pi)
+    for o in [C] + list(C.children_recursive):
+        if o.type != "EMPTY":
+            show_at(o, 209)
+    key(C, "location", 209, (2.5, -1.2, 0.0))
+    key(C, "location", 300, (-10.0, -1.2, 0.0))
+    key(C, "location", N, (-24.0, -1.2, 0.0))
+    snowfall(-6, -2, 0, 22, 14, 9, 200, seed=5)
+    cams = cuts([(1, (-15.0, -12.0, 4.0), (-3.0, 3.0, 3.0), 24, (-14.0, -11.0, 3.6), (-3.0, 2.0, 2.6)),
+                 (50, (-8.5, -6.5, 1.6), (-4.0, 0.0, 1.0), 28, (-8.2, -6.2, 1.8), (-4.0, 0.0, 1.0)),
+                 (80, (-17.0, -11.0, 6.0), (-4.0, 1.0, 2.4), 26, (-16.0, -10.0, 5.6), (-4.0, 1.0, 2.4)),
+                 (136, (-15.0, -9.0, 2.2), (-4.0, 0.0, 3.0), 26, (-14.5, -8.6, 2.4), (-4.0, 0.0, 3.0)),
+                 (209, (-13.0, 0.3, 1.1), (-3.0, -1.2, 1.0), 28, (-13.5, 0.4, 1.2), (-6.0, -1.2, 0.9)),
+                 (300, (-20.0, -18.0, 9.0), (-2.0, 2.0, 3.0), 28, (-26.0, -24.0, 13.0), (-2.0, 2.0, 3.0))])
+    label(cams, "AVALANCHE", 22, 49, bad=True)
+    label(cams, "SNOW SHED", 108, 135)
+    label(cams, "SLIDES OVER", 160, 208)
+    label(cams, "10 MINUTES", 262, 299)
+    label(cams, "ALL YEAR", 304, N)
+
+
+# ---------------------------------------------------------------- Ploughs (story style)
+SOILP = mat("soil_p", "#7A5634", rough=0.95, noise=("#64452A", 9))
+SOILD = mat("soild_p", "#5A3E25", rough=0.95, noise=("#4A321D", 12))
+SOILW = mat("soilw_p", "#8A6440", rough=0.95, noise=("#76543A", 14))
+MUDP = mat("mud_p", "#4E3A28", rough=0.6, noise=("#3E2E1F", 20))
+WEEDP = mat("weed_p", "#5E9A3A", rough=0.8)
+OXP = mat("ox_p", "#8A5A3A", rough=0.8, noise=("#74482C", 10))
+OXD = mat("oxd_p", "#3A2A20", rough=0.8)
+HORN = mat("horn_p", "#E8DDC4", rough=0.5)
+WOODP = mat("wood_p", "#9B6B3D", rough=0.7, noise=("#7E5530", 12))
+IRONP = mat("iron_p", "#4A4440", rough=0.7, metal=0.6, noise=("#6A4A34", 15))
+STEELP = mat("steel_p", "#E4E8EC", rough=0.08, metal=1.0)
+TRAC = mat("trac_p", "#2E7D32", rough=0.35, metal=0.2)
+TRACY = mat("tracy_p", "#F2C230", rough=0.4)
+PANP = mat("pan_p", "#2A2C30", rough=0.35, metal=0.7)
+CAKE = mat("cake_p", "#E0A85A", rough=0.6, noise=("#C88A3E", 8))
+SHIRT = mat("shirt_p", "#B5543C", rough=0.8)
+SKIN = mat("skin_p", "#C68A60", rough=0.6)
+
+
+def ground_soil(w=40, d=30, x=0, y=0):
+    field(trees=180)
+    box((w, d, 0.06), (x, y, 0.0), SOILP)
+
+
+def weeds(xr, yr, n, seed=1, h=(0.12, 0.25)):
+    rnd = random.Random(seed)
+    v, f = [], []
+    for i in range(n):
+        x, y = rnd.uniform(*xr), rnd.uniform(*yr)
+        hh = rnd.uniform(*h)
+        for k in range(3):
+            a = rnd.uniform(0, 6.28)
+            n0 = len(v)
+            v += [(x - 0.02, y, 0.03), (x + 0.02, y, 0.03), (x + math.cos(a) * hh * 0.4, y + math.sin(a) * hh * 0.4, 0.03 + hh)]
+            f.append((n0, n0 + 1, n0 + 2))
+    return mesh_obj("weeds", v, f, [WEEDP], recalc=False)
+
+
+def ox(loc, walk=(1, 0), step=10):
+    O = empty(loc)
+    parts = [box((1.9, 0.85, 0.85), (0, 0, 1.15), OXP, bevel=0.12), box((0.55, 0.5, 0.55), (1.15, 0, 1.35), OXP, bevel=0.1),
+             box((0.3, 0.42, 0.25), (1.45, 0, 1.22), OXD, bevel=0.06)]
+    for s in (-1, 1):
+        parts.append(cyl(0.05, 0.5, (1.2, s * 0.38, 1.7), HORN, rot=(s * math.radians(-60), 0, 0), verts=8, r2=0.01))
+    for o in parts:
+        o.parent = O
+    legs = []
+    for lx in (-0.7, 0.7):
+        for ly in (-0.3, 0.3):
+            H = empty((lx, ly, 0.8))
+            H.parent = O
+            L = box((0.18, 0.18, 0.8), (0, 0, -0.4), OXP, bevel=0.03)
+            L.parent = H
+            hf = box((0.2, 0.2, 0.08), (0, 0, -0.8), OXD)
+            hf.parent = H
+            legs.append((H, 1 if (lx > 0) == (ly > 0) else -1))
+    f0, f1 = walk
+    if f1 > f0:
+        f = f0
+        sgn = 1
+        while f <= f1:
+            for H, ph in legs:
+                key(H, "rotation_euler", f, (0, math.radians(18) * sgn * ph, 0))
+            sgn = -sgn
+            f += step
+    return O
+
+
+def mould_mesh(m, L=1.0, W=0.45, H=0.5, nu=10, nv=6):
+    v, f = [], []
+    for i in range(nu + 1):
+        u = i / nu
+        for j in range(nv + 1):
+            t = j / nv
+            x = -u * L
+            y = W * u * (0.25 + t) ** 1.3
+            z = t * H * (0.6 + 0.5 * u)
+            v.append((x, y, z))
+    for i in range(nu):
+        for j in range(nv):
+            a = i * (nv + 1) + j
+            f.append((a, a + nv + 1, a + nv + 2, a + 1))
+    return mesh_obj("mould", v, f, [m], smooth=True, recalc=False)
+
+
+def plough(m=IRONP, board=True, handles=True, beam_len=2.2):
+    P = empty((0, 0, 0))
+    parts = []
+    sh = mesh_obj("share", [(0.35, 0, 0.0), (-0.2, 0, 0.0), (-0.2, 0.3, 0.0), (-0.2, 0, 0.12)], [(0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 3)], [m])
+    parts.append(sh)
+    if board:
+        mb = mould_mesh(m)
+        mb.location = (-0.1, 0.0, 0.0)
+        parts.append(mb)
+    parts.append(box((1.2, 0.06, 0.18), (-0.55, -0.02, 0.1), m))
+    parts.append(beam((-0.3, 0, 0.15), (beam_len, 0, 0.9), 0.09, WOODP))
+    if handles:
+        for s in (-1, 1):
+            parts.append(beam((-0.6, 0, 0.2), (-1.6, s * 0.3, 1.1), 0.06, WOODP))
+    for o in parts:
+        o.parent = P
+    return P
+
+
+def slices(x0, x1, y, n, fx, m=SOILW, seed=1, flip=165, wy=0.55, weedy=True):
+    """Soil strips along x that flip over to +y when fx(x) frame arrives."""
+    rnd = random.Random(seed)
+    out = []
+    dx = (x1 - x0) / n
+    for i in range(n):
+        x = x0 + (i + 0.5) * dx
+        Pv = empty((x, y + wy / 2, 0.0))
+        s = box((dx * 0.98, wy, 0.2), (0, -wy / 2, 0.1), m, bevel=0.04)
+        s.parent = Pv
+        if weedy:
+            for k in range(3):
+                c = cyl(0.03, 0.18, (rnd.uniform(-dx / 3, dx / 3), -wy / 2 + rnd.uniform(-0.15, 0.15), 0.29), WEEDP, verts=6, r2=0.0)
+                c.parent = Pv
+        f = fx(x)
+        key(Pv, "rotation_euler", 1, (0, 0, 0))
+        key(Pv, "rotation_euler", max(1, f), (0, 0, 0))
+        key(Pv, "rotation_euler", f + 10, (math.radians(flip), 0, 0))
+        out.append(Pv)
+    return out
+
+
+def grow_strip(x0, x1, y, w, f0, f1, m=SOILD, h=0.07):
+    P = empty((x0, y, 0.0))
+    s = box((abs(x1 - x0), w, h), ((x1 - x0) / 2, 0, h / 2), m)
+    s.parent = P
+    key(P, "scale", 1, (0.001, 1, 1))
+    key(P, "scale", max(1, f0), (0.001, 1, 1))
+    key(P, "scale", f1, (1, 1, 1))
+    return P
+
+
+def shot_stick():
+    sky_day(1.0)
+    ground_soil()
+    weeds((-12, 12), (-8, 10), 500, seed=2)
+    pb = person(0, 0, 0.0, s=1.6, shirt=SHIRT)
+    pb.rotation_euler = (0, math.radians(35), 0)
+    Sk = empty((0.75, -0.6, 0.0))
+    st = cyl(0.035, 1.6, (0, 0, 0.8), WOODP, verts=10, r2=0.015)
+    st.parent = Sk
+    holes = []
+    pokes = [20, 45, 70, 92, 112, 132, 152, 172]
+    for k, f in enumerate(pokes):
+        x = 0.75 + 0.35 * k
+        key(Sk, "location", f - 8, (x, -0.6, 0.25))
+        key(Sk, "location", f, (x, -0.6, -0.12))
+        key(Sk, "location", f + 6, (x, -0.6, 0.25))
+        h = cyl(0.07, 0.02, (x, -0.6, 0.035), DARKA, verts=12)
+        pop_in(h, f, 3)
+        puffs((x, -0.6, 0.05), f, f + 4, every=1, m=DUSTA, r=(0.03, 0.06), drift=(0, 0, 0.25), spread=0.15, life=14, seed=k)
+    key(pb, "location", 1, (0, 0, 0))
+    key(pb, "location", N, (2.4, 0, 0))
+    cams = cuts([(1, (2.8, -3.4, 1.4), (0.8, -0.2, 0.7), 30, (3.0, -3.4, 1.4), (1.1, -0.2, 0.7)),
+                 (54, (1.9, -1.6, 0.3), (1.5, -0.6, 0.05), 40, (2.6, -1.6, 0.3), (2.2, -0.6, 0.05)),
+                 (130, (14.0, -16.0, 9.0), (2.0, 2.0, 0.0), 30, (15.0, -17.0, 10.0), (2.0, 2.0, 0.0))])
+    label(cams, "ONE HOLE", 104, 129, bad=True)
+    label(cams, "TOO SLOW", 140, N, bad=True)
+
+
+def shot_ard():
+    sky_day(1.0)
+    ground_soil()
+    weeds((-12, 12), (-6, 10), 700, seed=3)
+    X0, X1 = -6.0, 6.0
+    O = ox((X0 + 2.6, 0, 0), walk=(1, N))
+    key(O, "location", 1, (X0 + 2.6, 0, 0))
+    key(O, "location", N, (X1 + 2.6, 0, 0))
+    A = empty((X0, 0, 0))
+    sh = cyl(0.05, 0.6, (0.15, 0, 0.05), WOODP, rot=(0, math.radians(70), 0), verts=8, r2=0.01)
+    sh.parent = A
+    bm = beam((0, 0, 0.15), (2.0, 0, 1.0), 0.09, WOODP)
+    bm.parent = A
+    hd = beam((0, 0, 0.15), (-0.7, 0, 1.0), 0.06, WOODP)
+    hd.parent = A
+    key(A, "location", 1, (X0, 0, 0))
+    key(A, "location", N, (X1, 0, 0))
+    for fc in O.animation_data.action.fcurves:
+        if fc.data_path == "location":
+            for k in fc.keyframe_points:
+                k.interpolation = "LINEAR"
+    linear(A)
+    grow_strip(X0, X1, 0, 0.12, 1, N, m=SOILD, h=0.07)
+    puffs(lambda f: (X0 + (X1 - X0) * f / N + 0.2, 0, 0.05), 1, N, every=2, m=DUSTA, r=(0.04, 0.09), drift=(-0.3, 0, 0.2), spread=0.15, life=16, seed=4)
+    pf = lambda f: X0 + (X1 - X0) * f / N
+    cams = cuts([(1, (pf(30) + 3.5, -5.0, 1.8), (pf(30), 0, 0.8), 30, (pf(90) + 3.5, -5.0, 1.8), (pf(90), 0, 0.8)),
+                 (94, (pf(94) - 0.6, -1.4, 0.35), (pf(94) + 0.3, 0, 0.05), 35, (pf(165) - 0.6, -1.4, 0.35), (pf(165) + 0.3, 0, 0.05)),
+                 (166, (pf(100) - 1.6, -0.9, 0.3), (pf(100) + 0.6, 0.1, 0.05), 32, (pf(100) - 1.3, -0.9, 0.32), (pf(100) + 0.8, 0.1, 0.05))])
+    label(cams, "JUST A SCRATCH", 118, 165, bad=True)
+    label(cams, "WEEDS STAY", 178, N, bad=True)
+
+
+def shot_mould():
+    sky_day(1.0)
+    ground_soil()
+    weeds((-12, 12), (0.6, 10), 500, seed=5)
+    weeds((-12, 12), (-10, -0.4), 300, seed=6)
+    X0, X1 = -5.0, 5.0
+    P = plough(IRONP)
+    pf = lambda f: X0 + (X1 - X0) * f / N
+    key(P, "location", 1, (pf(1), 0, 0))
+    key(P, "location", N, (pf(N), 0, 0))
+    linear(P)
+    frame_at = lambda x: int((x - X0) / (X1 - X0) * N) + 2
+    slices(X0, X1, -0.05, 26, frame_at, seed=2)
+    grow_strip(X0, X1, -0.3, 0.5, 1, N, m=SOILD, h=0.04)
+    # pan + pancake + spatula, far away
+    BX = 60.0
+    box((4, 3, 0.3), (BX, 0, -0.15), mat("counter_p", "#D8D2C8", rough=0.4))
+    cyl(0.9, 0.12, (BX, 0, 0.06), PANP, verts=40)
+    beam((BX + 0.9, 0, 0.1), (BX + 2.0, 0, 0.2), 0.12, PANP)
+    pk = empty((BX, 0, 0.16))
+    c = cyl(0.62, 0.07, (0, 0, 0), CAKE, verts=32)
+    c.parent = pk
+    sp = empty((BX - 1.8, 0, 0.14))
+    blade = box((0.6, 0.5, 0.02), (0.3, 0, 0), STEELP)
+    blade.parent = sp
+    hdl = beam((-0.0, 0, 0.0), (-1.0, 0, 0.3), 0.07, mat("hdl_p", "#222222"))
+    hdl.parent = sp
+    fsp = 100
+    key(sp, "location", 88, (BX - 1.8, 0, 0.14))
+    key(sp, "location", fsp, (BX - 0.6, 0, 0.13))
+    key(sp, "location", fsp + 12, (BX - 0.4, 0, 0.6))
+    key(sp, "rotation_euler", fsp, (0, 0, 0))
+    key(sp, "rotation_euler", fsp + 12, (0, math.radians(-30), 0))
+    key(pk, "location", fsp, (BX, 0, 0.16))
+    key(pk, "location", fsp + 10, (BX + 0.1, 0, 0.9))
+    key(pk, "location", fsp + 22, (BX + 0.15, 0, 0.16))
+    key(pk, "rotation_euler", fsp, (0, 0, 0))
+    key(pk, "rotation_euler", fsp + 22, (0, math.radians(180), 0))
+    cams = cuts([(1, (pf(20) + 2.6, -2.6, 1.2), (pf(20), 0.1, 0.3), 30, (pf(85) + 2.6, -2.6, 1.2), (pf(85), 0.1, 0.3)),
+                 (88, (BX + 1.4, -2.6, 1.6), (BX, 0, 0.3), 32, (BX + 1.3, -2.5, 1.6), (BX, 0, 0.35)),
+                 (150, (pf(170) - 2.2, 2.6, 0.9), (pf(170), 0.2, 0.15), 30, (pf(240) - 2.2, 2.6, 0.9), (pf(240), 0.2, 0.15))])
+    label(cams, "MOULDBOARD", 62, 87)
+    label(cams, "LIKE A SPATULA", 110, 149)
+    label(cams, "WEEDS BURIED", 208, N)
+
+
+def shot_steel():
+    sky_day(1.0)
+    ground_soil()
+    weeds((-12, 12), (0.6, 10), 400, seed=7)
+    # iron plough clogging and stopping
+    P = plough(IRONP)
+    key(P, "location", 1, (-6.0, 0, 0))
+    key(P, "location", 60, (-4.0, 0, 0))
+    key(P, "location", 110, (-3.4, 0, 0))
+    hide_all(P, 138)
+    rnd = random.Random(3)
+    for i in range(36):
+        f = 20 + i * 2
+        b = ball(rnd.uniform(0.06, 0.13), (rnd.uniform(-0.9, -0.1), rnd.uniform(0.05, 0.4), rnd.uniform(0.05, 0.45)), MUDP, seg=10)
+        b.parent = P
+        pop_in(b, f, 4)
+    slices(-6.0, -3.4, -0.05, 7, lambda x: int((x + 6.0) / 2.6 * 100) + 2, m=MUDP, seed=3, flip=60)
+    yr = text3d("1837", (0, 0, 0), size=0.5, m=YEARB, rot=(math.radians(90), 0, 0))
+    # steel plough sliding through
+    S = plough(STEELP)
+    X0, X1, fs0 = 2.0, 12.0, 140
+    key(S, "location", 1, (X0, 0, 0))
+    key(S, "location", fs0, (X0, 0, 0))
+    key(S, "location", N, (X1, 0, 0))
+    linear(S)
+    for o in [S] + list(S.children_recursive):
+        if o.type != "EMPTY":
+            show_at(o, fs0)
+    fx = lambda x: fs0 + int((x - X0) / (X1 - X0) * (N - fs0)) + 2
+    slices(X0, X1, -0.05, 24, fx, m=SOILW, seed=4)
+    grow_strip(X0, X1, -0.3, 0.5, fs0, N, m=SOILD, h=0.04)
+    cams = cuts([(1, (-2.6, -2.4, 0.9), (-4.4, 0.1, 0.3), 32, (-2.4, -2.2, 0.8), (-3.6, 0.1, 0.25)),
+                 (130, (0.0, -3.0, 0.4), (0.0, 0.0, 0.4), 30, (0.0, -2.8, 0.4), (0.0, 0.0, 0.4)),
+                 (156, (X0 + 2.6, -2.2, 0.9), (X0 + 0.8, 0.1, 0.25), 32, (X0 + 6.5, -2.2, 0.9), (X0 + 4.8, 0.1, 0.25)),
+                 (250, (X0 + 8.5, -1.1, 0.5), (X0 + 7.0, 0.2, 0.2), 32, (X0 + 9.0, -1.1, 0.5), (X0 + 7.6, 0.2, 0.2))])
+    yr.parent = cams[1][2]
+    yr.location = (0, 0, -4)
+    yr.rotation_euler = (0, 0, 0)
+    pop_in(yr, 136, 6)
+    label(cams, "CLOGGED", 88, 129, bad=True)
+    label(cams, "POLISHED STEEL", 211, 249)
+    label(cams, "SLIDES OFF", 262, N)
+
+
+def tractor(m=TRAC):
+    T = empty((0, 0, 0))
+    parts = [box((2.2, 1.0, 0.8), (0.5, 0, 1.0), m, bevel=0.08), box((1.1, 1.2, 0.3), (-0.4, 0, 0.75), m, bevel=0.05),
+             box((1.0, 1.1, 1.0), (-0.5, 0, 1.75), WIN, bevel=0.04), box((1.15, 1.25, 0.08), (-0.5, 0, 2.28), m),
+             cyl(0.06, 0.8, (1.2, 0.35, 1.7), BODYB, verts=10)]
+    for s in (-1, 1):
+        parts.append(cyl(0.85, 0.5, (-0.6, s * 0.85, 0.85), TYRE, rot=(math.radians(90), 0, 0), verts=32))
+        parts.append(cyl(0.45, 0.42, (-0.6, s * 1.11, 0.85), TRACY, rot=(math.radians(90), 0, 0), verts=24))
+        parts.append(cyl(0.45, 0.3, (1.3, s * 0.6, 0.45), TYRE, rot=(math.radians(90), 0, 0), verts=24))
+        parts.append(cyl(0.22, 0.32, (1.3, s * 0.62, 0.45), TRACY, rot=(math.radians(90), 0, 0), verts=16))
+    for k in range(5):
+        y = -1.1 + k * 0.55
+        b = mould_mesh(STEELP, L=0.7, W=0.3, H=0.35)
+        b.location = (-2.4 - k * 0.25, y, 0.0)
+        parts.append(b)
+        parts.append(beam((-2.2 - k * 0.25, y, 0.15), (-2.2 - k * 0.25, y, 0.6), 0.07, TRACY))
+    parts.append(beam((-1.4, 0, 0.6), (-3.6, 0, 0.6), 0.12, TRACY))
+    parts.append(beam((-3.4, -1.3, 0.6), (-2.2, 1.3, 0.6), 0.1, TRACY))
+    for o in parts:
+        o.parent = T
+    return T
+
+
+def shot_tractor():
+    sky_day(1.0)
+    ground_soil(w=60, d=40)
+    weeds((-25, 25), (-15, 15), 900, seed=9)
+    O = ox((-20, -4, 0))
+    hd = [c for c in O.children if c.type == "MESH"]
+    key(O, "rotation_euler", 1, (0, 0, 0))
+    key(O, "rotation_euler", 40, (0, math.radians(6), 0))
+    # tractor pulls 5 furrows at once
+    T = tractor()
+    X0, X1 = -10.0, 14.0
+    key(T, "location", 60, (X0, 0, 0))
+    key(T, "location", 226, (X1, 0, 0))
+    linear(T)
+    for k in range(5):
+        grow_strip(X0 - 2.6, X1 - 2.6, -1.1 + k * 0.55 + 0.15, 0.42, 60, 226, m=SOILD if k % 2 else SOILW, h=0.08)
+    puffs(lambda f: (X0 + (X1 - X0) * max(0, min(1, (f - 60) / 166)) - 3.0, 0, 0.1), 70, 226, every=2, m=DUSTA, r=(0.08, 0.2), drift=(-0.6, 0, 0.4), spread=0.8, life=20, seed=5)
+    # time-lapse: the rest of the field turns striped
+    for i in range(14):
+        y = 2.0 + i * 1.1
+        for sgn in (1, -1):
+            yy = y * sgn if sgn > 0 else -y - 0.4
+            grow_strip(-25, 25, yy, 1.0, 145 + i * 4 + (0 if sgn > 0 else 2), 160 + i * 4, m=SOILD if i % 2 else SOILW, h=0.07)
+    s = sun_obj()
+    key(s, "rotation_euler", 140, (math.radians(45), 0, math.radians(-35)))
+    key(s, "rotation_euler", 226, (math.radians(75), 0, math.radians(-80)))
+    tf = lambda f: X0 + (X1 - X0) * (f - 60) / 166
+    cams = cuts([(1, (-17.0, -7.5, 1.6), (-20.0, -4.0, 1.2), 32, (-17.4, -7.3, 1.5), (-20.0, -4.0, 1.1)),
+                 (66, (tf(70) + 4.0, -4.5, 1.8), (tf(70), 0, 0.8), 28, (tf(140) + 4.0, -4.5, 1.8), (tf(140), 0, 0.8)),
+                 (141, (0.0, -30.0, 26.0), (0.0, 2.0, 0.0), 30, (0.0, -32.0, 28.0), (0.0, 2.0, 0.0)),
+                 (226, (X1 + 5.0, -6.0, 1.4), (X1 - 2.0, 0, 1.0), 28, (X1 + 6.0, -7.0, 1.6), (X1 - 2.0, 0, 1.0))])
+    label(cams, "TIRED", 48, 65, bad=True)
+    label(cams, "MANY BLADES", 108, 140)
+    label(cams, "WHOLE FIELD", 166, 196)
+    label(cams, "ONE DAY", 198, 225)
+
+
+# ---------------------------------------------------------------- Akashi Kaikyo (story style)
+TOWK = mat("tow_k", "#B9C9C0", rough=0.45, metal=0.3)
+TOWD = mat("towd_k", "#8FA39A", rough=0.5, metal=0.3)
+CABK = mat("cab_k", "#D8DDE0", rough=0.3, metal=0.8)
+SEAK = flowing("sea_k", "#24597A", "#3F7FA6", scale=1.6, speed=(0.6, 0.4, 0))
+UWAT = mat("uwat_k", "#2F7FA8", alpha=0.28, rough=0.1)
+SEABK = mat("seab_k", "#8A7A5E", rough=0.95, noise=("#6E604A", 10))
+CURR = mat("curr_k", "#BFF3FF", emit=2.0, alpha=0.8)
+CURR.shadow_method = "NONE"
+CONCK = mat("conc_k", "#A9A69F", rough=0.85, noise=("#9A978F", 20))
+HONEY = mat("honey_k", "#E8A21C", rough=0.15, alpha=0.9, emit=0.3)
+GLASSK = mat("glass_k", "#D8F0FF", alpha=0.2, rough=0.05)
+WINDK = mat("wind_k", "#DFF6FF", emit=1.8, alpha=0.8)
+WINDK.shadow_method = "NONE"
+LANDK = mat("land_k", "#6E8A4E", rough=0.95, noise=("#5A7640", 5))
+CHAIRK = mat("chair_k", "#9B6B3D", rough=0.6, noise=("#7E5530", 12))
+ROPEK = mat("rope_k", "#D8C08A", rough=0.9)
+USURF = mat("usurf_k", "#6FB4DA", alpha=0.55, rough=0.1)
+USURF.shadow_method = "NONE"
+GHOSTK = mat("ghost_k", "#B9C9C0", alpha=0.25, rough=0.4)
+MASSK = mat("mass_k", "#F2C230", rough=0.4, metal=0.3)
+FENCE = mat("fence_k", "#C9A57A", rough=0.8, noise=("#B08A5A", 14))
+
+SP = 16.0        # main span
+TH = 6.5         # tower height
+DZ = 1.7         # deck level
+
+
+def cabz(x, half=SP / 2, side=7.0):
+    low = DZ + 0.25
+    u = abs(x) / half
+    if u <= 1:
+        return low + (TH - 0.2 - low) * u * u
+    d = (abs(x) - half) / side
+    return (TH - 0.2) - (TH - 0.2 - DZ) * min(1, d) ** 0.9
+
+
+def k_tower(x, ghost=False):
+    T = empty((x, 0, 0))
+    m = GHOSTK if ghost else TOWK
+    parts = []
+    for y in (-0.7, 0.7):
+        z = 0.0
+        for w, h in ((0.5, 2.0), (0.44, 2.0), (0.38, 1.6), (0.33, 0.9)):
+            parts.append(box((w, w * 1.15, h), (0, y, z + h / 2), m, bevel=0.03))
+            z += h
+    for z in (2.0, 4.0, 5.6, 6.4):
+        parts.append(box((0.3, 1.4, 0.28), (0, 0, z), m, bevel=0.02))
+    parts.append(box((2.2, 3.2, 0.8), (0, 0, -0.2), CONCK, bevel=0.06))
+    for p in parts:
+        p.parent = T
+    return T
+
+
+def k_cables(x_tow=SP / 2, side=7.0, susp=True):
+    out = []
+    for y in (-0.7, 0.7):
+        xs = [-x_tow - side + i * 0.5 for i in range(int((2 * x_tow + 2 * side) / 0.5) + 1)]
+        out.append(curve_tube([(x, y, cabz(x, x_tow, side)) for x in xs], 0.05, CABK))
+        if susp:
+            x = -x_tow - side + 0.4
+            while x < x_tow + side - 0.4:
+                h = cabz(x, x_tow, side) - DZ
+                if h > 0.08 and abs(abs(x) - x_tow) > 0.2:
+                    out.append(box((0.015, 0.015, h), (x, y, DZ + h / 2), CABK))
+                x += 0.4
+    return out
+
+
+def truss_deck(x0, x1, y0=-0.75, y1=0.75, z=DZ, h=0.5, step=0.5, m=TOWD):
+    out = []
+    L = x1 - x0
+    for y in (y0, y1):
+        out.append(box((L, 0.06, 0.06), ((x0 + x1) / 2, y, z), m))
+        out.append(box((L, 0.06, 0.06), ((x0 + x1) / 2, y, z - h), m))
+        x = x0
+        k = 0
+        while x < x1 - 1e-6:
+            out.append(beam((x, y, z - h), (x + step, y, z), 0.035, m) if k % 2 == 0 else beam((x, y, z), (x + step, y, z - h), 0.035, m))
+            out.append(box((0.04, 0.04, h), (x, y, z - h / 2), m))
+            x += step
+            k += 1
+    out.append(box((L, y1 - y0 + 0.1, 0.05), ((x0 + x1) / 2, 0, z + 0.03), ROAD))
+    out.append(box((L, 0.04, 0.3), ((x0 + x1) / 2, 0, z - h - 0.15), m))
+    return out
+
+
+def k_coasts():
+    def hz(x, y):
+        a = abs(x)
+        land = min(1.0, max(0.0, (a - SP / 2 - 5.0) / 3.0))
+        n = nz(x, y, 0.12, 1.6, 2.0) + nz(x, y, 0.4, 0.3, 6.0)
+        return land * (2.2 + n) - (1 - land) * 0.6
+    terrain("coast", hz, -40, 40, -25, 30, 0.4, snow=99, steep=0.9, mats=[ROCKA, LANDK, LANDK])
+    box((160, 160, 0.02), (0, 20, 0.0), SEAK)
+    for s in (-1, 1):
+        box((1.6, 2.2, 1.4), (s * (SP / 2 + 7.2), 0, DZ - 0.6), CONCK, bevel=0.05)
+
+
+def full_bridge(deck=True):
+    k_coasts()
+    T = [k_tower(-SP / 2), k_tower(SP / 2)]
+    C = k_cables()
+    D = truss_deck(-SP / 2 - 7, SP / 2 + 7) if deck else []
+    return T, C, D
+
+
+def chair(x, rotz=0.0):
+    C = empty((x, 0, 0))
+    C.rotation_euler = (0, 0, rotz)
+    parts = [box((0.5, 0.5, 0.05), (0, 0, 0.48), CHAIRK, bevel=0.01), box((0.05, 0.5, 0.55), (-0.23, 0, 0.78), CHAIRK, bevel=0.01)]
+    for dx in (-0.22, 0.22):
+        for dy in (-0.22, 0.22):
+            parts.append(box((0.04, 0.04, 0.48), (dx, dy, 0.24), CHAIRK))
+    for p in parts:
+        p.parent = C
+    return C
+
+
+def shot_rope():
+    sky_day(1.0)
+    box((12, 12, 0.05), (0, 0, -0.025), mat("floor_k", "#C9B28E", rough=0.5, noise=("#B89F7A", 30)))
+    box((12, 0.1, 5), (0, 3.0, 2.5), mat("wallk", "#E8E2D6", rough=0.8))
+    chair(-1.1, math.pi)
+    chair(1.1)
+    nb = 34
+    fpush = 112
+    for i in range(nb):
+        t = i / (nb - 1)
+        x = -1.1 + 2.2 * t
+        sag = 0.35 * (1 - (2 * t - 1) ** 2)
+        z0 = 0.98 - sag
+        b = ball(0.028, (x, 0, z0), ROPEK, seg=10)
+        for f in range(1, 240, 3):
+            if f < fpush:
+                dy, dz = 0.0, 0.0
+            else:
+                tt = (f - fpush) / 30.0
+                amp = 0.28 * math.exp(-tt * 0.25) * math.sin(math.pi * t)
+                dy = amp * math.sin(tt * 2 * math.pi * 0.9)
+                dz = abs(dy) * 0.25
+            key(b, "location", f, (x, dy, z0 + dz))
+    Fg = cyl(0.06, 0.4, (0.0, -0.6, 0.7), SKIN, rot=(math.radians(90), 0, 0), verts=12)
+    key(Fg, "location", 96, (0.0, -0.8, 0.68))
+    key(Fg, "location", fpush, (0.0, -0.2, 0.68))
+    key(Fg, "location", fpush + 10, (0.0, -0.9, 0.68))
+    # the real thing, far away
+    BX = 200.0
+    root = empty((BX, 0, 0))
+    objs_before = set(bpy.data.objects)
+    T, C, D = full_bridge()
+    for o in set(bpy.data.objects) - objs_before - {root}:
+        if o.parent is None:
+            o.parent = root
+    root.location = (BX, 0, 0)
+    sea_root = root
+    cams = cuts([(1, (2.4, -3.2, 1.5), (0, 0, 0.75), 30, (2.2, -3.0, 1.4), (0, 0, 0.75)),
+                 (62, (0.4, -1.5, 0.75), (0, 0, 0.68), 32, (0.5, -1.6, 0.8), (0, 0, 0.68)),
+                 (137, (BX - 4.0, -26.0, 8.0), (BX, 0, 3.0), 28, (BX + 2.0, -25.0, 7.0), (BX, 0, 3.0)),
+                 (237, (BX + SP / 2 + 3.0, -5.0, 1.2), (BX + SP / 2 - 1.0, 0, 3.8), 26, (BX + SP / 2 + 2.6, -4.6, 1.3), (BX + SP / 2 - 1.0, 0, 4.0))])
+    label(cams, "SAGS", 64, 100, bad=True)
+    label(cams, "SWINGS", 120, 136, bad=True)
+    label(cams, "2 KM", 168, 236)
+    label(cams, "AKASHI KAIKYO", 262, N)
+
+
+def shot_caisson():
+    sky_day(1.2, top="#1F5F86", bottom="#3F86B0")
+    sun_obj().data.energy = 4.5
+    box((80, 60, 0.6), (0, 0, -6.3), SEABK)
+    box((80, 60, 0.02), (0, 0, 0.0), USURF)
+    for i in range(30):
+        r = random.Random(i)
+        ball(r.uniform(0.3, 0.9), (r.uniform(-14, 14), r.uniform(-4, 12), -6.0), ROCKB, seg=8, squash=0.5)
+    for k in range(10):
+        z = -0.6 - k * 0.55
+        stream([(-14, 0.5 + (k % 3) * 0.6, z), (14, 0.5 + (k % 3) * 0.6, z + 0.1)], 40, CURR, t0=1 + k * 2, every=10, travel=40, r=0.05)
+    # failure: concrete poured into the current is swept away
+    rnd = random.Random(2)
+    for i in range(70):
+        f = 150 + i
+        x0 = 0.0
+        b = ball(rnd.uniform(0.06, 0.12), (x0, 1.0, 0.3), CONCK, seg=8)
+        key(b, "scale", 1, (0, 0, 0))
+        key(b, "scale", f - 1, (0, 0, 0))
+        key(b, "scale", f, (1, 1, 1))
+        key(b, "location", f, (x0, 1.0, 0.0))
+        key(b, "location", f + 12, (x0 + 1.0, 1.0 + rnd.uniform(-0.4, 0.4), -1.8))
+        key(b, "location", f + 30, (x0 + rnd.uniform(4, 8), 1.0 + rnd.uniform(-1.5, 1.5), rnd.uniform(-4.5, -2.5)))
+        key(b, "scale", f + 28, (1, 1, 1))
+        key(b, "scale", f + 32, (0, 0, 0))
+    pipe = cyl(0.12, 3.0, (0, 1.0, 1.4), PIPER, verts=12)
+    vis(pipe, 140, 200)
+    # steel caisson lowered, then filled
+    Cs = empty((0, 1.5, 6.0))
+    outer = cyl(2.2, 4.0, (0, 0, 2.0), STEELB, verts=48)
+    inner = cyl(1.95, 4.4, (0, 0, 2.2), verts=48)
+    cut(outer, inner)
+    win = box((2.4, 2.6, 4.6), (0, -2.0, 2.0))
+    cut(outer, win)
+    outer.parent = Cs
+    win.parent = Cs
+    inner.parent = Cs
+    key(Cs, "location", 1, (0, 1.5, 8.0))
+    key(Cs, "location", 205, (0, 1.5, 3.0))
+    key(Cs, "location", 262, (0, 1.5, -6.0))
+    fill = empty((0, 1.5, -6.0))
+    fc = cyl(1.94, 3.9, (0, 0, 1.95), CONCK, verts=48)
+    fc.parent = fill
+    key(fill, "scale", 1, (1, 1, 0.001))
+    key(fill, "scale", 300, (1, 1, 0.001))
+    key(fill, "scale", 380, (1, 1, 1))
+    tr = cyl(0.12, 6.0, (0, 1.5, -1.0), PIPER, verts=12)
+    vis(tr, 296, 384)
+    # honey poured into a glass of water, far away
+    HX = 80.0
+    box((4, 3, 0.2), (HX, 0, -0.1), mat("counter_k", "#D8D2C8", rough=0.4))
+    g = cyl(0.55, 1.4, (HX, 0, 0.7), GLASSK, verts=40)
+    cyl(0.52, 1.0, (HX, 0, 0.5), UWAT, verts=40)
+    hs = empty((HX, 0, 2.2))
+    hcol = cyl(0.05, 2.0, (0, 0, -1.0), HONEY, verts=12)
+    hcol.parent = hs
+    key(hs, "scale", 1, (1, 1, 0.001))
+    key(hs, "scale", 386, (1, 1, 0.001))
+    key(hs, "scale", 398, (1, 1, 0.82))
+    blob = ball(0.25, (HX, 0, 0.12), HONEY, seg=20, squash=0.5)
+    pop_in(blob, 396, 20, final=(1.3, 1.3, 0.65))
+    cams = cuts([(1, (0, -12.0, -2.6), (0, 2.0, -3.0), 28, (1.0, -12.0, -2.6), (0, 2.0, -3.0)),
+                 (125, (2.5, -7.0, -2.0), (0.6, 1.0, -2.6), 30, (3.0, -7.0, -2.1), (1.5, 1.0, -2.8)),
+                 (199, (0, -13.0, -0.5), (0, 1.5, -1.5), 28, (0, -13.5, -1.0), (0, 1.5, -2.5)),
+                 (297, (2.6, -5.0, -0.4), (0, 1.5, -4.2), 28, (2.4, -4.6, -0.4), (0, 1.5, -3.8)),
+                 (384, (HX + 1.4, -2.6, 1.2), (HX, 0, 0.7), 32, (HX + 1.3, -2.5, 1.1), (HX, 0, 0.6))])
+    label(cams, "STRONG CURRENT", 64, 124, bad=True)
+    label(cams, "WASHES AWAY", 174, 198, bad=True)
+    label(cams, "STEEL CAN", 240, 296)
+    label(cams, "STAYS TOGETHER", 336, 383)
+    label(cams, "LIKE HONEY", 394, N)
+
+
+def wind_streams(f0, f1, x0=-6, x1=6, z=(0.6, 2.6), through=None, seed=1, n=26):
+    rnd = random.Random(seed)
+    for i in range(n):
+        x = rnd.uniform(x0, x1)
+        zz = rnd.uniform(*z)
+        if through is None:
+            path = [(x, -8, zz), (x, -1.2, zz), (x, 0, zz + (0.9 if zz > 1.5 else -0.9)), (x, 8, zz + (1.4 if zz > 1.5 else -1.4))]
+        else:
+            path = [(x, -8, zz), (x, 8, zz + rnd.uniform(-0.15, 0.15))]
+        stream(path, 30, WINDK, t0=f0 + rnd.randint(0, 10), every=8, travel=26, r=0.045, t1=f1)
+
+
+def shot_wind():
+    sky_day(0.8, top="#5A7088", bottom="#B8C4CE")
+    box((80, 80, 0.02), (0, 0, -0.6), SEAK)
+    # cut 1: a solid deck twisting
+    S = empty((0, 0, 1.6))
+    sd = box((12, 2.0, 0.3), (0, 0, 0), TOWK, bevel=0.03)
+    sd.parent = S
+    for f in range(1, 130, 4):
+        amp = min(14, 1 + f * 0.12)
+        key(S, "rotation_euler", f, (math.radians(amp * math.sin(f * 0.35)), 0, 0))
+    hide_at(sd, 129)
+    wind_streams(1, 128, seed=1)
+    # cut 2: open truss deck at the same place, wind passes through
+    TD = truss_deck(-6, 6, z=1.85, h=0.55)
+    for o in TD:
+        show_at(o, 129)
+    wind_streams(129, 198, through=True, seed=2, z=(1.35, 1.8))
+    # cut 3: solid fence vs slatted fence, far away
+    FX = 60.0
+    box((14, 8, 0.05), (FX, 0, 0), GRASSR)
+    FS = empty((FX - 2.0, 0.0, 0.0))
+    fb = box((2.6, 0.08, 1.4), (0, 0, 0.7), FENCE, bevel=0.01)
+    fb.parent = FS
+    key(FS, "rotation_euler", 200, (0, 0, 0))
+    key(FS, "rotation_euler", 212, (math.radians(-12), 0, 0))
+    key(FS, "rotation_euler", 228, (math.radians(-88), 0, 0))
+    for k in range(9):
+        box((0.18, 0.08, 1.4), (FX + 0.8 + k * 0.3, 0, 0.7), FENCE, bevel=0.01)
+    box((2.8, 0.06, 0.1), (FX + 2.0, -0.07, 1.1), FENCE)
+    box((2.8, 0.06, 0.1), (FX + 2.0, -0.07, 0.3), FENCE)
+    rnd = random.Random(5)
+    for i in range(16):
+        x = FX + rnd.uniform(0.7, 3.4)
+        z = rnd.uniform(0.2, 1.3)
+        stream([(x, 4, z), (x, -4, z)], 20, WINDK, t0=200 + rnd.randint(0, 8), every=8, travel=22, r=0.035)
+    cams = cuts([(1, (8.0, -7.0, 3.0), (0, 0, 1.6), 30, (7.5, -6.6, 2.8), (0, 0, 1.6)),
+                 (60, (2.2, -3.0, 2.2), (0, 0, 1.6), 30, (2.0, -2.8, 2.0), (0, 0, 1.6)),
+                 (129, (3.6, -4.2, 1.7), (0, 0, 1.5), 28, (3.2, -4.0, 1.6), (0, 0, 1.5)),
+                 (198, (FX + 1.0, 6.0, 1.6), (FX + 1.0, 0, 0.7), 30, (FX + 1.0, 5.6, 1.5), (FX + 1.0, 0, 0.7))])
+    label(cams, "TWIST", 31, 59, bad=True)
+    label(cams, "SHAKES APART", 98, 128, bad=True)
+    label(cams, "OPEN TRUSS", 176, 197)
+    label(cams, "WIND PASSES", 240, N)
+
+
+def shot_tower():
+    sky_day(0.9, top="#5A7EA8", bottom="#D0DCE6")
+    box((80, 80, 0.02), (0, 0, 0.0), SEAK)
+    T = k_tower(0.0)
+    G = k_tower(0.0, ghost=True)
+    P = empty((0, 0, 5.8))
+    P.parent = G
+    P.location = (0, 0, 5.8)
+    rodp = box((0.03, 0.03, 1.6), (0, 0, -0.8), STEELB)
+    rodp.parent = P
+    ms = box((0.5, 0.9, 0.5), (0, 0, -1.8), MASSK, bevel=0.04)
+    ms.parent = P
+    def amp(f):
+        if f < 60:
+            return 3.0
+        return max(0.0, 3.0 * (1 - (f - 60) / 110))
+    for f in range(1, N + 1, 3):
+        a = amp(f) * math.sin(f * 2 * math.pi / 30)
+        for o in (T, G):
+            key(o, "rotation_euler", f, (0, math.radians(a), 0))
+        key(P, "rotation_euler", f, (0, math.radians(-a * 6 if f >= 54 else 0), 0))
+    hide_all(T, 54)
+    hide_all(G, 1)
+    for o in [G] + list(G.children_recursive):
+        if o.type != "EMPTY":
+            vis(o, 54, 131)
+    cams = cuts([(1, (6.0, -9.0, 4.0), (0, 0, 3.6), 28, (6.4, -9.4, 4.2), (0, 0, 3.6)),
+                 (54, (2.6, -4.6, 4.6), (0, 0, 4.6), 30, (2.4, -4.4, 4.5), (0, 0, 4.5)),
+                 (131, (-5.0, -10.0, 2.0), (0, 0, 3.6), 28, (-5.4, -10.4, 2.1), (0, 0, 3.6))])
+    label(cams, "SWAYS", 28, 53, bad=True)
+    label(cams, "PENDULUM", 72, 130)
+    label(cams, "CANCELLED", 150, N)
+
+
+def shot_quake():
+    sky_day(0.9)
+    k_coasts()
+    TL = k_tower(-SP / 2)
+    TR = k_tower(SP / 2)
+    rnd = random.Random(4)
+    fq0, fq1 = 39, 125
+    for o, base, end in ((TL, -SP / 2, -SP / 2), (TR, SP / 2, SP / 2 + 0.9)):
+        key(o, "location", 1, (base, 0, 0))
+        key(o, "location", fq0, (base, 0, 0))
+        for f in range(fq0 + 2, fq1, 2):
+            t = (f - fq0) / (fq1 - fq0)
+            x = base + (end - base) * t
+            key(o, "location", f, (x + rnd.uniform(-0.12, 0.12), rnd.uniform(-0.12, 0.12), rnd.uniform(-0.05, 0.05)))
+        key(o, "location", fq1, (end, 0, 0))
+    # cables (re-drawn longer after the quake)
+    c0 = k_cables(SP / 2, susp=False)
+    for o in c0:
+        hide_at(o, 145)
+    c1 = k_cables(SP / 2 + 0.45, susp=True)
+    for o in c1:
+        show_at(o, 145)
+    # deck built out in segments, a meter longer
+    segs = 16
+    L = SP + 0.9
+    for i in range(segs):
+        x0 = -SP / 2 + i * L / segs
+        parts = truss_deck(x0, x0 + L / segs, step=L / segs / 2)
+        for p in parts:
+            pop_in(p, 150 + (i if i < segs / 2 else segs - 1 - i) * 7, 6)
+    for s in (-1, 1):
+        truss_deck(s * (SP / 2 + 3.5 + (0.45 if s > 0 else 0)) - 3.5, s * (SP / 2 + 3.5 + (0.45 if s > 0 else 0)) + 3.5)
+    gap = text3d("+1 m", (SP / 2 + 0.45, -1.2, 7.4), size=0.7, m=LGOOD)
+    pop_in(gap, 120, 8)
+    pop_out(gap, 144, 5)
+    yr = text3d("1995", (0, 0, 0), size=0.5, m=YEARB, rot=(0, 0, 0))
+    for i in range(6):
+        Cc = car((-SP / 2 - 6 + i * 3.2, -0.35 if i % 2 else 0.35, DZ + 0.05), CARS[i % 3], rotz=0 if i % 2 else math.pi, s=0.35)
+        for o in [Cc] + list(Cc.children_recursive):
+            if o.type != "EMPTY":
+                show_at(o, 255)
+        key(Cc, "location", 255, (-SP / 2 - 6 + i * 3.2, -0.35 if i % 2 else 0.35, DZ + 0.05))
+        key(Cc, "location", N, (-SP / 2 - 6 + i * 3.2 + (3 if i % 2 else -3), -0.35 if i % 2 else 0.35, DZ + 0.05))
+    cams = cuts([(1, (0, -30.0, 6.0), (0, 0, 3.5), 28, (0.5, -29.0, 5.8), (0, 0, 3.5)),
+                 (58, (SP / 2 + 4.0, -7.0, 9.0), (SP / 2, 0, 5.5), 28, (SP / 2 + 4.0, -7.4, 9.2), (SP / 2 + 0.4, 0, 5.5)),
+                 (145, (-6.0, -16.0, 6.0), (0, 0, 2.5), 28, (6.0, -16.0, 5.5), (0, 0, 2.5)),
+                 (255, (SP / 2 + 6.0, -6.0, 2.4), (0, 0, 2.6), 26, (SP / 2 + 5.0, -6.5, 2.6), (0, 0, 2.6))])
+    yr.parent = cams[0][2]
+    yr.location = (0, 1.2, -5)
+    pop_in(yr, 4, 6)
+    pop_out(yr, 36, 4)
+    label(cams, "EARTHQUAKE", 40, 57, bad=True)
+    label(cams, "TOWERS APART", 92, 144, bad=True)
+    label(cams, "1 M LONGER", 220, 254)
+    s = sun_obj()
+    key(s, "rotation_euler", 250, (math.radians(45), 0, math.radians(-35)))
+    key(s, "rotation_euler", N, (math.radians(78), 0, math.radians(-70)))
+
+
+# ---------------------------------------------------------------- Water Pumps (story style)
+WATERP = mat("water_pp", "#4FA8E0", rough=0.1, alpha=0.85, emit=0.3)
+WDROP = mat("wdrop_pp", "#7FC8F2", rough=0.05, emit=0.8, alpha=0.9)
+WDROP.shadow_method = "NONE"
+RIVERP = flowing("river_pp", "#3F86BC", "#6FAEDB", scale=2.0, speed=(0.8, 0.2, 0))
+BUCK = mat("buck_pp", "#8A6A44", rough=0.6, noise=("#6E5232", 14))
+TINP = mat("tin_pp", "#B9BEC4", rough=0.3, metal=0.9)
+STONEP = mat("stone_pp", "#8E8A82", rough=0.9, noise=("#76726A", 8))
+CASTI = mat("casti_pp", "#2F4A5A", rough=0.5, metal=0.6)
+GHOSTP = mat("ghost_pp", "#7FA0B4", alpha=0.3, rough=0.3)
+REDP = mat("red_pp", "#C8302C", rough=0.4, metal=0.3)
+BRICKP = mat("brick_pp", "#B5654A", rough=0.9, noise=("#9A5038", 25))
+SANDP = mat("sand_pp", "#D9C08E", rough=0.95, noise=("#C4A874", 6))
+
+
+def bucket(r=0.22, h=0.32, m=BUCK, full=True):
+    B = empty((0, 0, 0))
+    parts = [cyl(r, h, (0, 0, h / 2), m, verts=24, r2=r * 1.15), torus(r * 1.05, 0.012, (0, 0, h * 0.75), TINP, rot=(math.radians(90), 0, 0))]
+    if full:
+        parts.append(cyl(r * 1.1, 0.02, (0, 0, h * 0.88), WATERP, verts=24))
+    for p in parts:
+        p.parent = B
+    return B
+
+
+def drops(src, f0, f1, every=2, seed=0, spread=0.25, fall=1.2, life=14, r=(0.02, 0.04)):
+    puffs(src, f0, f1, every=every, m=WDROP, r=r, drift=(0, 0, -fall), spread=spread, life=life, seed=seed)
+
+
+def shot_bucket():
+    sky_day(1.0)
+    def hz(x, y):
+        return max(0.0, x * 0.35) + nz(x, y, 0.15, 0.4)
+    terrain("hill", hz, -20, 30, -20, 30, 0.5, snow=99, steep=1.2, mats=[ROCKA, GRASSR, GRASSR])
+    box((6, 40, 0.05), (-8, 0, 0.02), RIVERP)
+    P = person(0, 0, 0, s=1.6, shirt=SHIRT)
+    B = bucket()
+    B.parent = P
+    B.location = (0.0, -0.32, 0.25)
+    path = [(-4 + i * 0.6, 0, hz(-4 + i * 0.6, 0)) for i in range(16)]
+    for i, p in enumerate(path):
+        key(P, "location", 1 + i * 12, p)
+        key(P, "rotation_euler", 1 + i * 12, (0, math.radians(-8 + (6 if i % 2 else -6)), 0))
+    drops(lambda f: (P.location.x if False else -4 + 0.6 * (f - 1) / 12, -0.32, hz(-4 + 0.6 * (f - 1) / 12, 0) + 0.8), 104, 150, every=1, seed=1)
+    tr = box((2.2, 1.0, 0.5), (6.0, 1.4, hz(6.0, 1.4) + 0.25), mat("trough_pp", "#7A5232", rough=0.8))
+    tw = box((2.0, 0.85, 0.05), (6.0, 1.4, hz(6.0, 1.4) + 0.1), WATERP)
+    px = lambda f: -4 + 0.6 * (f - 1) / 12
+    cams = cuts([(1, (px(1) + 3.0, -5.5, hz(px(1), 0) + 2.2), (px(1), 0, hz(px(1), 0) + 1.0), 30, (px(79) + 3.0, -5.5, hz(px(79), 0) + 2.2), (px(79), 0, hz(px(79), 0) + 1.0)),
+                 (80, (px(80) + 1.3, -2.0, hz(px(80), 0) + 1.2), (px(80), -0.32, hz(px(80), 0) + 0.6), 30, (px(139) + 1.3, -2.0, hz(px(139), 0) + 1.2), (px(139), -0.32, hz(px(139), 0) + 0.6)),
+                 (140, (9.0, -3.5, 5.0), (6.0, 1.4, 2.2), 30, (9.2, -3.7, 5.2), (6.0, 1.4, 2.2))])
+    label(cams, "HEAVY", 89, 104, bad=True)
+    label(cams, "SPILLS", 109, 139, bad=True)
+    label(cams, "ONE BUCKET", 152, N, bad=True)
+
+
+def shaduf(loc, cycle=60, f0=1, f1=None):
+    f1 = f1 or N
+    S = empty(loc)
+    for y in (-0.35, 0.35):
+        p = box((0.14, 0.14, 2.0), (0, y, 1.0), WOODP, bevel=0.02)
+        p.parent = S
+    cb = box((0.12, 0.9, 0.12), (0, 0, 2.0), WOODP)
+    cb.parent = S
+    Pv = empty((0, 0, 2.0))
+    Pv.parent = S
+    Pv.location = (0, 0, 2.0)
+    pole = box((4.4, 0.1, 0.1), (0.9, 0, 0), WOODP, bevel=0.02)
+    pole.parent = Pv
+    st = ball(0.35, (-1.2, 0, -0.05), STONEP, seg=12, squash=0.8)
+    st.parent = Pv
+    rope = box((0.015, 0.015, 1.4), (3.0, 0, -0.7), ROPEK)
+    rope.parent = Pv
+    bk = bucket(full=True)
+    bk.parent = Pv
+    bk.location = (3.0, 0, -1.7)
+    f = f0
+    while f <= f1:
+        key(Pv, "rotation_euler", f, (0, math.radians(-25), 0))
+        key(Pv, "rotation_euler", f + cycle // 2, (0, math.radians(22), 0))
+        f += cycle
+    key(Pv, "rotation_euler", f, (0, math.radians(-25), 0))
+    return S, Pv
+
+
+def shot_shaduf():
+    sky_day(1.05, top="#5E9AD6", bottom="#F0E2C8")
+    box((60, 30, 0.05), (0, 14, 0.0), SANDP)
+    box((60, 6, 0.06), (0, -4.0, -0.3), RIVERP)
+    box((60, 0.6, 0.4), (0, -0.8, -0.1), DIRT)
+    S, Pv = shaduf((0, 0, 0), cycle=70)
+    S.rotation_euler = (0, 0, math.radians(-90))
+    pp = person(-0.9, -2.0, 0, s=1.6, shirt=mat("linen_pp", "#E8E0CC"))
+    for k in range(6):
+        ball(0.8, (8 + k * 2.5, 12 + (k % 2) * 3, 0.5), mat("palm_pp", "#4E7A36"), seg=10)
+        cyl(0.12, 3.0, (8 + k * 2.5, 12 + (k % 2) * 3, -0.9), WOODP, verts=8)
+    # seesaw analogy far away
+    SX = 60.0
+    box((10, 10, 0.05), (SX, 0, 0), GRASSR)
+    prism(0.6, 0.6, 0.5, (SX, 0, 0.0), REDP)
+    Sv = empty((SX, 0, 0.55))
+    plank = box((3.4, 0.4, 0.08), (0, 0, 0), YELLOW, bevel=0.02)
+    plank.parent = Sv
+    wt = box((0.5, 0.5, 0.5), (-1.4, 0, 0.29), STONEP, bevel=0.05)
+    wt.parent = Sv
+    bk2 = bucket()
+    bk2.parent = Sv
+    bk2.location = (1.4, 0, 0.04)
+    key(Sv, "rotation_euler", 170, (0, math.radians(-14), 0))
+    key(Sv, "rotation_euler", 200, (0, math.radians(14), 0))
+    cams = cuts([(1, (6.0, -4.5, 2.4), (0, -1.2, 1.3), 28, (5.6, -4.2, 2.2), (0, -1.2, 1.3)),
+                 (110, (-2.4, 3.2, 2.2), (0, 1.0, 1.8), 30, (-2.2, 3.0, 2.2), (0, 1.0, 1.9)),
+                 (167, (SX + 1.6, -4.0, 1.4), (SX, 0, 0.6), 30, (SX + 1.4, -3.8, 1.4), (SX, 0, 0.6)),
+                 (206, (2.8, -5.0, 1.0), (0, -2.6, 1.6), 28, (3.0, -5.2, 1.2), (0, -2.6, 1.8))])
+    label(cams, "SHADUF", 68, 109)
+    label(cams, "HEAVY STONE", 128, 166)
+    label(cams, "LIKE A SEESAW", 179, 205)
+    label(cams, "STONE LIFTS", 213, N)
+
+
+def helix_pts(L, r, turns, n=120, ph=0.0):
+    return [(L * i / n, r * math.cos(ph + 2 * math.pi * turns * i / n), r * math.sin(ph + 2 * math.pi * turns * i / n)) for i in range(n + 1)]
+
+
+def shot_screw():
+    sky_day(1.0, top="#5E9AD6", bottom="#F0E2C8")
+    box((60, 30, 0.05), (0, 14, 0.0), SANDP)
+    box((60, 5, 0.06), (0, -4.0, -0.3), RIVERP)
+    # cut 1: one bucket at a time, a dry field channel
+    ch = box((10, 0.6, 0.06), (-14.0, 3.0, 0.02), DIRT)
+    bk = bucket()
+    bk.location = (-14.0, 2.4, 1.2)
+    key(bk, "rotation_euler", 20, (0, 0, 0))
+    key(bk, "rotation_euler", 34, (math.radians(-80), 0, 0))
+    drops((-14.0, 2.7, 1.25), 30, 50, every=1, seed=2, fall=1.2)
+    # the screw: tilted tube with a turning helix inside
+    ang = math.radians(32)
+    L = 6.0
+    R = empty((0, -3.2, -0.6))
+    R.rotation_euler = (0, -ang, 0)
+    tube = cyl(0.42, L, (L / 2, 0, 0), GLASSK, rot=(0, math.radians(90), 0), verts=32)
+    tube.parent = R
+    Sp = empty((0, 0, 0))
+    Sp.parent = R
+    hx = curve_tube(helix_pts(L, 0.3, 7), 0.07, WOODP)
+    hx.parent = Sp
+    shaft = cyl(0.07, L, (L / 2, 0, 0), WOODP, rot=(0, math.radians(90), 0), verts=12)
+    shaft.parent = Sp
+    key(Sp, "rotation_euler", 1, (0, 0, 0))
+    key(Sp, "rotation_euler", N, (math.radians(-360 * N / 40), 0, 0))
+    linear(Sp)
+    # water pockets riding up the helix
+    for k in range(12):
+        f0 = 60 + k * 18
+        ws = ball(0.17, (0, 0, -0.2), WATERP, seg=12)
+        ws.parent = R
+        key(ws, "scale", 1, (0, 0, 0))
+        key(ws, "scale", f0 - 1, (0, 0, 0))
+        key(ws, "scale", f0, (1, 1, 1))
+        key(ws, "location", f0, (0.2, 0, -0.22))
+        key(ws, "location", f0 + 140, (L - 0.1, 0, -0.22))
+        key(ws, "scale", f0 + 140, (1, 1, 1))
+        key(ws, "scale", f0 + 143, (0, 0, 0))
+        linear(ws)
+    top = (math.cos(ang) * L, -3.2, -0.6 + math.sin(ang) * L)
+    drops((top[0] + 0.3, top[1], top[2] - 0.2), 200, N, every=1, seed=3, spread=0.2, fall=1.8)
+    box((6, 0.6, 0.1), (top[0] + 3.0, -3.2, top[2] - 2.0), DIRT)
+    # spiral staircase analogy far away
+    SX = 60.0
+    box((10, 10, 0.05), (SX, 0, 0), STONEP)
+    cyl(0.25, 5.0, (SX, 0, 2.5), CONCR, verts=16)
+    for k in range(24):
+        a = k * math.radians(30)
+        box((1.2, 0.5, 0.08), (SX + 0.7 * math.cos(a), 0.7 * math.sin(a), 0.2 * k + 0.1), WOODP, rot=(0, 0, a))
+    bl = ball(0.14, (SX, 0, 0), WATERP, seg=12)
+    for k in range(0, 24):
+        a = k * math.radians(30)
+        key(bl, "location", 232 + k * 3, (SX + 0.9 * math.cos(a), 0.9 * math.sin(a), 0.2 * k + 0.28))
+    cams = cuts([(1, (-11.5, -2.0, 2.2), (-14.0, 2.6, 0.8), 30, (-11.7, -2.2, 2.0), (-14.0, 2.6, 0.8)),
+                 (75, (3.0, -11.0, 2.4), (2.2, -3.2, 1.2), 28, (3.6, -11.0, 2.6), (2.6, -3.2, 1.4)),
+                 (160, (2.4, -5.2, 1.6), (2.2, -3.2, 0.9), 30, (3.2, -5.2, 2.0), (3.0, -3.2, 1.4)),
+                 (232, (SX + 4.0, -4.0, 3.0), (SX, 0, 2.2), 28, (SX + 4.0, -4.0, 4.0), (SX, 0, 3.2))])
+    label(cams, "ONE AT A TIME", 29, 74, bad=True)
+    label(cams, "NONSTOP", 112, 159)
+    label(cams, "EACH TWIST", 152, 231)
+    label(cams, "SPIRAL STAIRS", 247, N)
+
+
+def shot_piston():
+    sky_day(1.0)
+    box((60, 40, 0.05), (0, 10, 0.0), GRASSR)
+    # cut 1: a tank far too high for a screw
+    tw = box((1.2, 1.2, 7.0), (-14.0, 2.0, 3.5), BRICKP, bevel=0.03)
+    tk = cyl(0.9, 1.0, (-14.0, 2.0, 7.5), TINP, verts=24)
+    sc = cyl(0.3, 3.0, (-15.5, 0.4, 1.0), GLASSK, rot=(0, math.radians(60), 0), verts=20)
+    drops((-14.4, 0.4, 1.9), 30, 66, every=1, seed=4, fall=1.6)
+    # cut 2/3: cast-iron hand pump, x-ray body
+    body = cyl(0.22, 1.4, (0, 0, 0.9), GHOSTP, verts=24)
+    cap = cyl(0.26, 0.12, (0, 0, 1.65), CASTI, verts=24)
+    base = cyl(0.32, 0.2, (0, 0, 0.1), CASTI, verts=24)
+    sp = beam((0.2, 0, 1.2), (0.75, 0, 1.0), 0.1, CASTI)
+    pipe = cyl(0.07, 3.0, (0, 0, -1.3), GHOSTP, verts=16)
+    well = box((1.4, 1.4, 0.4), (0, 0, -2.6), WATERP)
+    Pi = empty((0, 0, 0.4))
+    disk = cyl(0.2, 0.08, (0, 0, 0), STEELB, verts=24)
+    disk.parent = Pi
+    rodp = cyl(0.03, 1.4, (0, 0, 0.7), STEELB, verts=8)
+    rodp.parent = Pi
+    Hv = empty((-0.15, 0, 1.75))
+    hd = beam((0, 0, 0), (-1.3, 0, 0.25), 0.07, CASTI)
+    hd.parent = Hv
+    Wc = empty((0, 0, -2.4))
+    wcol = cyl(0.06, 1.0, (0, 0, 0.5), WATERP, verts=12)
+    wcol.parent = Wc
+    for f in range(70, N, 40):
+        key(Pi, "location", f, (0, 0, 0.4))
+        key(Pi, "location", f + 20, (0, 0, 1.3))
+        key(Hv, "rotation_euler", f, (0, math.radians(-20), 0))
+        key(Hv, "rotation_euler", f + 20, (0, math.radians(20), 0))
+    key(Wc, "scale", 1, (1, 1, 0.3))
+    key(Wc, "scale", 150, (1, 1, 0.3))
+    key(Wc, "scale", 190, (1, 1, 3.6))
+    drops((0.78, 0, 0.95), 188, 208, every=1, seed=5, fall=0.9, spread=0.08)
+    # syringe far away
+    SX = 60.0
+    box((4, 3, 0.2), (SX, 0, -0.1), mat("table_pp", "#D8D2C8", rough=0.4))
+    cup = cyl(0.4, 0.5, (SX - 1.0, 0, 0.25), GLASSK, verts=24)
+    cyl(0.37, 0.35, (SX - 1.0, 0, 0.2), WATERP, verts=24)
+    S = empty((SX - 1.0, 0, 0.25))
+    S.rotation_euler = (0, math.radians(35), 0)
+    barrel = cyl(0.1, 1.2, (0, 0, 0.6), GLASSK, rot=(0, 0, 0), verts=20)
+    barrel.parent = S
+    Pl = empty((0, 0, 0.15))
+    Pl.parent = S
+    pd = cyl(0.09, 0.05, (0, 0, 0), STEELB, verts=20)
+    pd.parent = Pl
+    pr = cyl(0.02, 1.2, (0, 0, 0.6), STEELB, verts=8)
+    pr.parent = Pl
+    Lq = empty((0, 0, 0.05))
+    Lq.parent = S
+    lq = cyl(0.09, 1.0, (0, 0, 0.5), WATERP, verts=20)
+    lq.parent = Lq
+    key(Pl, "location", 212, (0, 0, 0.15))
+    key(Pl, "location", 245, (0, 0, 1.0))
+    key(Lq, "scale", 1, (1, 1, 0.1))
+    key(Lq, "scale", 212, (1, 1, 0.1))
+    key(Lq, "scale", 245, (1, 1, 0.95))
+    cams = cuts([(1, (-9.0, -9.0, 4.0), (-14.0, 1.5, 3.0), 28, (-9.0, -9.5, 4.5), (-14.0, 1.5, 3.4)),
+                 (67, (2.4, -3.6, 1.4), (0, 0, 1.0), 30, (2.2, -3.4, 1.3), (0, 0, 0.9)),
+                 (147, (1.6, -4.4, -0.4), (0, 0, -0.6), 30, (1.6, -4.2, 0.0), (0, 0, -0.2)),
+                 (208, (SX + 0.4, -2.8, 1.1), (SX - 0.5, 0, 0.8), 32, (SX + 0.3, -2.6, 1.1), (SX - 0.5, 0, 0.8))])
+    label(cams, "TOO HIGH", 48, 66, bad=True)
+    label(cams, "PISTON", 102, 146)
+    label(cams, "SUCKED UP", 170, 207)
+    label(cams, "LIKE A SYRINGE", 219, N)
+
+
+def shot_electric():
+    sky_day(1.0)
+    box((80, 60, 0.05), (0, 10, 0.0), CONCR)
+    # pump: motor + volute casing (x-ray front) + spinning impeller
+    M = cyl(0.45, 1.2, (-1.0, 0, 0.6), mat("motor_pp", "#2E5EAA", rough=0.4, metal=0.4), rot=(0, math.radians(90), 0), verts=32)
+    for k in range(8):
+        a = k * math.pi / 4
+        box((1.1, 0.04, 0.12), (-1.0, 0.46 * math.cos(a), 0.6 + 0.46 * math.sin(a)), mat("motor_pp", "#2E5EAA"), rot=(a, 0, 0))
+    cas = cyl(0.7, 0.4, (0.0, 0, 0.75), GHOSTP, rot=(0, math.radians(90), 0), verts=40)
+    outl = cyl(0.16, 1.4, (0.0, 0.0, 1.9), GHOSTP, verts=16)
+    inl = cyl(0.16, 1.0, (0.6, 0, 0.75), GHOSTP, rot=(0, math.radians(90), 0), verts=16)
+    I = empty((0.0, 0, 0.75))
+    hub = cyl(0.12, 0.3, (0, 0, 0), STEELB, rot=(0, math.radians(90), 0), verts=16)
+    hub.parent = I
+    for k in range(6):
+        a = k * math.pi / 3
+        bl = box((0.25, 0.5, 0.06), (0, 0.3 * math.cos(a), 0.3 * math.sin(a)), STEELB, rot=(a + 0.4, 0, 0))
+        bl.parent = I
+    key(I, "rotation_euler", 1, (0, 0, 0))
+    key(I, "rotation_euler", N, (math.radians(360 * N / 6), 0, 0))
+    linear(I)
+    rnd = random.Random(3)
+    for i in range(70):
+        f0 = 60 + i * 2
+        a0 = rnd.uniform(0, 6.28)
+        pts = []
+        for q in range(7):
+            r = 0.05 + q * 0.1
+            a = a0 + q * 0.5
+            pts.append((0.0, r * math.cos(a), 0.75 + r * math.sin(a)))
+        pts += [(0.0, 0.0, 1.5), (0.0, 0.0, 2.6)]
+        stream(pts, 1, WDROP, t0=f0, every=4, travel=24, r=0.04)
+    # building with a riser pipe
+    BX = 30.0
+    bd = box((5.0, 5.0, 16.0), (BX, 4.0, 8.0), BLDG[1], bevel=0.05)
+    for fl in range(1, 16):
+        box((5.05, 5.05, 0.08), (BX, 4.0, fl * 1.0), CONCR)
+        for k in range(4):
+            box((0.7, 0.05, 0.5), (BX - 1.8 + k * 1.2, 1.47, fl * 1.0 - 0.45), WIN)
+    cyl(0.12, 17.0, (BX - 2.7, 1.3, 8.5), TINP, verts=12)
+    cyl(0.8, 1.4, (BX, 4.0, 16.7), TINP, verts=24)
+    cyl(0.4, 0.8, (BX - 2.7, 1.3, 0.4), mat("motor_pp", "#2E5EAA"), verts=24)
+    stream([(BX - 2.7, 1.12, 0.5), (BX - 2.7, 1.12, 16.6)], 40, WDROP, t0=152, every=3, travel=40, r=0.07)
+    cams = cuts([(1, (2.4, -3.2, 1.6), (-0.3, 0, 0.8), 30, (2.2, -3.0, 1.5), (-0.3, 0, 0.8)),
+                 (60, (0.0, -2.4, 1.1), (0.0, 0, 1.0), 32, (0.0, -2.2, 1.1), (0.0, 0, 1.0)),
+                 (150, (BX - 10.0, -12.0, 3.0), (BX, 3.0, 7.0), 28, (BX - 11.0, -14.0, 5.0), (BX, 3.0, 8.5)),
+                 (225, (BX - 18.0, -22.0, 9.0), (BX, 3.0, 8.0), 28, (BX - 20.0, -25.0, 11.0), (BX, 3.0, 8.0))])
+    label(cams, "SPINS FAST", 42, 59)
+    label(cams, "FLUNG OUTWARD", 115, 149)
+    label(cams, "UP BUILDINGS", 189, 224)
+
+
+# ---------------- Palm Jumeirah ----------------
+SANDJ = mat("sand_j", "#E8D3A2", rough=0.95, noise=("#D6BC84", 4))
+SANDWJ = mat("sandw_j", "#C9AE7A", rough=0.7, noise=("#B39664", 5))
+SEAJ = flowing("sea_j", "#1F86AE", "#45B3D2", scale=1.4, speed=(0.3, 0.2, 0))
+STALEJ = flowing("stale_j", "#5E7A46", "#7E8C4E", scale=1.2, speed=(0.05, 0.02, 0))
+WAVEJ = mat("wave_j", "#2A92BC", rough=0.1, spec=0.7)
+FOAMJ = mat("foam_j", "#F4F8FA", rough=0.6, emit=0.5)
+PALMJ = mat("palm_j", "#3E7A3A", rough=0.9)
+HULLJ = mat("hull_j", "#C8302C", rough=0.4, metal=0.2)
+DECKJ = mat("deck_j", "#E8E4DA", rough=0.5)
+HOSEJ = mat("hose_j", "#2E8B3A", rough=0.4)
+SUGARJ = mat("sugar_j", "#F6F4EE", rough=0.4, noise=("#E4E0D6", 60))
+TARGJ = mat("targ_j", "#FFD24A", emit=3.0)
+COMPJ = mat("comp_j", "#B89A66", rough=0.9, noise=("#A4865A", 6))
+GRAINJ = mat("grain_j", "#F0DDAE", rough=0.9)
+FLOWJ = mat("flow_j", "#8FE4FF", emit=2.2, alpha=0.85)
+CRANEJ = mat("crane_j", "#F2B632", rough=0.4, metal=0.3)
+SEAU = mat("seau_j", "#5FB8DA", alpha=0.5, rough=0.1)
+SEABJ = mat("seab_j", "#CDB688", rough=0.95, noise=("#B39C70", 8))
+
+C_CX, C_CY, C_R = 0.0, 2.0, 15.5
+
+
+def palm_island(ox=0.0, oy=0.0, crescent=True, gaps=None):
+    """Palm-shaped sand island with villas, trees and an optional rock crescent. Returns plug pieces."""
+    box((2.0, 22.0, 0.3), (ox, oy - 4.0, 0.15), SANDJ, bevel=0.2)
+    box((90, 30, 0.6), (ox, oy - 29.0, 0.2), SANDJ)
+    cubes = []
+    rnd = random.Random(7)
+    for side in (-1, 1):
+        for i in range(8):
+            ay = -5.0 + i * 1.6
+            a = math.radians(18 + 7.5 * i)
+            L = 8.6 - 0.45 * i
+            dx, dy = math.cos(a) * side, math.sin(a)
+            cx, cy = ox + side * 1.0 + dx * L / 2, oy + ay + dy * L / 2
+            box((L, 0.75, 0.3), (cx, cy, 0.15), SANDJ, bevel=0.15, rot=(0, 0, math.atan2(dy, dx)))
+            for k in range(10):
+                t = 0.8 + k * (L - 1.2) / 9
+                for off in (-0.2, 0.2):
+                    px = ox + side * 1.0 + dx * t - dy * off
+                    py = oy + ay + dy * t + dx * off
+                    cubes.append(((px, py, 0.38), (0.2, 0.2, rnd.uniform(0.12, 0.22)), (0, 0, math.atan2(dy, dx)), rnd.randrange(4)))
+                    if rnd.random() < 0.6:
+                        cubes.append(((px - dy * 0.12, py + dx * 0.12, 0.38), (0.08, 0.08, 0.16), (0, 0, 0), 4))
+    rubble(cubes, BLDG + [PALMJ], "villas")
+    box((4.0, 1.2, 2.4), (ox, oy + 7.6, 1.2), BLDG[0], bevel=0.1)
+    box((1.4, 1.25, 1.4), (ox, oy + 7.6, 0.7), WIN)
+    plugs = []
+    if crescent:
+        def arc(a0, a1):
+            n = max(3, int((a1 - a0) / 6) + 1)
+            pts = [(ox + C_CX + C_R * math.cos(math.radians(a0 + (a1 - a0) * j / (n - 1))),
+                    oy + C_CY + C_R * math.sin(math.radians(a0 + (a1 - a0) * j / (n - 1))), 0.2) for j in range(n)]
+            return curve_tube(pts, 0.55, ROCKA)
+        cuts_ = gaps or []
+        edges = [-35.0]
+        for g in cuts_:
+            edges += [g - 4, g + 4]
+        edges.append(215.0)
+        for j in range(0, len(edges) - 1):
+            o = arc(edges[j], edges[j + 1])
+            if j % 2 == 1:
+                plugs.append(o)
+    return plugs
+
+
+def wave_bar(x, L, y0, y1, f0, dur, z=0.12, r=0.22, stop_frames=6):
+    W = empty((x, y0, z))
+    w = cyl(r, L, (0, 0, 0), WAVEJ, rot=(0, math.radians(90), 0), verts=16)
+    fo = cyl(r * 0.45, L * 0.98, (0, -r * 0.5, r * 0.75), FOAMJ, rot=(0, math.radians(90), 0), verts=10)
+    for o in (w, fo):
+        o.parent = W
+    key(W, "scale", 1, (0, 0, 0))
+    key(W, "scale", max(1, f0 - 1), (0, 0, 0))
+    key(W, "scale", f0 + 4, (1, 1, 1))
+    key(W, "location", f0, (x, y0, z))
+    key(W, "location", f0 + dur, (x, y1, z))
+    key(W, "scale", f0 + dur, (1, 1, 1))
+    key(W, "scale", f0 + dur + stop_frames, (1, 0.2, 0))
+    return W
+
+
+def splash(c, f, n=12, seed=0, m=FOAMJ, h=1.2, spread=1.5):
+    rnd = random.Random(seed)
+    for i in range(n):
+        b = ball(rnd.uniform(0.06, 0.14), c, m, seg=8)
+        pop_in(b, f, 3)
+        e = (c[0] + rnd.uniform(-spread, spread), c[1] + rnd.uniform(-0.6, 0.3), c[2] + rnd.uniform(0.4, h))
+        key(b, "location", f, c)
+        key(b, "location", f + 10, e)
+        key(b, "location", f + 18, (e[0], e[1] - 0.3, c[2]))
+        pop_out(b, f + 15, 4)
+
+
+def sandcastle(loc):
+    C = empty(loc)
+    parts = [cyl(0.55, 0.28, (0, 0, 0.14), SANDWJ, verts=32), box((0.5, 0.5, 0.36), (0, 0, 0.46), SANDWJ, bevel=0.03),
+             cyl(0.12, 0.12, (0, 0, 0.7), SANDWJ, verts=16, r2=0.0)]
+    for dx, dy in ((-0.32, -0.32), (0.32, -0.32), (-0.32, 0.32), (0.32, 0.32)):
+        parts.append(cyl(0.1, 0.42, (dx, dy, 0.49), SANDWJ, verts=16))
+        parts.append(cyl(0.12, 0.16, (dx, dy, 0.78), SANDWJ, verts=16, r2=0.0))
+    for p in parts:
+        p.parent = C
+    return C
+
+
+def shot_castle():
+    sky_day(1.1)
+    box((40, 40, 0.04), (0, -18.0, 0.0), SANDJ)
+    box((40, 3.0, 0.04), (0, 1.5, 0.0), SANDWJ)
+    box((60, 40, 0.04), (0, 23.0, 0.02), SEAJ)
+    C = sandcastle((0, 0.3, 0.02))
+    key(C, "scale", 76, (1, 1, 1))
+    key(C, "scale", 92, (1.6, 1.4, 0.12))
+    wave_bar(0, 8, 6.0, 0.2, 52, 30, z=0.1, r=0.28, stop_frames=12)
+    splash((0, 0.5, 0.2), 80, n=14, seed=3)
+    for k in range(3):
+        box((8, 0.05, 0.012), (0, 3.2 + k * 1.1, 0.045), FOAMJ)
+    BX = 400.0
+    box((300, 300, 0.04), (BX, 0, 0.0), SEAJ)
+    palm_island(BX, 0.0)
+    cams = cuts([(1, (1.5, -2.2, 0.75), (0, 0.4, 0.38), 30, (1.3, -2.0, 0.7), (0, 0.4, 0.36)),
+                 (60, (0.2, -3.2, 1.3), (0, 1.6, 0.25), 28, (0.2, -3.0, 1.2), (0, 1.2, 0.2)),
+                 (109, (BX + 18.0, -38.0, 26.0), (BX, -1.0, 0.0), 28, (BX + 12.0, -36.0, 24.0), (BX, 0.0, 0.0)),
+                 (190, (BX + 4.0, -8.0, 5.0), (BX + 4.0, 3.0, 0.3), 30, (BX + 2.0, -7.0, 4.6), (BX + 3.0, 4.0, 0.3)),
+                 (267, (BX - 26.0, -24.0, 12.0), (BX, 2.0, 0.0), 26, (BX - 22.0, -26.0, 11.0), (BX, 2.0, 0.0))])
+    label(cams, "ONE WAVE", 70, 107, bad=True)
+    label(cams, "MADE OF SAND", 172, 266)
+    label(cams, "PALM JUMEIRAH", 281, N)
+
+
+def dredger(loc, rotz=0.0, nozzle=True):
+    S = empty(loc)
+    S.rotation_euler = (0, 0, rotz)
+    parts = [box((3.4, 1.0, 0.5), (0, 0, 0.0), HULLJ, bevel=0.12), box((3.3, 0.9, 0.06), (0, 0, 0.27), DECKJ),
+             box((0.8, 0.8, 0.7), (-1.1, 0, 0.62), DECKJ, bevel=0.04), box((0.82, 0.82, 0.12), (-1.1, 0, 0.82), WIN),
+             cyl(0.08, 0.5, (-1.4, 0, 1.2), BODYB, verts=12)]
+    if nozzle:
+        parts.append(cyl(0.07, 0.9, (1.35, 0, 0.65), PIPER, rot=(0, math.radians(45), 0), verts=12))
+    for p in parts:
+        p.parent = S
+    return S
+
+
+def shot_spray():
+    sky_day(1.1)
+    # failure: dumped sand drifts away underwater
+    box((40, 30, 0.4), (0, 0, -4.2), SEABJ)
+    box((40, 30, 0.02), (0, 0, 0.0), SEAU)
+    dredger((0, 0.5, 0.05), nozzle=False)
+    box((60, 0.2, 4.4), (0, 9.0, -2.1), mat("deep_j", "#1F5F86", rough=1.0, emit=0.6))
+    box((60, 30, 0.02), (0, 0, -0.04), mat("usurf2_j", "#3F86B0", alpha=0.35, rough=0.1))
+    torus(0.9, 0.05, (0, 0.5, -3.95), TARGJ)
+    for k in range(8):
+        z = -0.6 - k * 0.45
+        stream([(-12, -0.3 + (k % 3) * 0.7, z), (12, -0.3 + (k % 3) * 0.7, z)], 40, CURR, t0=1 + k * 2, every=9, travel=40, r=0.04)
+    rnd = random.Random(4)
+    for i in range(60):
+        f = 12 + i
+        b = ball(rnd.uniform(0.05, 0.1), (0, 0.5, -0.3), GRAINJ, seg=8)
+        key(b, "scale", 1, (0, 0, 0))
+        key(b, "scale", f - 1, (0, 0, 0))
+        key(b, "scale", f, (1, 1, 1))
+        key(b, "location", f, (rnd.uniform(-0.3, 0.3), 0.5 + rnd.uniform(-0.3, 0.3), -0.3))
+        key(b, "location", f + 40, (rnd.uniform(3.5, 7.5), 0.5 + rnd.uniform(-1.2, 1.2), -3.95))
+    mound_bad = cyl(1.0, 0.3, (5.5, 0.5, -4.0), GRAINJ, verts=24, r2=0.2)
+    pop_in(mound_bad, 60, 40)
+    # rainbowing: sand sprayed in a high arc
+    SX = 120.0
+    box((120, 80, 0.04), (SX, 0, 0.0), SEAJ)
+    dredger((SX, 0, 0.05))
+    def arc_pts(x0, z0, x1, h, n=12, y=0.0):
+        return [(x0 + (x1 - x0) * j / (n - 1), y + 0.15 * math.sin(j), z0 + h * math.sin(math.pi * j / (n - 1)) - (z0 - 0.1) * j / (n - 1)) for j in range(n)]
+    for lane, yy in enumerate((-0.16, -0.08, 0.0, 0.08, 0.16)):
+        stream(arc_pts(SX + 1.7, 1.0, SX + 9.0, 3.2, y=yy), 220, SANDJ, t0=106 + lane, every=1, travel=26, r=0.11)
+    jet = curve_tube(arc_pts(SX + 1.7, 1.0, SX + 9.0, 3.2, n=16), 0.13, mat("jet_j", "#E2CC98", rough=0.9, alpha=0.75))
+    vis(jet, 108, N + 1)
+    mound = empty((SX + 9.0, 0, -0.2))
+    mc = cyl(2.4, 0.8, (0, 0, 0.4), SANDJ, verts=32, r2=0.9)
+    mc.parent = mound
+    key(mound, "scale", 1, (0.3, 0.3, 0.05))
+    key(mound, "scale", 130, (0.3, 0.3, 0.05))
+    key(mound, "scale", N, (1.2, 1.2, 1.0))
+    ring = torus(1.4, 0.06, (SX + 9.0, 0, 0.25), TARGJ)
+    pop_in(ring, 272, 8)
+    # garden hose
+    HX = -60.0
+    box((20, 20, 0.04), (HX, 0, 0.0), GRASSR)
+    curve_tube([(HX - 2.5, 1.0, 0.03), (HX - 1.5, 0.2, 0.03), (HX - 0.6, 0, 0.3), (HX - 0.3, 0, 0.6)], 0.04, HOSEJ)
+    cyl(0.05, 0.25, (HX - 0.25, 0, 0.66), CRANEJ, rot=(0, math.radians(55), 0), verts=12)
+    for lane, yy in enumerate((-0.03, 0.03)):
+        stream(arc_pts(HX - 0.1, 0.75, HX + 2.6, 0.9, y=yy), 80, WDROP, t0=190 + lane, every=1, travel=20, r=0.035)
+    hj = curve_tube(arc_pts(HX - 0.1, 0.75, HX + 2.6, 0.9, n=16), 0.03, mat("hjet_j", "#9FD8F8", alpha=0.6, emit=0.5))
+    vis(hj, 190, N + 1)
+    for i in range(14):
+        r2 = random.Random(i)
+        ball(0.1, (HX + 2.6 + r2.uniform(-0.6, 0.6), r2.uniform(-0.5, 0.5), 0.12), mat("fl%d_j" % (i % 3), ("#E8352C", "#F2C230", "#D85AA8")[i % 3], rough=0.6), seg=8)
+    cams = cuts([(1, (-1.0, -9.0, -1.4), (0.5, 0.5, -1.6), 28, (-0.5, -9.0, -1.5), (1.5, 0.5, -2.0)),
+                 (52, (3.0, -6.0, -3.0), (2.8, 0.5, -3.8), 28, (3.6, -6.0, -3.0), (4.0, 0.5, -3.8)),
+                 (107, (SX + 3.0, -9.0, 2.2), (SX + 4.5, 0, 1.6), 28, (SX + 2.5, -8.5, 2.4), (SX + 4.5, 0, 1.6)),
+                 (150, (SX + 4.0, -15.0, 2.6), (SX + 4.2, 0, 1.4), 24, (SX + 4.5, -15.0, 2.6), (SX + 4.6, 0, 1.3)),
+                 (196, (HX + 1.0, -5.0, 1.3), (HX + 1.0, 0, 0.5), 28, (HX + 1.2, -4.8, 1.2), (HX + 1.0, 0, 0.5)),
+                 (235, (SX - 6.0, -10.0, 12.0), (SX + 5.0, 0, 0.0), 26, (SX - 4.0, -9.0, 11.0), (SX + 6.0, 0, 0.0))])
+    label(cams, "DUMPED", 12, 50, bad=True)
+    label(cams, "DRIFTS AWAY", 60, 105, bad=True)
+    label(cams, "SPRAYED HIGH", 137, 194)
+    label(cams, "LIKE A HOSE", 208, 234)
+    label(cams, "GPS PLACED", 278, N)
+
+
+def shot_wall():
+    sky_day(1.1)
+    box((80, 60, 0.04), (0, 10, 0.0), SEAJ)
+    box((14, 1.4, 0.3), (0, 0, 0.15), SANDJ, bevel=0.15)
+    box((40, 6, 0.3), (0, -5.0, 0.15), SANDJ)
+    rnd = random.Random(2)
+    vil = []
+    for k in range(10):
+        x = -5.0 + k * 1.1
+        vil.append(((x, -0.1, 0.38), (0.36, 0.36, 0.2), (0, 0, 0), k % 4))
+        vil.append(((x + 0.5, -0.15, 0.36), (0.1, 0.1, 0.16), (0, 0, 0), 4))
+    rubble(vil, BLDG + [PALMJ], "vil")
+    # erodible edge chunks
+    chunks = []
+    for k in range(14):
+        x = -6.4 + k * 1.0
+        c = ball(0.42, (x, 0.65, 0.12), SANDJ, seg=12, squash=0.5)
+        chunks.append(c)
+    hits = [40, 62, 84]
+    for j, f in enumerate(hits):
+        wave_bar(0, 16, 9.0, 1.0, f - 28, 28)
+        splash((0, 0.9, 0.2), f, n=10, seed=j, spread=5)
+    for i, c in enumerate(chunks):
+        f = hits[i % 3] + 2
+        x = c.location.x
+        key(c, "location", f, (x, 0.65, 0.12))
+        key(c, "location", f + 14, (x + rnd.uniform(-0.3, 0.3), 2.2, -0.35))
+        key(c, "location", 113, (x, 2.2, -0.35))
+        key(c, "location", 114, (x, 0.65, 0.12))
+    # rock wall rises
+    cubes = gen_cubes(-9, 9, 4.0, 5.6, -1.0, 0.6, step=0.55, seed=3, keep=lambda c: abs(c[1] - 4.8) + max(0, c[2]) * 0.9 < 0.95)
+    W = rubble(cubes, [ROCKA, ROCKB, ROCKC], "wall")
+    key(W, "location", 1, (0, 0, -2.0))
+    key(W, "location", 150, (0, 0, -2.0))
+    key(W, "location", 182, (0, 0, 0))
+    for j, f in enumerate((232, 256, 280, 300)):
+        wave_bar(0, 18, 12.0, 5.6, f - 26, 26, r=0.3)
+        splash((rnd.uniform(-3, 3), 5.4, 0.6), f, n=16, seed=10 + j, h=1.8, spread=6)
+    cams = cuts([(1, (5.0, -4.0, 2.6), (0, 1.5, 0.2), 28, (4.4, -3.8, 2.4), (0, 1.5, 0.2)),
+                 (69, (-1.5, -2.2, 1.0), (0.5, 1.0, 0.2), 28, (-1.2, -2.0, 0.9), (0.8, 1.0, 0.2)),
+                 (116, (0.0, -10.0, 9.0), (0, 3.0, 0.0), 28, (2.0, -10.0, 8.0), (0, 3.0, 0.0)),
+                 (186, (6.0, 0.8, 1.6), (0, 5.0, 0.3), 28, (5.6, 0.6, 1.5), (0, 5.0, 0.3)),
+                 (240, (-6.0, -3.5, 3.0), (0, 4.0, 0.2), 28, (-5.4, -3.6, 2.8), (0, 4.0, 0.2))])
+    label(cams, "WAVES", 8, 66, bad=True)
+    label(cams, "WASH AWAY", 72, 114, bad=True)
+    label(cams, "WALL OF ROCK", 154, 185)
+    label(cams, "11 KM", 190, 239)
+    label(cams, "BREAKS WAVES", 244, N)
+
+
+def shot_probe():
+    sky_day(1.1)
+    # sugar jar
+    JX = 60.0
+    box((6, 4, 0.2), (JX, 0, -0.1), mat("counter_j", "#D8D2C8", rough=0.4))
+    J = empty((JX, 0, 0))
+    jar = cyl(0.45, 1.3, (0, 0, 0.65), GLASSK, verts=40)
+    lid = cyl(0.47, 0.1, (0, 0, 1.35), TINP, verts=40)
+    fe = empty((0, 0, 0.02))
+    fill = cyl(0.42, 1.1, (0, 0, 0.55), SUGARJ, verts=40)
+    fill.parent = fe
+    for o in (jar, lid, fe):
+        o.parent = J
+    for f in range(69, 112, 3):
+        key(J, "rotation_euler", f, (0, math.radians(7 if (f // 3) % 2 else -7), 0))
+        key(J, "location", f, (JX, 0, 0.06 if (f // 3) % 2 else 0.0))
+    key(J, "rotation_euler", 114, (0, 0, 0))
+    key(J, "location", 114, (JX, 0, 0))
+    key(fe, "scale", 69, (1, 1, 1))
+    key(fe, "scale", 112, (1, 1, 0.8))
+    # island cross-section
+    SE = empty((0, 0, -4.0))
+    sb = box((9, 4, 4.0), (0, 0.5, 2.0), SANDJ)
+    sb.parent = SE
+    box((9, 4, 0.6), (0, 0.5, -4.3), ROCKB)
+    box((60, 40, 0.04), (0, 22.5, -0.2), SEAJ)
+    grains = []
+    rnd = random.Random(5)
+    for gx in range(-12, 13):
+        for gz in range(1, 12):
+            x, z = gx * 0.34 + rnd.uniform(-0.06, 0.06), -gz * 0.34 + rnd.uniform(-0.06, 0.06)
+            g = ball(0.11, (x, -1.52, z), GRAINJ, seg=6)
+            grains.append((g, x, z))
+    bld = empty((0, 0.5, 0))
+    bb = box((1.6, 1.6, 2.6), (0, 0, 1.3), BLDG[2], bevel=0.04)
+    for fl in range(4):
+        box((1.62, 1.62, 0.06), (0, 0, 0.6 + fl * 0.6), CONCR).parent = bld
+        box((1.0, 0.05, 0.3), (0, -0.81, 0.35 + fl * 0.6), WIN).parent = bld
+    bb.parent = bld
+    key(bld, "location", 120, (0, 0.5, 0))
+    key(bld, "rotation_euler", 120, (0, 0, 0))
+    key(bld, "location", 160, (0.15, 0.5, -0.9))
+    key(bld, "rotation_euler", 160, (0, math.radians(9), 0))
+    key(bld, "location", 164, (0.15, 0.5, -0.9))
+    key(bld, "rotation_euler", 164, (0, math.radians(9), 0))
+    key(bld, "location", 165, (2.6, 0.5, 30.0))
+    key(bld, "rotation_euler", 165, (0, 0, 0))
+    key(bld, "location", 255, (2.6, 0.5, 30.0))
+    key(bld, "location", 256, (2.6, 0.5, 2.0))
+    key(bld, "location", 275, (2.6, 0.5, -0.36))
+    # vibro probe on a crane
+    cr = box((0.3, 0.3, 6.0), (-0.9, -1.75, 3.0), CRANEJ)
+    arm = box((2.0, 0.2, 0.2), (-0.1, -1.75, 5.9), CRANEJ)
+    P = empty((0.6, -1.75, 5.8))
+    pr = cyl(0.12, 4.6, (0, 0, -2.3), STEELB, verts=16)
+    pr.parent = P
+    for o in (cr, arm):
+        vis(o, 165, N + 1)
+    vis(pr, 165, N + 1)
+    key(P, "location", 170, (0.6, -1.75, 5.8))
+    key(P, "location", 205, (0.6, -1.75, 1.2))
+    for f in range(205, 262, 2):
+        key(P, "location", f, (0.6 + (0.05 if (f // 2) % 2 else -0.05), -1.75, 1.2))
+    key(P, "location", 270, (0.6, -1.75, 5.8))
+    for g, x, z in grains:
+        key(g, "location", 206, (x, -1.52, z))
+        nx = 0.6 + (x - 0.6) * 0.88
+        key(g, "location", 262, (nx, -1.52, -4.0 + (z + 4.0) * 0.86))
+    key(SE, "scale", 206, (1, 1, 1))
+    key(SE, "scale", 262, (1, 1, 0.86))
+    rings = cyl(0.9, 3.4, (0.6, -1.3, -1.9), COMPJ, verts=32)
+    key(rings, "scale", 1, (0, 0, 0))
+    key(rings, "scale", 206, (0, 0, 0))
+    key(rings, "scale", 262, (1.3, 1.3, 1))
+    vis(rings, 206, N + 1)
+    cams = cuts([(1, (JX + 2.5, -5.6, 1.7), (JX, 0, 0.65), 45, (JX + 2.2, -5.4, 1.6), (JX, 0, 0.65)),
+                 (68, (JX + 1.0, -5.8, 1.2), (JX, 0, 0.75), 50, (JX + 0.9, -5.7, 1.2), (JX, 0, 0.8)),
+                 (116, (2.5, -8.5, 1.5), (0, 0.5, -0.4), 28, (2.0, -8.0, 1.2), (0, 0.5, -0.6)),
+                 (166, (3.0, -9.5, 3.0), (0, 0.5, 0.6), 26, (2.6, -9.0, 2.0), (0, 0.5, -0.6)),
+                 (230, (1.5, -5.5, -1.2), (0.6, 0.5, -1.8), 28, (1.8, -5.6, -1.0), (0.6, 0.5, -1.6)),
+                 (264, (4.5, -8.0, 2.0), (1.5, 0.5, 0.3), 28, (4.2, -7.6, 1.8), (1.5, 0.5, 0.3))])
+    label(cams, "LIKE SUGAR", 34, 67)
+    label(cams, "SETTLES", 98, 115, bad=True)
+    label(cams, "SINKS", 146, 165, bad=True)
+    label(cams, "VIBRO PROBE", 196, 229)
+    label(cams, "PACKED TIGHT", 260, N)
+
+
+def shot_flush():
+    sky_day(1.1)
+    box((300, 300, 0.04), (0, 0, 0.0), SEAJ)
+    plugs = palm_island(0, 0, gaps=[20.0, 160.0])
+    stale = cyl(C_R - 0.4, 0.02, (C_CX, C_CY, 0.04), STALEJ, verts=64)
+    key(stale, "scale", 1, (0, 0, 1))
+    key(stale, "scale", 20, (0, 0, 1))
+    key(stale, "scale", 80, (1, 1, 1))
+    key(stale, "scale", 150, (1, 1, 1))
+    key(stale, "scale", 205, (0.0, 0.0, 1))
+    for p in plugs:
+        key(p, "location", 104, (0, 0, 0))
+        key(p, "location", 124, (0, 0, -2.0))
+    for g in (20.0, 160.0):
+        a = math.radians(g)
+        for lane in (-0.6, 0.0, 0.6):
+            pts = []
+            for rr in (C_R + 6, C_R + 2, C_R, C_R - 3, C_R - 7):
+                t = math.atan2(lane, rr)
+                pts.append((C_CX + rr * math.cos(a + t), C_CY + rr * math.sin(a + t), 0.25))
+            stream(pts, 40, FLOWJ, t0=128 + int(lane * 3), every=4, travel=40, r=0.22)
+    cams = cuts([(1, (18.0, -36.0, 28.0), (0, 1.0, 0.0), 28, (14.0, -34.0, 26.0), (0, 1.0, 0.0)),
+                 (64, (-12.0, -6.0, 8.0), (-4.0, 6.0, 0.0), 28, (-11.0, -5.0, 7.5), (-4.0, 6.0, 0.0)),
+                 (102, (C_R * math.cos(0.35) + 6.0, C_CY + C_R * math.sin(0.35) - 10.0, 8.0), (C_R * math.cos(0.35), C_CY + C_R * math.sin(0.35), 0.0), 28,
+                  (C_R * math.cos(0.35) + 5.0, C_CY + C_R * math.sin(0.35) - 9.0, 7.5), (C_R * math.cos(0.35), C_CY + C_R * math.sin(0.35), 0.0)),
+                 (160, (0.0, -30.0, 34.0), (0, 2.0, 0.0), 28, (0.0, -28.0, 32.0), (0, 2.0, 0.0)),
+                 (212, (-24.0, -26.0, 10.0), (0, 2.0, 0.0), 26, (-20.0, -28.0, 9.0), (0, 2.0, 0.0))])
+    label(cams, "TRAPPED", 22, 63, bad=True)
+    label(cams, "STALE", 84, 101, bad=True)
+    label(cams, "GAPS CUT", 108, 159)
+    label(cams, "TIDE FLUSHES", 170, 211)
