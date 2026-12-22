@@ -1,0 +1,17 @@
+{
+ "title": "How Water Pumps Evolved",
+ "upload_title": "How Water Pumps Evolved 💧 From Buckets to Electric Pumps #shorts #history",
+ "description": "Carry one bucket of water up a hill and you'll see why people kept inventing pumps. Here's how water pumps evolved: the Egyptian shaduf that lifts like a seesaw, Archimedes' screw that carries water up in a spiral, the piston hand pump that sucks water up like a syringe, and the electric pump whose spinning wheel flings water up whole buildings. Follow for more!\n\n#shorts #howitevolved #waterpump #history #engineering #inventions",
+ "tags": ["shorts", "how it evolved", "water pump", "history", "engineering", "inventions"],
+ "pronounce": {},
+ "phonemes": {"shaduf": "ʃɑːdˈuːf"},
+ "fps": 30,
+ "beats": [
+  {"shot": "bucket", "text": "Ever carried a full bucket of water up a hill? It's heavy, it spills, and you only get one bucketful.", "hl": ["bucket", "spills"]},
+  {"shot": "shaduf", "text": "So in ancient Egypt, farmers built the shaduf, a long pole with a heavy stone on one end. Like a seesaw, the stone lifts the bucket for you.", "hl": ["shaduf", "seesaw"]},
+  {"shot": "screw", "text": "But that's still one bucket at a time. Archimedes' screw turns nonstop, and each twist carries a scoop of water up the tube, like a spiral staircase.", "hl": ["one", "screw"]},
+  {"shot": "piston", "text": "A screw can't lift water very high. So hand pumps use a piston. Pull it up, and water is sucked up behind it, like a syringe.", "hl": ["high", "syringe"]},
+  {"shot": "electric", "text": "Today, an electric pump spins a wheel thousands of times a minute, flinging water outward and pushing it up whole buildings.", "hl": ["spins", "buildings"]},
+  {"shot": "electric", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
