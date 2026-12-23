@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Bandra-Worli Sea Link",
+ "upload_title": "How Engineers Built the Bandra-Worli Sea Link 🌉 Mumbai's Bridge Over the Sea #shorts #engineering",
+ "description": "Stuck in Mumbai traffic, Bandra to Worli took almost an hour. So engineers built a bridge across the sea and cut it to about ten minutes. Here's how they built the Bandra-Worli Sea Link: piles drilled through loose mud into rock and filled with concrete, deck pieces cast on land and lifted in like Lego between monsoons, a cable-stayed span strung like a harp, and cables wrapped in plastic against salty sea air. Follow for more!\n\n#shorts #engineering #bandraworlisealink #mumbai #india #bridge",
+ "tags": ["shorts", "engineering", "bandra worli sea link", "mumbai", "india", "bridge", "megaprojects"],
+ "pronounce": {},
+ "phonemes": {"Bandra": "bˈɑːndɹə", "Worli": "wˈɝːli", "Bandra-Worli": "bˈɑːndɹə wˈɝːli", "Mumbai": "mʊmbˈaɪ"},
+ "fps": 30,
+ "beats": [
+  {"shot": "traffic", "text": "Stuck in Mumbai traffic, the drive from Bandra to Worli took almost an hour. So engineers built a bridge straight across the sea, and cut it to about ten minutes.", "hl": ["hour", "ten"]},
+  {"shot": "traffic", "text": "That's the Bandra Worli Sea Link.", "hl": ["Bandra"]},
+  {"shot": "piles", "text": "But under the sea is soft mud over hard rock. A pole pushed into mud just tilts. So they drilled deep into the rock and filled steel tubes with concrete, like a fence post set in cement.", "hl": ["tilts", "cement"]},
+  {"shot": "monsoon", "text": "Monsoon waves made the sea too rough to work for months. So the deck was cast on land in pieces, and lifted into place like Lego blocks.", "hl": ["Monsoon", "Lego"]},
+  {"shot": "cables", "text": "Over the main channel there are no poles at all. The road hangs from cables fanning out of tall towers, like the strings of a harp.", "hl": ["cables", "harp"]},
+  {"shot": "salt", "text": "But salty sea air rusts bare steel. So every cable is wrapped in tough plastic, like a raincoat.", "hl": ["rusts", "raincoat"]},
+  {"shot": "salt", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
