@@ -1,0 +1,18 @@
+{
+ "title": "How Engineers Built the Gotthard Base Tunnel",
+ "upload_title": "How Engineers Built the Gotthard Base Tunnel 🚄 57 km Under the Alps #shorts #engineering",
+ "description": "Dig a hole in your garden and the soil gets cooler. Dig two kilometers under the Alps and the rock hits 45°C. Here's how engineers built the Gotthard Base Tunnel, the world's longest rail tunnel: chilled water and cold air to cool the workers, giant boring machines whose steel discs crack rock like a nutcracker, sliding steel rings that give way like a spring in squeezing rock, and laser guidance so the two ends met just 8 cm apart. Follow for more!\n\n#shorts #engineering #gotthard #tunnel #switzerland #megaprojects",
+ "tags": ["shorts", "engineering", "gotthard base tunnel", "tunnel", "switzerland", "alps", "megaprojects"],
+ "pronounce": {},
+ "phonemes": {"Gotthard": "ɡˈɒtɑːɹt"},
+ "fps": 30,
+ "beats": [
+  {"shot": "heat", "text": "Dig a hole in your garden and the soil gets cooler. But two kilometers under the Alps, the rock is forty-five degrees, too hot to work in.", "hl": ["cooler", "hot"]},
+  {"shot": "heat", "text": "That's the Gotthard Base Tunnel.", "hl": ["Gotthard"]},
+  {"shot": "cool", "text": "So engineers pumped chilled water through pipes and blew in cold air, like a giant air conditioner, keeping the tunnel under twenty-eight degrees.", "hl": ["chilled", "conditioner"]},
+  {"shot": "tbm", "text": "Blasting fifty-seven kilometers would take forever. So giant boring machines pressed spinning steel discs into the rock, cracking it like a nutcracker.", "hl": ["forever", "nutcracker"]},
+  {"shot": "squeeze", "text": "Some rock was soft, and squeezed in like toothpaste, crushing the walls. So engineers used steel rings that slide and give way, like a spring, without breaking.", "hl": ["toothpaste", "spring"]},
+  {"shot": "meet", "text": "Digging from both ends, the two teams met just eight centimeters apart, guided by lasers.", "hl": ["eight", "lasers"]},
+  {"shot": "meet", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
