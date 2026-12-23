@@ -69,5 +69,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] pumps | How Water Pumps Evolved | 2026-12-23 https://youtube.com/shorts/0XpLw4JmzsE (public, API)
 - [x] palm | How Engineers Built the Palm Jumeirah | 2026-12-23 https://youtube.com/shorts/ihs85fcy7Ec (public, API)
 - [x] micro | How Microscopes Evolved | 2026-12-23 https://youtube.com/shorts/iVzWVAOYrIM (public, API)
-- [ ] gotthard | How Engineers Built the Gotthard Base Tunnel
+- [x] gotthard | How Engineers Built the Gotthard Base Tunnel | 2026-12-23 https://youtube.com/shorts/7KsS1hNXV7Q (public, API)
 - [ ] cooker | How Pressure Cookers Evolved
