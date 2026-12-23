@@ -78,7 +78,11 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
 - [x] Palm Jumeirah (building islands from sand, waves, breakwater)
 - [x] Gotthard Base Tunnel (heat deep under the Alps, hard rock)
-- [ ] Bandra-Worli Sea Link (building in the sea, monsoon waves)
+rajat 2026-12-23: "make something that is relatable to audience". Pick marvels viewers use or see, and open on a moment from their own day.
+- [ ] Bandra-Worli Sea Link (stuck in Mumbai traffic; building in the sea, monsoon waves)
+- [ ] Delhi Metro (digging under a busy city without houses cracking)
+- [ ] Pamban Bridge (sea salt rusting steel; the new lift span that rises for ships)
+- [ ] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
 - [ ] Three Gorges Dam (ship lift, flood control)
 
 ## How It Evolved (new detailed style, from 2026-12-19)
@@ -93,7 +97,12 @@ rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both
 - [x] Ploughs (digging sticks, ard, iron mouldboard that turns the soil, steel plough, tractors)
 - [x] Water Pumps (shaduf, Archimedes screw, piston hand pump, steam pumps, electric centrifugal pump)
 - [x] Microscopes (water drop lens, Hooke's compound microscope, Leeuwenhoek, achromatic lenses, electron microscope)
+rajat 2026-12-23: "make something that is relatable to audience". Everyday things first; open on a moment the viewer has lived (the cooker whistle, a stuck zipper, a cold bath in winter).
+- [ ] Pressure Cookers (pot boiling over, Papin's steam digester, the whistle weight, safety valve and gasket)
+- [ ] Zippers (buttons and hooks that pop open, hook-and-eye fastener, interlocking teeth, the slider wedge)
+- [ ] Water Heaters (heating buckets on a stove, copper boilers, electric immersion rods, geysers with thermostats, instant heaters)
+- [ ] Mixer Grinders (grinding stone and pestle, hand-cranked grinders, electric motors, sharp spinning blades and jars)
+- [ ] Thermometers (fever check; Galileo's air thermoscope, sealed liquid, mercury with a scale, digital sensors)
 - [ ] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
 - [ ] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
 - [ ] Anchors (stone weights, wooden hooks, iron stock anchors, stockless anchors, dynamic positioning)
-- [ ] Thermometers (Galileo's air thermoscope, sealed liquid, mercury with a scale, digital sensors)
