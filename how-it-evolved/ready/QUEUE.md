@@ -66,5 +66,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] atal | How Engineers Built the Atal Tunnel | 2026-12-22 https://youtube.com/shorts/oYf_Q-Cb5cg (public, API)
 - [x] ploughs | How Ploughs Evolved | 2026-12-22 https://youtube.com/shorts/rZ00V0kI6tE (public, API)
 - [x] akashi | How Engineers Built the Akashi Kaikyo Bridge | 2026-12-22 https://youtube.com/shorts/Uxrs916_9UY (public, API)
-- [ ] pumps | How Water Pumps Evolved
+- [x] pumps | How Water Pumps Evolved | 2026-12-23 https://youtube.com/shorts/0XpLw4JmzsE (public, API)
 - [ ] palm | How Engineers Built the Palm Jumeirah
