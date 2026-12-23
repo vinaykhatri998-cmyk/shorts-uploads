@@ -70,3 +70,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] palm | How Engineers Built the Palm Jumeirah | 2026-12-23 https://youtube.com/shorts/ihs85fcy7Ec (public, API)
 - [x] micro | How Microscopes Evolved | 2026-12-23 https://youtube.com/shorts/iVzWVAOYrIM (public, API)
 - [ ] gotthard | How Engineers Built the Gotthard Base Tunnel
+- [ ] cooker | How Pressure Cookers Evolved

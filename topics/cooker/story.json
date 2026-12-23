@@ -1,0 +1,17 @@
+{
+ "title": "How Pressure Cookers Evolved",
+ "upload_title": "How Pressure Cookers Evolved 🍲 Why Your Cooker Whistles #shorts #history",
+ "description": "Cook dal in an open pot and it takes forever. Water can't get hotter than 100°C before it turns to steam. Here's how the pressure cooker evolved: Denis Papin's locked-lid steam digester that pushed water to 120°C, the safety valve that stopped pots bursting, the whistle weight that steam lifts to tell you to count, and the rubber gasket and safety plug in every cooker today. Follow for more!\n\n#shorts #howitevolved #pressurecooker #kitchen #science #history",
+ "tags": ["shorts", "how it evolved", "pressure cooker", "kitchen", "science", "history", "cooker whistle"],
+ "pronounce": {},
+ "phonemes": {"Papin": "pɑːpˈæn", "Denis": "dənˈiː"},
+ "fps": 30,
+ "beats": [
+  {"shot": "pot", "text": "Cook dal in an open pot and it takes forever, while the water keeps boiling away. That's because water can't get hotter than a hundred degrees. It just turns to steam.", "hl": ["forever", "hundred"]},
+  {"shot": "papin", "text": "In 1679, Denis Papin locked a heavy lid onto an iron pot. The trapped steam raised the pressure, so the water got hotter, up to a hundred and twenty degrees, and food cooked much faster.", "hl": ["locked", "hotter"]},
+  {"shot": "burst", "text": "But too much pressure could burst the pot, like an overblown balloon. So he added a safety valve, a weight that lifts and lets the extra steam out.", "hl": ["burst", "valve"]},
+  {"shot": "whistle", "text": "Your cooker's whistle is that same weight. It sits on a tiny hole, and when the pressure is high enough, steam lifts it and it whistles.", "hl": ["whistle", "lifts"]},
+  {"shot": "gasket", "text": "A rubber ring seals the lid tight, like the cap on a bottle. And if the hole ever blocks, a small plug melts and lets the steam out safely.", "hl": ["rubber", "melts"]},
+  {"shot": "gasket", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
