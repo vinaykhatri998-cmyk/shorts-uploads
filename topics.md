@@ -77,7 +77,7 @@ rajat: "start posting this kind of video" (after the Burj Khalifa sample). Each 
 - [x] Atal Tunnel (snow and avalanches, digging through broken rock)
 - [x] Akashi Kaikyo Bridge (longest span, earthquakes, typhoon winds)
 - [x] Palm Jumeirah (building islands from sand, waves, breakwater)
-- [ ] Gotthard Base Tunnel (heat deep under the Alps, hard rock)
+- [x] Gotthard Base Tunnel (heat deep under the Alps, hard rock)
 - [ ] Bandra-Worli Sea Link (building in the sea, monsoon waves)
 - [ ] Three Gorges Dam (ship lift, flood control)
 
