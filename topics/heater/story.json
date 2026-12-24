@@ -1,0 +1,68 @@
+{
+ "title": "How Water Heaters Evolved",
+ "upload_title": "How Water Heaters Evolved 🚿 Why Your Geyser Clicks Off #shorts #history",
+ "description": "A cold bath on a winter morning makes you gasp. Here's how the water heater evolved: buckets heated on a fire one pot at a time, copper boilers with a fire tube through the middle, the electric immersion rod that works like a toaster under water but could give you a shock, and the geyser, with a sealed element, an insulated tank and a bimetal thermostat that bends and clicks the power off. Plus why hot water leaves from the top. Follow for more!\n\n#shorts #howitevolved #geyser #waterheater #winter #science #history",
+ "tags": [
+  "shorts",
+  "how it evolved",
+  "water heater",
+  "geyser",
+  "immersion rod",
+  "science",
+  "history"
+ ],
+ "pronounce": {},
+ "phonemes": {
+  "geyser": "ɡˈiːzɚ"
+ },
+ "fps": 30,
+ "beats": [
+  {
+   "shot": "cold",
+   "text": "A cold bath on a winter morning makes you gasp. For centuries, people heated water in pots on a fire, one bucket at a time.",
+   "hl": [
+    "cold",
+    "bucket"
+   ]
+  },
+  {
+   "shot": "copper",
+   "text": "Then came copper boilers, with a fire burning in a tube right through the water. Copper passes heat fast, so a whole drum got hot. But you had to keep feeding it wood and coal.",
+   "hl": [
+    "copper",
+    "coal"
+   ]
+  },
+  {
+   "shot": "rod",
+   "text": "Next came the electric immersion rod. Current flows through a coiled wire inside a metal tube, which heats up like a toaster under water. But touch the water while it's on, and you could get a shock.",
+   "hl": [
+    "toaster",
+    "shock"
+   ]
+  },
+  {
+   "shot": "geyser",
+   "text": "So the geyser sealed the element inside an insulated tank. Its thermostat is a strip of two metals that bends as it heats, and clicks the power off, like a kettle switching itself off.",
+   "hl": [
+    "bends",
+    "clicks"
+   ]
+  },
+  {
+   "shot": "flow",
+   "text": "And since hot water rises, cold water enters at the bottom and hot water leaves from the top, so your shower stays hot.",
+   "hl": [
+    "rises",
+    "top"
+   ]
+  },
+  {
+   "shot": "flow",
+   "text": "Follow for more.",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}
