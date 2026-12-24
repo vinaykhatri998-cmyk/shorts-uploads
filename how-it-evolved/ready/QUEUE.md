@@ -71,5 +71,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] micro | How Microscopes Evolved | 2026-12-23 https://youtube.com/shorts/iVzWVAOYrIM (public, API)
 - [x] gotthard | How Engineers Built the Gotthard Base Tunnel | 2026-12-23 https://youtube.com/shorts/7KsS1hNXV7Q (public, API)
 - [x] cooker | How Pressure Cookers Evolved | 2026-12-24 https://youtube.com/shorts/UnEhZivCK98 (public, API)
-- [ ] sealink | How Engineers Built the Bandra-Worli Sea Link
+- [x] sealink | How Engineers Built the Bandra-Worli Sea Link | 2026-12-24 https://youtube.com/shorts/qTCaAOi7gW4 (public, API)
 - [ ] zipper | How Zippers Evolved
