@@ -100,7 +100,7 @@ rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both
 rajat 2026-12-23: "make something that is relatable to audience". Everyday things first; open on a moment the viewer has lived (the cooker whistle, a stuck zipper, a cold bath in winter).
 - [x] Pressure Cookers (pot boiling over, Papin's steam digester, the whistle weight, safety valve and gasket)
 - [x] Zippers (buttons and hooks that pop open, hook-and-eye fastener, interlocking teeth, the slider wedge)
-- [ ] Water Heaters (heating buckets on a stove, copper boilers, electric immersion rods, geysers with thermostats, instant heaters)
+- [x] Water Heaters (heating buckets on a stove, copper boilers, electric immersion rods, geysers with thermostats, instant heaters)
 - [ ] Mixer Grinders (grinding stone and pestle, hand-cranked grinders, electric motors, sharp spinning blades and jars)
 - [ ] Thermometers (fever check; Galileo's air thermoscope, sealed liquid, mercury with a scale, digital sensors)
 - [ ] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
