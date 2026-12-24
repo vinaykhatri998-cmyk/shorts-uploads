@@ -225,6 +225,9 @@ def world_setup():
     sc.view_settings.view_transform = "AgX"
     sc.view_settings.look = "AgX - Base Contrast"
     sc.render.image_settings.file_format = "PNG"
+    if __import__("os").environ.get("RESUME"):
+        sc.render.use_overwrite = False
+        sc.render.use_placeholder = True
     sc.render.filepath = str(HERE / "frames" / SHOT) + "/"
     w = bpy.data.worlds.new("sky")
     sc.world = w

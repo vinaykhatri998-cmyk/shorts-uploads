@@ -16,6 +16,19 @@ VOICE, LANG, SPEED = "am_michael", "en-us", 1.12
 PRONOUNCE = {"2,000": "two thousand", "1834": "eighteen thirty-four", "1800s": "eighteen hundreds", "1910s": "nineteen tens", "yakhchals": "yakh-chaals"}
 sys.path.insert(0, str(HERE))
 from timeline import estimate
+# exact IPA for names the phonemizer stresses wrongly (story.json "phonemes" adds more)
+IPA = {"Khalifa": "kəlˈiːfə", "Dubai": "duːbˈaɪ", "Mumbai": "mʊmbˈaɪ", "Delhi": "dˈɛli"}
+IPA.update(json.loads((HERE / "story.json").read_text(encoding="utf-8")).get("phonemes", {}))
+
+
+def to_phonemes(k, text):
+    ph = k.tokenizer.phonemize(text, LANG)
+    for word, ipa in IPA.items():
+        for w in (word, word.lower()):
+            got = k.tokenizer.phonemize(w, LANG).strip()
+            if got and got in ph:
+                ph = ph.replace(got, ipa)
+    return ph
 
 
 def spoken(t):
@@ -29,7 +42,7 @@ def main():
     story = json.loads((HERE / "story.json").read_text(encoding="utf-8"))
     (HERE / "vo").mkdir(exist_ok=True)
     for i, b in enumerate(story["beats"]):
-        a, sr = k.create(spoken(b["text"]), voice=VOICE, speed=SPEED, lang=LANG)
+        a, sr = k.create(to_phonemes(k, spoken(b["text"])), voice=VOICE, speed=SPEED, lang=LANG, is_phonemes=True)
         # trim silence at both ends
         on = np.where(np.abs(a) > 0.01)[0]
         a = a[max(0, on[0] - int(0.03 * sr)): on[-1] + int(0.08 * sr)]

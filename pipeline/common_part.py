@@ -44,3 +44,72 @@ def hinge_door(x_hinge, y, w, h, m, open_frame=None, close_frame=None, angle=-10
     return piv
 
 
+
+
+def point_light(loc, energy, color=(1.0, 0.65, 0.3), radius=0.1, flicker=True, seed=0):
+    bpy.ops.object.light_add(type="POINT", location=loc)
+    L = bpy.context.object
+    L.data.energy = energy
+    L.data.color = color
+    L.data.shadow_soft_size = radius
+    if flicker:
+        rnd = random.Random(seed)
+        for fr in range(1, N + 1, 4):
+            L.data.energy = energy * rnd.uniform(0.8, 1.15)
+            L.data.keyframe_insert("energy", frame=fr)
+    return L
+
+
+def spin(o, axis, turns, f0=1, f1=None, base=(0, 0, 0)):
+    f1 = f1 or N
+    r0 = list(base)
+    r1 = list(base)
+    r1[axis] += turns * math.tau
+    key(o, "rotation_euler", f0, tuple(r0))
+    key(o, "rotation_euler", f1, tuple(r1))
+    for fc in o.animation_data.action.fcurves:
+        if fc.data_path == "rotation_euler":
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
+
+
+def _path_at(path, u):
+    import math as _m
+    segs = [(_m.dist(a, b)) for a, b in zip(path, path[1:])]
+    tot = sum(segs) or 1.0
+    d = u * tot
+    for (a, b), L in zip(zip(path, path[1:]), segs):
+        if d <= L or L == segs[-1]:
+            t = 0 if L == 0 else min(1.0, d / L)
+            return tuple(a[i] + (b[i] - a[i]) * t for i in range(3))
+        d -= L
+    return tuple(path[-1])
+
+
+def stream(path, n, m, t0=1, every=6, travel=30, r=0.08, t1=None):
+    """n balls flowing along a polyline; ball i starts at t0 + i*every and repeats every n*every frames until t1."""
+    t1 = t1 or N
+    for i in range(n):
+        b = ball(r, tuple(path[0]), m, seg=8)
+        key(b, "scale", 1, (0, 0, 0))
+        f = t0 + i * every
+        while f < t1:
+            key(b, "scale", max(1, f - 1), (0, 0, 0))
+            key(b, "scale", f, (1, 1, 1))
+            for k in range(5):
+                key(b, "location", f + int(travel * k / 4), _path_at(path, k / 4))
+            key(b, "scale", f + travel, (1, 1, 1))
+            key(b, "scale", f + travel + 1, (0, 0, 0))
+            f += max(n * every, travel + 2)
+
+
+def person(x, y, z, s=1.0, shirt=None):
+    body = cyl(0.16 * s, 0.6 * s, (x, y, z + 0.3 * s), shirt or mat("shirt", "#3A6EA5"), verts=12)
+    head = ball(0.13 * s, (0, 0, 0), mat("skin", "#E0A982"), seg=12)
+    head.parent = body
+    head.location = (0, 0, 0.45 * s)
+    return body
+
+
+def sun_obj():
+    return next(o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "SUN")
