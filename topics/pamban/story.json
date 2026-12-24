@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the New Pamban Bridge",
+ "upload_title": "How Engineers Built the New Pamban Bridge 🌊 India's Lift Bridge Over the Sea #shorts #engineering",
+ "description": "A train glides over the open sea to Rameswaram, and ships need to pass underneath. Here's how engineers built the new Pamban Bridge: why the 1914 bridge, cranked open by hand, rusted in a century of salty air, how the new 72 metre lift span rises straight up 17 metres, how counterweights in the towers balance it like a seesaw so small motors can lift it, and how special paint and stainless steel bars fight the salt. Follow for more!\n\n#shorts #engineering #pambanbridge #rameswaram #india #indianrailways",
+ "tags": ["shorts", "engineering", "pamban bridge", "rameswaram", "india", "indian railways", "lift bridge"],
+ "pronounce": {},
+ "phonemes": {"Pamban": "pˈɑːmbən", "Rameswaram": "ɹˌɑːmˈeɪswəɹəm"},
+ "fps": 30,
+ "beats": [
+  {"shot": "train", "text": "Picture a train gliding over the open sea to Rameswaram. That's the Pamban Bridge, and right below it, fishing boats and ships need to get through.", "hl": ["sea", "ships"]},
+  {"shot": "old", "text": "The old bridge from 1914 opened like a drawbridge, with workers cranking it up by hand. And a century of salty sea air rusted its steel until it wasn't safe.", "hl": ["hand", "rusted"]},
+  {"shot": "lift", "text": "So the new bridge has a lift span. Its whole 72 metre middle section rises straight up, 17 metres, like a lift in a building, and ships sail right under it.", "hl": ["rises", "lift"]},
+  {"shot": "weights", "text": "Heavy counterweights hang inside the towers and balance the span, like kids on a seesaw. So small motors can lift thousands of tonnes in minutes.", "hl": ["balance", "motors"]},
+  {"shot": "salt", "text": "And to fight the salt, its steel wears a special anti-rust paint, and its concrete has stainless steel bars inside, so it can last a hundred years.", "hl": ["paint", "hundred"]},
+  {"shot": "salt", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
