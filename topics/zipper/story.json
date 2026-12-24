@@ -1,0 +1,17 @@
+{
+ "title": "How Zippers Evolved",
+ "upload_title": "How Zippers Evolved 🤐 Why Your Zip Splits Open #shorts #history",
+ "description": "Ever had a zip split open behind the slider? Here's how the zipper evolved: rows of buttons and hooks that were slow and popped open, Whitcomb Judson's 1893 clasp locker whose hooks sprang apart, Gideon Sundback's 1913 interlocking teeth with a bump and a dip, and the Y-shaped wedge inside the slider that snaps the teeth together. Plus the pliers trick that fixes a splitting zip. Follow for more!\n\n#shorts #howitevolved #zipper #fashion #engineering #history",
+ "tags": ["shorts", "how it evolved", "zipper", "zip", "engineering", "history", "life hack"],
+ "pronounce": {},
+ "phonemes": {"Judson": "dʒˈʌdsən", "Sundback": "sˈʌndbæk", "Whitcomb": "wˈɪtkəm", "Gideon": "ɡˈɪdiən"},
+ "fps": 30,
+ "beats": [
+  {"shot": "buttons", "text": "Ever had a button pop off a tight shirt? Before zippers, clothes and boots closed with long rows of buttons and hooks. Slow to do up, and they burst open under strain.", "hl": ["pop", "slow"]},
+  {"shot": "hooks", "text": "In 1893, Whitcomb Judson made a clasp locker, a chain of hooks you closed with one pull. But the hooks kept springing apart.", "hl": ["hooks", "apart"]},
+  {"shot": "teeth", "text": "In 1913, Gideon Sundback swapped hooks for tiny teeth. Each tooth has a bump on top and a dip underneath, so it locks into the next, like fingers clasped together.", "hl": ["teeth", "locks"]},
+  {"shot": "slider", "text": "The slider does the work. Inside is a Y shaped wedge. Pull up, and it squeezes the two rows together so the teeth snap in. Pull down, and the wedge pries them apart.", "hl": ["wedge", "snap"]},
+  {"shot": "split", "text": "That's why an old zip splits behind the slider. Its sides spread, so the teeth stop meeting. Squeeze the slider gently with pliers and it grips again.", "hl": ["splits", "pliers"]},
+  {"shot": "split", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

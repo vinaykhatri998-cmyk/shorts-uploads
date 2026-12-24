@@ -72,3 +72,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] gotthard | How Engineers Built the Gotthard Base Tunnel | 2026-12-23 https://youtube.com/shorts/7KsS1hNXV7Q (public, API)
 - [x] cooker | How Pressure Cookers Evolved | 2026-12-24 https://youtube.com/shorts/UnEhZivCK98 (public, API)
 - [ ] sealink | How Engineers Built the Bandra-Worli Sea Link
+- [ ] zipper | How Zippers Evolved
