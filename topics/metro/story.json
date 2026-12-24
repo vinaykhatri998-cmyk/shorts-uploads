@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the Delhi Metro",
+ "upload_title": "How Engineers Built the Delhi Metro 🚇 Digging Under Old Delhi #shorts #engineering",
+ "description": "Delhi's roads were too jammed to add more lanes. Here's how engineers built the Delhi Metro: tunnel boring machines that dug under Old Delhi and pushed concrete rings in behind them so the houses above didn't crack, deck pieces cast in a yard and set on pillars at night by a launching girder, and regenerative brakes that turn the motors into generators, making it the first railway in the world to earn carbon credits. Follow for more!\n\n#shorts #engineering #delhimetro #delhi #india #megaprojects",
+ "tags": ["shorts", "engineering", "delhi metro", "delhi", "india", "metro", "tunnel boring machine"],
+ "pronounce": {},
+ "phonemes": {"Delhi": "dˈɛli"},
+ "fps": 30,
+ "beats": [
+  {"shot": "traffic", "text": "Delhi's roads are so jammed, there's no space left for new lanes. So in 1998, engineers began building a metro, both under the city and above it.", "hl": ["jammed", "metro"]},
+  {"shot": "trench", "text": "But digging an open trench in Old Delhi could crack the old houses beside it, because the soft ground slides into the hole, like sand at the beach.", "hl": ["crack", "slides"]},
+  {"shot": "tbm", "text": "So tunnel boring machines dug deep underground. As the cutter spins, the machine sets concrete rings right behind it, and grout fills the gap, so the ground above never sinks.", "hl": ["rings", "grout"]},
+  {"shot": "elevated", "text": "Above ground, building bridges would block the roads for years. So the deck pieces were cast in a yard, and a giant launching girder set them on pillars at night, like beads on a string.", "hl": ["night", "beads"]},
+  {"shot": "brakes", "text": "And when a train brakes, its motors turn into generators, like a bicycle dynamo, sending power back to the line. That made Delhi Metro the first railway in the world to earn carbon credits.", "hl": ["dynamo", "first"]},
+  {"shot": "brakes", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
