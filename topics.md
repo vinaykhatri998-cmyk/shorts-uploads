@@ -83,7 +83,7 @@ rajat 2026-12-23: "make something that is relatable to audience". Pick marvels v
 - [x] Delhi Metro (digging under a busy city without houses cracking)
 - [x] Pamban Bridge (sea salt rusting steel; the new lift span that rises for ships)
 - [x] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
-- [ ] Three Gorges Dam (ship lift, flood control)
+- [x] Three Gorges Dam (ship lift, flood control)
 
 ## How It Evolved (new detailed style, from 2026-12-19)
 rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both in the new Blender 3D style. Each stage: what was wrong with the old version, the new design, and HOW it works (like Bridges: "its curve pushes the weight down into the ground"). Never reuse a topic from the "Already made" line above. Mark each one done here after publishing.
