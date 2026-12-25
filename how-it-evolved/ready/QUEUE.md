@@ -74,6 +74,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] sealink | How Engineers Built the Bandra-Worli Sea Link | 2026-12-24 https://youtube.com/shorts/qTCaAOi7gW4 (public, API)
 - [x] zipper | How Zippers Evolved | 2026-12-24 https://youtube.com/shorts/zJNWxO2Pjtc (public, API)
 - [x] metro | How Engineers Built the Delhi Metro | 2026-12-24 https://youtube.com/shorts/rUB0ndISyU4 (public, API)
-- [ ] heater | How Water Heaters Evolved
+- [x] heater | How Water Heaters Evolved | 2026-12-25 https://youtube.com/shorts/ETuSL036K24 (public, API)
 - [ ] pamban | How Engineers Built the New Pamban Bridge
 - [ ] mixer | How Mixer Grinders Evolved
