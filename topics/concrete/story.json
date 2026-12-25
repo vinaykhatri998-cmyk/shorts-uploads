@@ -1,0 +1,17 @@
+{
+ "title": "How Concrete Evolved",
+ "upload_title": "How Concrete Evolved 🏗️ From Mud Bricks to Steel-Reinforced #shorts #history",
+ "description": "The floor under you, the bridge you cross, the metro pillar outside: it's all concrete. Here's how it evolved: mud bricks that melted in the monsoon, Roman concrete made with volcanic ash that still stands after 1,900 years, Portland cement in 1824 that sets hard even underwater, and steel bars inside that stop it snapping like a biscuit. Follow for more!\n\n#shorts #history #howitevolved #concrete #construction #engineering",
+ "tags": ["shorts", "history", "how it evolved", "concrete", "cement", "construction", "engineering"],
+ "pronounce": {"1,900": "nineteen hundred", "1824": "eighteen twenty-four"},
+ "phonemes": {"Pantheon": "pˈænθiən"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Look around. The floor under you, the bridge you cross, the metro pillar outside. It's all concrete. But long before concrete, homes were made of mud.", "hl": ["concrete", "mud"]},
+  {"shot": "mud", "text": "Mud bricks dried in the sun were cheap, but one heavy monsoon could soften them until the walls slumped and fell.", "hl": ["monsoon", "fell"]},
+  {"shot": "roman", "text": "The Romans mixed lime with volcanic ash. It hardened like stone, and their Pantheon dome still stands after 1,900 years.", "hl": ["ash", "stands"]},
+  {"shot": "portland", "text": "In 1824 came Portland cement, limestone and clay baked and ground to powder. Add water and it turns rock hard, even underwater.", "hl": ["baked", "underwater"]},
+  {"shot": "steel", "text": "But concrete snaps when it bends, like a biscuit. So steel bars were put inside to take the pull, and together they hold up today's bridges and towers.", "hl": ["biscuit", "steel"]},
+  {"shot": "steel", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
