@@ -82,7 +82,7 @@ rajat 2026-12-23: "make something that is relatable to audience". Pick marvels v
 - [x] Bandra-Worli Sea Link (stuck in Mumbai traffic; building in the sea, monsoon waves)
 - [x] Delhi Metro (digging under a busy city without houses cracking)
 - [x] Pamban Bridge (sea salt rusting steel; the new lift span that rises for ships)
-- [ ] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
+- [x] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
 - [ ] Three Gorges Dam (ship lift, flood control)
 
 ## How It Evolved (new detailed style, from 2026-12-19)
