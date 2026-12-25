@@ -1,0 +1,75 @@
+{
+ "title": "How Thermometers Evolved",
+ "upload_title": "How Thermometers Evolved 🌡️ From a Hand on the Forehead to Digital #shorts #history",
+ "description": "Feeling feverish? A hand on your forehead can't tell you how hot you are. Here's how thermometers evolved: Galileo's air thermoscope that the weather could fool, sealed liquid tubes, Fahrenheit's mercury scale, short fever thermometers with a kink that holds the reading, and digital sensors that give a number in seconds. Follow for more!\n\n#shorts #history #howitevolved #thermometer #science #inventions",
+ "tags": [
+  "shorts",
+  "history",
+  "how it evolved",
+  "thermometer",
+  "fever",
+  "science",
+  "inventions"
+ ],
+ "pronounce": {
+  "1593": "fifteen ninety-three",
+  "1654": "sixteen fifty-four",
+  "1714": "seventeen fourteen",
+  "1867": "eighteen sixty-seven",
+  "20": "twenty"
+ },
+ "phonemes": {
+  "Galileo": "ɡˌæləlˈeɪoʊ",
+  "Fahrenheit": "fˈæɹənhaɪt"
+ },
+ "fps": 30,
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "Feeling feverish? Mom touches your forehead and says you're hot. But how hot? A hand can't give a number.",
+   "hl": [
+    "hot",
+    "number"
+   ]
+  },
+  {
+   "shot": "scope",
+   "text": "Around 1593, Galileo trapped air in a glass bulb over water. Warm air expands and pushes the water down. But it had no scale, and even the weather changed its reading.",
+   "hl": [
+    "expands",
+    "weather"
+   ]
+  },
+  {
+   "shot": "sealed",
+   "text": "So in 1654, liquid was sealed inside a glass tube, so air couldn't fool it. In 1714, Fahrenheit used mercury and marked a scale.",
+   "hl": [
+    "sealed",
+    "scale"
+   ]
+  },
+  {
+   "shot": "clinical",
+   "text": "Early fever thermometers were a foot long and took 20 minutes. Then pocket sized ones took just five, and a tiny kink in the tube stopped the mercury falling back, so the reading stayed.",
+   "hl": [
+    "five",
+    "kink"
+   ]
+  },
+  {
+   "shot": "digital",
+   "text": "Today's digital thermometers have a tiny sensor whose electrical resistance changes with heat. A chip turns that into a number in seconds, with no mercury at all.",
+   "hl": [
+    "sensor",
+    "seconds"
+   ]
+  },
+  {
+   "shot": "digital",
+   "text": "Follow for more.",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}
