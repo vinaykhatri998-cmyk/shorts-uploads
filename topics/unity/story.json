@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the Statue of Unity",
+ "upload_title": "How Engineers Built the Statue of Unity 🗿 World's Tallest Statue vs the Wind #shorts #engineering",
+ "description": "Try standing a pencil on its end in front of a fan and it topples. So how does a statue as tall as a 60 storey building stand on two legs in storms? Here's how engineers built the Statue of Unity: two concrete cores rising through the legs like a spine, a steel frame like bones under the skin, two 250 tonne dampers in the chest that swing against the sway, and thousands of bronze panels joined like a jigsaw. Follow for more!\n\n#shorts #engineering #statueofunity #gujarat #india #narmada",
+ "tags": ["shorts", "engineering", "statue of unity", "gujarat", "india", "tallest statue", "tuned mass damper"],
+ "pronounce": {"60": "sixty", "250": "two hundred and fifty", "180": "a hundred and eighty"},
+ "phonemes": {"Narmada": "nˈʌɹmədə"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Try standing a pencil on its end in front of a fan. It topples. Now picture a statue as tall as a 60 storey building, standing on two legs. That's the Statue of Unity.", "hl": ["topples", "legs"]},
+  {"shot": "wind", "text": "Its biggest enemy is wind. Storms over the Narmada valley push on its huge body, and without help, it would sway and crack.", "hl": ["wind", "crack"]},
+  {"shot": "core", "text": "So it isn't solid metal inside. Two giant concrete cores rise through the legs like a spine, wrapped in a steel frame, like bones under skin.", "hl": ["spine", "frame"]},
+  {"shot": "damper", "text": "High in the chest hang two 250 tonne dampers. When wind pushes the statue one way, they swing the other way, like leaning into a push, and calm the sway.", "hl": ["dampers", "swing"]},
+  {"shot": "skin", "text": "And its bronze skin is thousands of panels, joined like a giant jigsaw. Together, it can stand up to winds of 180 kilometres an hour.", "hl": ["jigsaw", "180"]},
+  {"shot": "skin", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
