@@ -75,6 +75,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] zipper | How Zippers Evolved | 2026-12-24 https://youtube.com/shorts/zJNWxO2Pjtc (public, API)
 - [x] metro | How Engineers Built the Delhi Metro | 2026-12-24 https://youtube.com/shorts/rUB0ndISyU4 (public, API)
 - [x] heater | How Water Heaters Evolved | 2026-12-25 https://youtube.com/shorts/ETuSL036K24 (public, API)
-- [ ] pamban | How Engineers Built the New Pamban Bridge
+- [x] pamban | How Engineers Built the New Pamban Bridge | 2026-12-25 https://youtube.com/shorts/p8bN5-uO4Ao (public, API)
 - [ ] mixer | How Mixer Grinders Evolved
 - [ ] unity | How Engineers Built the Statue of Unity
