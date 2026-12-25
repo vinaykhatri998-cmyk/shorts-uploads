@@ -84,6 +84,11 @@ rajat 2026-12-23: "make something that is relatable to audience". Pick marvels v
 - [x] Pamban Bridge (sea salt rusting steel; the new lift span that rises for ships)
 - [x] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
 - [x] Three Gorges Dam (ship lift, flood control)
+- [ ] Howrah Bridge (a busy bridge with no nuts and bolts: rivets and a cantilever over the Hooghly, no piers in the river)
+- [ ] Kolkata Underwater Metro (a train tunnel under the Hooghly river: boring machines, sealed rings, keeping the river out)
+- [ ] Atal Setu (India's longest sea bridge in Mumbai: piles in soft seabed, steel deck spans, noise barriers for flamingos)
+- [ ] Bogibeel Bridge (rail and road over the wide Brahmaputra in Assam: floods, earthquakes, a steel-concrete deck)
+- [ ] Zojila Tunnel (all-weather road to Ladakh under avalanches and snow)
 
 ## How It Evolved (new detailed style, from 2026-12-19)
 rajat 2026-12-19: 4 Shorts a day, 2 How It Evolved + 2 engineering marvels, both in the new Blender 3D style. Each stage: what was wrong with the old version, the new design, and HOW it works (like Bridges: "its curve pushes the weight down into the ground"). Never reuse a topic from the "Already made" line above. Mark each one done here after publishing.
