@@ -101,7 +101,7 @@ rajat 2026-12-23: "make something that is relatable to audience". Everyday thing
 - [x] Pressure Cookers (pot boiling over, Papin's steam digester, the whistle weight, safety valve and gasket)
 - [x] Zippers (buttons and hooks that pop open, hook-and-eye fastener, interlocking teeth, the slider wedge)
 - [x] Water Heaters (heating buckets on a stove, copper boilers, electric immersion rods, geysers with thermostats, instant heaters)
-- [ ] Mixer Grinders (grinding stone and pestle, hand-cranked grinders, electric motors, sharp spinning blades and jars)
+- [x] Mixer Grinders (grinding stone and pestle, hand-cranked grinders, electric motors, sharp spinning blades and jars)
 - [ ] Thermometers (fever check; Galileo's air thermoscope, sealed liquid, mercury with a scale, digital sensors)
 - [ ] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
 - [ ] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
