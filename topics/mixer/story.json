@@ -1,0 +1,17 @@
+{
+ "title": "How Mixer Grinders Evolved",
+ "upload_title": "How Mixer Grinders Evolved 🌶️ From Stone to 18,000 RPM #shorts #history",
+ "description": "That loud whirr in your kitchen every morning is a mixer grinder. Here's how it evolved: from grinding stones and the mortar and pestle that took an hour of hard work, to hand-cranked grinders with ridged plates, to electric motors and India's first mixer grinder in 1963, and how sharp blades spinning 18,000 times a minute and a ridged jar turn spices smooth in seconds. Follow for more!\n\n#shorts #history #howitevolved #kitchen #mixergrinder #india",
+ "tags": ["shorts", "history", "how it evolved", "mixer grinder", "kitchen", "india", "inventions"],
+ "pronounce": {"18,000": "eighteen thousand", "1800s": "eighteen hundreds", "1963": "nineteen sixty-three"},
+ "phonemes": {"Sumeet": "sʊmˈiːt", "masalas": "məsˈɑːləz", "chutney": "tʃˈʌtni"},
+ "fps": 30,
+ "beats": [
+  {"shot": "kitchen", "text": "That loud whirr in your kitchen every morning? It's a mixer grinder, turning hard spices into smooth chutney in seconds. But for thousands of years, this took real muscle.", "hl": ["whirr", "seconds"]},
+  {"shot": "stone", "text": "People crushed spices on a flat stone, rolling a heavy stone over them, or pounded them with a mortar and pestle. It worked, but it took an hour and sore arms.", "hl": ["stone", "hour"]},
+  {"shot": "crank", "text": "So in the 1800s, hand-cranked grinders arrived. Turning a handle spun ridged metal plates that tear food apart between them. Faster, but you still had to keep cranking.", "hl": ["handle", "cranking"]},
+  {"shot": "motor", "text": "Then electric motors did the cranking. In 1963, the Sumeet became India's first mixer grinder, built for tough Indian masalas.", "hl": ["motors", "1963"]},
+  {"shot": "blades", "text": "Its motor spins sharp blades about 18,000 times a minute. They slice the food again and again, and ridges in the jar throw it back into the blades, so it all turns smooth.", "hl": ["blades", "ridges"]},
+  {"shot": "blades", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
