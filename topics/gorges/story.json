@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built the Three Gorges Dam",
+ "upload_title": "How Engineers Built the Three Gorges Dam 🌊 The Dam With a Lift for Ships #shorts #engineering",
+ "description": "Pour water into a sink faster than it drains and it overflows. Monsoon rains did that to China's Yangtze river for centuries. Here's how engineers built the Three Gorges Dam: a 2 km concrete wall whose giant lake holds back floods, 32 turbines that make more electricity than any other power station, five water steps for ships that take four hours, and a ship lift that carries a whole ship 113 metres up in about 8 minutes. Follow for more!\n\n#shorts #engineering #threegorgesdam #yangtze #china #dam",
+ "tags": ["shorts", "engineering", "three gorges dam", "yangtze", "china", "dam", "ship lift"],
+ "pronounce": {"32": "thirty-two", "180": "a hundred and eighty", "113": "a hundred and thirteen", "8": "eight"},
+ "phonemes": {"Yangtze": "jˈæŋtsi"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Pour water into a sink faster than it drains, and it overflows. Monsoon rains did that to China's Yangtze river, flooding towns again and again.", "hl": ["overflows", "flooding"]},
+  {"shot": "dam", "text": "So engineers built the Three Gorges Dam, a concrete wall over two kilometres long. In heavy rain, its giant lake holds back the flood and lets it out slowly.", "hl": ["wall", "slowly"]},
+  {"shot": "power", "text": "That falling water also spins 32 giant turbines, like water turning a pinwheel, making more electricity than any other power station on Earth.", "hl": ["turbines", "electricity"]},
+  {"shot": "locks", "text": "But a 180 metre wall blocks ships. Climbing five water steps, called locks, takes about four hours.", "hl": ["blocks", "hours"]},
+  {"shot": "lift", "text": "So it also has a ship lift. A giant tub of water carries the whole ship straight up 113 metres, like a lift, in about 8 minutes.", "hl": ["tub", "minutes"]},
+  {"shot": "lift", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
