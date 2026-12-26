@@ -1,0 +1,17 @@
+{
+ "title": "How Steam Engines Evolved",
+ "upload_title": "How Steam Engines Evolved 🚂 From a Spinning Toy to the Power in Your Phone #shorts #history",
+ "description": "A kettle lid rattles because steam pushes. Hero of Alexandria turned that into a spinning toy 2,000 years ago. Newcomen's 1712 engine pumped flooded coal mines with a vacuum, but wasted huge amounts of coal. James Watt's separate condenser kept the cylinder hot and burned a quarter of the coal. Today steam turbines still make most of the electricity that charges your phone. Follow for more!\n\n#shorts #history #howitevolved #steamengine #jameswatt #engineering",
+ "tags": ["shorts", "history", "how it evolved", "steam engine", "James Watt", "Newcomen", "turbine", "engineering"],
+ "pronounce": {"2,000": "two thousand", "1712": "seventeen twelve"},
+ "phonemes": {"Newcomen": "njˈuːkʌmən", "Newcomen's": "njˈuːkʌmənz", "Alexandria": "ælɪɡzˈændɹiə"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Ever seen a kettle lid rattle when water boils? That push is steam. People knew it for thousands of years, but couldn't use it.", "hl": ["rattle", "steam"]},
+  {"shot": "hero", "text": "Two thousand years ago, Hero of Alexandria made a ball that spun on jets of steam. But it was only a toy, too weak to lift anything.", "hl": ["spun", "toy"]},
+  {"shot": "newcomen", "text": "Then coal mines kept flooding. In 1712, Newcomen's engine filled a cylinder with steam, then sprayed in cold water. The steam shrank, and air pressed the piston down to pump the water out.", "hl": ["flooding", "cold"]},
+  {"shot": "watt", "text": "But cooling the cylinder every stroke wasted coal. So James Watt cooled the steam in a separate box. The cylinder stayed hot, and it burned a quarter of the coal.", "hl": ["wasted", "separate"]},
+  {"shot": "turbine", "text": "Today steam spins giant turbines, and most of the electricity charging your phone still comes from steam.", "hl": ["turbines", "phone"]},
+  {"shot": "turbine", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

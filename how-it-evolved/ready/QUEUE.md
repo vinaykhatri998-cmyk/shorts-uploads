@@ -82,3 +82,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] gorges | How Engineers Built the Three Gorges Dam | 2026-12-26 https://youtube.com/shorts/zcqJPZrPKDA (public, API)
 - [ ] concrete | How Concrete Evolved
 - [ ] howrah | How Engineers Built Howrah Bridge
+- [ ] steam | How Steam Engines Evolved
