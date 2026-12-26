@@ -111,3 +111,14 @@ rajat 2026-12-23: "make something that is relatable to audience". Everyday thing
 - [x] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
 - [ ] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
 - [ ] Anchors (stone weights, wooden hooks, iron stock anchors, stockless anchors, dynamic positioning)
+
+## Trending + space (from 2026-12-26, rajat: "choose topics that are trending", plus "some space, evolution, and engineering topics")
+Daily rotation in QUEUE.md: TRENDING -> SPACE -> TRENDING -> EVOLUTION/ENGINEERING (alternate How It Evolved and marvel each time) -> repeat.
+Trending topics: explain the tech/science behind what's trending, in our own 3D style. Never recreate copyrighted characters, logos, costumes, game art or scenes; use generic stand-ins. Re-search trends (WebSearch) before each trending Short and add new ones here.
+### Trending
+- [ ] GTA 6 (released 19 Nov 2026): how an open-world game fits a whole city in your console (streaming the map in chunks, level of detail, 70% preloaded before unlock)
+- [ ] Avengers: Doomsday (out 18 Dec 2026): how ScreenX wraps a film around three walls, or how blockbuster VFX are made (green screen, motion capture)
+### Space
+- [ ] Artemis III rocket rollout (NET 28 Dec 2026): how NASA moves a 98 m rocket to the pad (crawler-transporter) and why it does a tanking test
+- [ ] How astronauts survive re-entry (heat shields)
+- [ ] Why the Moon has no air but has ice
