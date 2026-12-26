@@ -80,6 +80,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] unity | How Engineers Built the Statue of Unity | 2026-12-25 https://youtube.com/shorts/juq1eIKr498 (public, API)
 - [x] thermo | How Thermometers Evolved | 2026-12-26 https://youtube.com/shorts/r73LTFmIZq4 (public, API)
 - [x] gorges | How Engineers Built the Three Gorges Dam | 2026-12-26 https://youtube.com/shorts/zcqJPZrPKDA (public, API)
-- [ ] concrete | How Concrete Evolved
+- [x] concrete | How Concrete Evolved | 2026-12-26 https://youtube.com/shorts/I352ZSvOs7g (public, API)
 - [ ] howrah | How Engineers Built Howrah Bridge
 - [ ] steam | How Steam Engines Evolved
