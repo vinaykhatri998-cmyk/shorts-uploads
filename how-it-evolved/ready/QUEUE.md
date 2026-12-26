@@ -81,6 +81,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] thermo | How Thermometers Evolved | 2026-12-26 https://youtube.com/shorts/r73LTFmIZq4 (public, API)
 - [x] gorges | How Engineers Built the Three Gorges Dam | 2026-12-26 https://youtube.com/shorts/zcqJPZrPKDA (public, API)
 - [x] concrete | How Concrete Evolved | 2026-12-26 https://youtube.com/shorts/I352ZSvOs7g (public, API)
-- [ ] howrah | How Engineers Built Howrah Bridge
+- [x] howrah | How Engineers Built Howrah Bridge | 2026-12-26 https://youtube.com/shorts/LCZ7YP_CnWA (public, API)
 - [ ] steam | How Steam Engines Evolved
 - [ ] gta6 | How GTA 6 Fits a Whole State in Your Console
