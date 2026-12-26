@@ -1,0 +1,17 @@
+{
+ "title": "How GTA 6 Fits a Whole State in Your Console",
+ "upload_title": "How GTA 6 Fits a Whole State in Your Console 🎮 World Streaming Explained #shorts #gta6",
+ "description": "GTA 6 is about 210 GB, but a PS5 has only 16 GB of memory. So how does all of Leonida fit? Open-world games cut the map into tiles and only load the ones around you, swap far-away buildings for cheap blocks, and use a fast SSD to fetch the next tiles before you arrive. Drive too fast and you see blurry textures pop in. Follow for more!\n\n#shorts #gta6 #gaming #ps5 #openworld #howitworks",
+ "tags": ["shorts", "GTA 6", "GTA VI", "gaming", "PS5", "open world", "world streaming", "how it works"],
+ "pronounce": {"210": "two hundred and ten", "16": "sixteen", "5.5": "five point five", "GTA": "G T A", "PS5": "P S five", "SSD": "S S D"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "GTA 6 is about 210 gigabytes. But your PS5 has only 16 gigabytes of memory. So how does a whole state fit inside?", "hl": ["210", "16"]},
+  {"shot": "cup", "text": "Load it all at once, and it simply won't fit. Like pouring a bucket of water into a tiny cup.", "hl": ["fit", "cup"]},
+  {"shot": "tiles", "text": "So open worlds like this are cut into tiles. Only the tiles around you are loaded, like a torch that lights just the road ahead.", "hl": ["tiles", "torch"]},
+  {"shot": "lod", "text": "Far away buildings are swapped for cheap blocks, and gain detail as you drive closer.", "hl": ["blocks", "detail"]},
+  {"shot": "ssd", "text": "A fast SSD reads up to 5.5 gigabytes a second, fetching the next tiles before you get there. Drive too fast, and you see blurry textures pop in.", "hl": ["SSD", "blurry"]},
+  {"shot": "ssd", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

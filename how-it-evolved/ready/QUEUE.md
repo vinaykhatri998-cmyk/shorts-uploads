@@ -83,3 +83,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] concrete | How Concrete Evolved | 2026-12-26 https://youtube.com/shorts/I352ZSvOs7g (public, API)
 - [ ] howrah | How Engineers Built Howrah Bridge
 - [ ] steam | How Steam Engines Evolved
+- [ ] gta6 | How GTA 6 Fits a Whole State in Your Console
