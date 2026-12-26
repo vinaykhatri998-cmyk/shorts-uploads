@@ -109,7 +109,7 @@ rajat 2026-12-23: "make something that is relatable to audience". Everyday thing
 - [x] Mixer Grinders (grinding stone and pestle, hand-cranked grinders, electric motors, sharp spinning blades and jars)
 - [x] Thermometers (fever check; Galileo's air thermoscope, sealed liquid, mercury with a scale, digital sensors)
 - [x] Concrete (mud brick, Roman concrete with volcanic ash, Portland cement, steel-reinforced concrete, prestressed)
-- [ ] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
+- [x] Steam Engines (Hero's toy, Newcomen pump, Watt's separate condenser, high-pressure engines, steam turbines)
 - [ ] Anchors (stone weights, wooden hooks, iron stock anchors, stockless anchors, dynamic positioning)
 
 ## Trending + space (from 2026-12-26, rajat: "choose topics that are trending", plus "some space, evolution, and engineering topics")
