@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built Howrah Bridge",
+ "upload_title": "How Engineers Built Howrah Bridge 🌉 No Nuts, No Bolts, No Piers in the River #shorts #engineering",
+ "description": "Over 100,000 vehicles cross Howrah Bridge in Kolkata every day. Before it, a floating pontoon bridge had to open for every ship. Engineers needed a bridge with no piers in the busy Hooghly river, so they built a giant cantilever: two steel arms reaching out from each bank, held by caissons sunk 31 metres through soft mud. Tata Steel made 23,000 tonnes of its steel, joined with rivets, not a single nut or bolt. Follow for more!\n\n#shorts #engineering #howrahbridge #kolkata #india #bridge",
+ "tags": ["shorts", "engineering", "Howrah Bridge", "Kolkata", "India", "bridge", "cantilever", "engineering marvels"],
+ "pronounce": {"100,000": "one lakh", "457": "four hundred fifty-seven", "31": "thirty-one", "23,000": "twenty-three thousand"},
+ "phonemes": {"Howrah": "hˈaʊɹə", "Hooghly": "hˈuːɡli", "Kolkata": "kolkˈɑːtə", "Tata": "tˈɑːtɑː", "caissons": "kˈeɪsɒnz"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Stuck in Kolkata traffic? One lakh vehicles cross Howrah Bridge every day. Before it, the Hooghly river had only a floating pontoon bridge.", "hl": ["Howrah", "floating"]},
+  {"shot": "pontoon", "text": "It had to swing open for every ship, stopping traffic for hours, and storms tore it loose.", "hl": ["ship", "storms"]},
+  {"shot": "cantilever", "text": "Ships needed a clear river. So engineers chose a cantilever, with no piers in the water. Like two people leaning out from each bank, holding hands in the middle. Together they span 457 metres.", "hl": ["cantilever", "hands"]},
+  {"shot": "caisson", "text": "But the riverbank was soft mud. So giant hollow boxes called caissons were sunk 31 metres down, until they sat on hard clay.", "hl": ["mud", "clay"]},
+  {"shot": "rivets", "text": "In World War Two steel was scarce, so Tata Steel made 23,000 tonnes, joined with hot rivets. Not a single nut or bolt.", "hl": ["Tata", "rivets"]},
+  {"shot": "rivets", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
