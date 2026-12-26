@@ -84,7 +84,7 @@ rajat 2026-12-23: "make something that is relatable to audience". Pick marvels v
 - [x] Pamban Bridge (sea salt rusting steel; the new lift span that rises for ships)
 - [x] Statue of Unity (standing in strong wind; a tall statue that doesn't sway)
 - [x] Three Gorges Dam (ship lift, flood control)
-- [ ] Howrah Bridge (a busy bridge with no nuts and bolts: rivets and a cantilever over the Hooghly, no piers in the river)
+- [x] Howrah Bridge (a busy bridge with no nuts and bolts: rivets and a cantilever over the Hooghly, no piers in the river)
 - [ ] Kolkata Underwater Metro (a train tunnel under the Hooghly river: boring machines, sealed rings, keeping the river out)
 - [ ] Atal Setu (India's longest sea bridge in Mumbai: piles in soft seabed, steel deck spans, noise barriers for flamingos)
 - [ ] Bogibeel Bridge (rail and road over the wide Brahmaputra in Assam: floods, earthquakes, a steel-concrete deck)
