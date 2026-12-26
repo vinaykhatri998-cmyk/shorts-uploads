@@ -119,6 +119,6 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] GTA 6 (released 19 Nov 2026): how an open-world game fits a whole city in your console (streaming the map in chunks, level of detail, 70% preloaded before unlock)
 - [ ] Avengers: Doomsday (out 18 Dec 2026): how ScreenX wraps a film around three walls, or how blockbuster VFX are made (green screen, motion capture)
 ### Space
-- [ ] Artemis III rocket rollout (NET 28 Dec 2026): how NASA moves a 98 m rocket to the pad (crawler-transporter) and why it does a tanking test
+- [x] Artemis III rocket rollout (NET 28 Dec 2026): how NASA moves a 98 m rocket to the pad (crawler-transporter) and why it does a tanking test
 - [ ] How astronauts survive re-entry (heat shields)
 - [ ] Why the Moon has no air but has ice
