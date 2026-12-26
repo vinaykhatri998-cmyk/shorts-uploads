@@ -84,3 +84,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] howrah | How Engineers Built Howrah Bridge | 2026-12-26 https://youtube.com/shorts/LCZ7YP_CnWA (public, API)
 - [ ] steam | How Steam Engines Evolved
 - [ ] gta6 | How GTA 6 Fits a Whole State in Your Console
+- [ ] artemis | How NASA Moves Its Moon Rocket

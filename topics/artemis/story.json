@@ -1,0 +1,17 @@
+{
+ "title": "How NASA Moves Its Moon Rocket",
+ "upload_title": "How NASA Moves Its Giant Moon Rocket 🚀 The Crawler-Transporter #shorts #nasa #artemis",
+ "description": "NASA plans to roll its Artemis III moon rocket to the launch pad on 28 December. You can't lay a rocket down or let it tilt, so it rides standing up on the crawler-transporter: a machine heavier than 2,000 cars, on eight tank tracks, at about 1.6 km per hour. Hydraulic jacks keep it level up the ramp, the road is paved with river rock, and at the pad it is filled with fuel at minus 253 degrees to check for leaks. Follow for more!\n\n#shorts #nasa #artemis #space #rocket #sls",
+ "tags": ["shorts", "NASA", "Artemis III", "space", "rocket", "SLS", "crawler-transporter", "how it works"],
+ "pronounce": {"28": "twenty-eighth", "2,000": "two thousand", "1.6": "one point six", "6.4": "six point four", "253": "two hundred fifty-three", "SLS": "S L S"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Moving a fridge is hard. Now imagine moving NASA's moon rocket, standing up, taller than a 20 storey building. On December 28, NASA plans to do it for Artemis three.", "hl": ["fridge", "Artemis"]},
+  {"shot": "topple", "text": "It can't be laid down, and if it tilts even a little, the tall rocket could topple over.", "hl": ["tilts", "topple"]},
+  {"shot": "crawler", "text": "So it rides on the crawler transporter, a machine heavier than 2,000 cars. It rolls on eight giant tank tracks, at about 1.6 kilometres an hour, slower than walking.", "hl": ["crawler", "slower"]},
+  {"shot": "level", "text": "Up the ramp to the pad, hydraulic jacks keep the rocket level, like a waiter balancing a tray. The 6.4 kilometre road is paved with river rock to spread the weight.", "hl": ["level", "rock"]},
+  {"shot": "tank", "text": "At the pad, it is filled with fuel at minus 253 degrees, to check for leaks before astronauts climb aboard.", "hl": ["minus", "leaks"]},
+  {"shot": "tank", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
