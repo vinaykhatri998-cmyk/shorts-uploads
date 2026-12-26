@@ -78,6 +78,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] pamban | How Engineers Built the New Pamban Bridge | 2026-12-25 https://youtube.com/shorts/p8bN5-uO4Ao (public, API)
 - [x] mixer | How Mixer Grinders Evolved | 2026-12-25 https://youtube.com/shorts/nDwPqebggzQ (public, API)
 - [x] unity | How Engineers Built the Statue of Unity | 2026-12-25 https://youtube.com/shorts/juq1eIKr498 (public, API)
-- [ ] thermo | How Thermometers Evolved
+- [x] thermo | How Thermometers Evolved | 2026-12-26 https://youtube.com/shorts/r73LTFmIZq4 (public, API)
 - [ ] gorges | How Engineers Built the Three Gorges Dam
 - [ ] concrete | How Concrete Evolved
