@@ -83,6 +83,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] concrete | How Concrete Evolved | 2026-12-26 https://youtube.com/shorts/I352ZSvOs7g (public, API)
 - [x] howrah | How Engineers Built Howrah Bridge | 2026-12-26 https://youtube.com/shorts/LCZ7YP_CnWA (public, API)
 - [x] steam | How Steam Engines Evolved | 2026-12-27 https://youtube.com/shorts/zEjT1coCnYA (public, API)
-- [ ] gta6 | How GTA 6 Fits a Whole State in Your Console
+- [x] gta6 | How GTA 6 Fits a Whole State in Your Console | 2026-12-27 https://youtube.com/shorts/hW2gDKF5UGs (public, API)
 - [ ] artemis | How NASA Moves Its Moon Rocket
 - [ ] screenx | How ScreenX Wraps Avengers: Doomsday Around You
