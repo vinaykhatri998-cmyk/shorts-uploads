@@ -1,0 +1,17 @@
+{
+ "title": "How Heat Shields Keep Astronauts Alive",
+ "upload_title": "How a Heat Shield Survives Re-entry 🔥🚀 Coming Home From the Moon #shorts #space",
+ "description": "Pump a bicycle tyre and the pump gets warm, because squeezing air heats it. A capsule coming home from the Moon squeezes air at about 40,000 km/h, so the air in front glows thousands of degrees hot. Capsules fly wide end first so a shock wave stands off in front of them, and their heat shield is built to char and wear away slowly, carrying the heat off with it. Follow for more!\n\n#shorts #space #nasa #artemis #heatshield #reentry #science",
+ "tags": ["shorts", "space", "heat shield", "re-entry", "NASA", "Artemis", "science"],
+ "pronounce": {"40,000": "forty thousand"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "pump", "text": "Pump up a bicycle tyre, and the pump gets warm. Squeezing air heats it up.", "hl": ["warm", "Squeezing"]},
+  {"shot": "fall", "text": "Now picture a capsule coming home from the Moon at forty thousand kilometres an hour. The air in front can't get out of the way. It's crushed into a glowing layer, thousands of degrees hot.", "hl": ["forty", "glowing"]},
+  {"shot": "fall", "text": "Bare metal would melt.", "hl": ["melt"]},
+  {"shot": "blunt", "text": "So capsules come back wide end first. The blunt bottom pushes a shock wave out in front, which keeps most of that hot air off the ship.", "hl": ["blunt", "shock"]},
+  {"shot": "char", "text": "And the heat shield is made to burn, slowly. Its outer layer chars and wears away, and the gas it gives off pushes the heat back out, a bit like sweat cooling your skin.", "hl": ["chars", "sweat"]},
+  {"shot": "cabin", "text": "Thousands of degrees outside, and room temperature inside. Follow for more.", "hl": ["room", "Follow"]}
+ ]
+}

@@ -86,3 +86,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] gta6 | How GTA 6 Fits a Whole State in Your Console | 2026-12-27 https://youtube.com/shorts/hW2gDKF5UGs (public, API)
 - [ ] artemis | How NASA Moves Its Moon Rocket
 - [ ] screenx | How ScreenX Wraps Avengers: Doomsday Around You
+- [ ] heatshield | How Heat Shields Keep Astronauts Alive
