@@ -1,0 +1,17 @@
+{
+ "title": "How Engineers Built India's First Metro Under a River",
+ "upload_title": "How Kolkata Built a Metro UNDER the Hooghly River 🚇🌊 #shorts #kolkata",
+ "description": "Stuck in Howrah Bridge traffic? Since 2024, Kolkata's Green Line metro dives under the Hooghly and crosses in about 45 seconds. The top layer of the riverbed is leaky, so engineers went more than 13 metres below the riverbed into clay that holds water back. Two tunnel boring machines, Prerna and Rachna, pushed back on the soil as they dug, and every ring of six concrete segments was sealed with gaskets that swell when wet. Follow for more!\n\n#shorts #kolkata #metro #underwatermetro #hooghly #engineering #india",
+ "tags": ["shorts", "Kolkata Metro", "underwater metro", "Hooghly", "engineering", "India", "tunnel"],
+ "pronounce": {},
+ "phonemes": {"Hooghly": "hˈuːɡli", "Prerna": "pɹˈeɪɹnə", "Rachna": "ɹˈʌʧnə", "Howrah": "hˈaʊɹə", "Kolkata": "kolkˈɑːtə"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Stuck in traffic on Howrah Bridge? In Kolkata, a metro train now dives under the Hooghly river, and crosses it in about forty-five seconds.", "hl": ["under", "forty-five"]},
+  {"shot": "leak", "text": "But digging under a river is risky. The top layer of the riverbed is sandy and leaky. Tunnel through that, and the river pours in.", "hl": ["leaky", "pours"]},
+  {"shot": "clay", "text": "So engineers went deeper, more than thirteen metres below the riverbed, into thick clay that holds water back, like a clay pot.", "hl": ["deeper", "clay"]},
+  {"shot": "tbm", "text": "Two boring machines, Prerna and Rachna, chewed through, pushing back on the soil the whole way so it couldn't cave in.", "hl": ["Prerna", "pushing"]},
+  {"shot": "rings", "text": "Behind them, rings of six concrete pieces locked together. Rubber seals in every joint swell up when they get wet, like a sponge, closing every gap.", "hl": ["six", "swell"]},
+  {"shot": "rings", "text": "India's first metro under a river. Follow for more.", "hl": ["first", "Follow"]}
+ ]
+}
