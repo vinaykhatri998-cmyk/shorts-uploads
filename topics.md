@@ -117,7 +117,7 @@ Daily rotation in QUEUE.md: TRENDING -> SPACE -> TRENDING -> EVOLUTION/ENGINEERI
 Trending topics: explain the tech/science behind what's trending, in our own 3D style. Never recreate copyrighted characters, logos, costumes, game art or scenes; use generic stand-ins. Re-search trends (WebSearch) before each trending Short and add new ones here.
 ### Trending
 - [x] GTA 6 (released 19 Nov 2026): how an open-world game fits a whole city in your console (streaming the map in chunks, level of detail, 70% preloaded before unlock)
-- [ ] Avengers: Doomsday (out 18 Dec 2026): how ScreenX wraps a film around three walls, or how blockbuster VFX are made (green screen, motion capture)
+- [x] Avengers: Doomsday (out 18 Dec 2026): how ScreenX wraps a film around three walls, or how blockbuster VFX are made (green screen, motion capture)
 ### Space
 - [x] Artemis III rocket rollout (NET 28 Dec 2026): how NASA moves a 98 m rocket to the pad (crawler-transporter) and why it does a tanking test
 - [ ] How astronauts survive re-entry (heat shields)
