@@ -1,0 +1,17 @@
+{
+ "title": "How ScreenX Wraps Avengers: Doomsday Around You",
+ "upload_title": "How ScreenX Wraps Avengers: Doomsday Around You 🎬 270° Cinema Explained #shorts #avengers",
+ "description": "Avengers: Doomsday is the first Avengers film to play in ScreenX, where the movie spills onto the side walls. A normal screen is a window that cuts off everything outside its edges. ScreenX adds projectors on both side walls so the picture wraps 270 degrees around you, stretches each image to fit the angled walls, and needs extra picture that is either shot with three cameras or added by visual effects artists. Follow for more!\n\n#shorts #avengers #avengersdoomsday #screenx #cinema #howitworks",
+ "tags": ["shorts", "Avengers Doomsday", "ScreenX", "cinema", "movies", "how it works", "Marvel"],
+ "pronounce": {"270": "two hundred and seventy"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Avengers: Doomsday is the first Avengers film to play in ScreenX, where the movie spills onto the cinema's side walls. So how does that work?", "hl": ["ScreenX", "walls"]},
+  {"shot": "crop", "text": "A normal screen is like a window. Anything outside its edges is cut off, so you only see part of the scene.", "hl": ["window", "cut"]},
+  {"shot": "walls", "text": "ScreenX adds projectors for both side walls, so the picture wraps 270 degrees around you.", "hl": ["projectors", "270"]},
+  {"shot": "warp", "text": "The side walls are angled, so each image is stretched to fit, and looks straight from your seat.", "hl": ["angled", "straight"]},
+  {"shot": "source", "text": "And that extra picture has to be made. Some films are shot with three cameras side by side. Others are widened by visual effects artists after filming.", "hl": ["three", "effects"]},
+  {"shot": "source", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
