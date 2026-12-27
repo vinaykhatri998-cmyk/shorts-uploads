@@ -87,3 +87,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] artemis | How NASA Moves Its Moon Rocket | 2026-12-27 https://youtube.com/shorts/VdA1Of41azw (public, API)
 - [ ] screenx | How ScreenX Wraps Avengers: Doomsday Around You
 - [ ] heatshield | How Heat Shields Keep Astronauts Alive
+- [ ] dunes | How Sand Dunes Walk Across the Desert

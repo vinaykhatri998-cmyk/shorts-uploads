@@ -1,0 +1,17 @@
+{
+ "title": "How Sand Dunes Walk Across the Desert",
+ "upload_title": "Real Sand Dunes Can WALK 🏜️ The Science Behind Dune #shorts #dune",
+ "description": "Dune: Part Three is in cinemas, but real desert dunes hide a strange secret: they move. Wind makes sand grains hop along the ground, up the gentle back slope of a dune. When the front gets too steep, about 30 to 35 degrees, the sand slides down. Sand is taken from the back and dropped on the front again and again, so the whole dune creeps downwind, up to 100 metres a year, sometimes burying roads. Follow for more!\n\n#shorts #dune #dunepartthree #desert #science #sanddunes #geography",
+ "tags": ["shorts", "Dune Part Three", "sand dunes", "desert", "science", "geography", "how it works"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "beach", "text": "Dune: Part Three is in cinemas now. But real sand dunes have a secret. They move. Ever felt sand sting your legs on a windy beach? That's how it starts.", "hl": ["move", "sting"]},
+  {"shot": "hop", "text": "Wind can't keep sand up in the air for long. So the grains hop, bouncing along the ground and knocking other grains forward.", "hl": ["hop", "knocking"]},
+  {"shot": "climb", "text": "On a dune, grains hop up the gentle back slope and pile up at the top.", "hl": ["gentle", "top"]},
+  {"shot": "slip", "text": "But a pile can only get so steep. Past about thirty to thirty-five degrees, it collapses and slides down the front, like sugar poured into a heap.", "hl": ["collapses", "sugar"]},
+  {"shot": "walk", "text": "Sand leaves the back and lands on the front, again and again. So the whole dune creeps downwind, up to a hundred metres a year, and can even bury a road.", "hl": ["creeps", "bury"]},
+  {"shot": "walk", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
