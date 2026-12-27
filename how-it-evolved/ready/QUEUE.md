@@ -85,6 +85,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] steam | How Steam Engines Evolved | 2026-12-27 https://youtube.com/shorts/zEjT1coCnYA (public, API)
 - [x] gta6 | How GTA 6 Fits a Whole State in Your Console | 2026-12-27 https://youtube.com/shorts/hW2gDKF5UGs (public, API)
 - [x] artemis | How NASA Moves Its Moon Rocket | 2026-12-27 https://youtube.com/shorts/VdA1Of41azw (public, API)
-- [ ] screenx | How ScreenX Wraps Avengers: Doomsday Around You
+- [x] screenx | How ScreenX Wraps Avengers: Doomsday Around You | 2026-12-27 https://youtube.com/shorts/SXzIuyCIQHI (public, API)
 - [ ] heatshield | How Heat Shields Keep Astronauts Alive
 - [ ] dunes | How Sand Dunes Walk Across the Desert
