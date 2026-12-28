@@ -123,4 +123,4 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 ### Space
 - [x] Artemis III rocket rollout (NET 28 Dec 2026): how NASA moves a 98 m rocket to the pad (crawler-transporter) and why it does a tanking test
 - [x] How astronauts survive re-entry (heat shields)
-- [ ] Why the Moon has no air but has ice
+- [x] Why the Moon has no air but has ice
