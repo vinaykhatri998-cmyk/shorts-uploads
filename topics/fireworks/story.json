@@ -1,0 +1,17 @@
+{
+ "title": "How Fireworks Get Their Colours",
+ "upload_title": "How Do Fireworks Get Their Colours? 🎆 New Year Science #shorts #newyear",
+ "description": "On New Year's Eve the sky turns red, green and gold, but how does a firework choose its colour? Like salt spilling into a gas flame and turning it yellow, each metal glows its own colour when heated: strontium red, barium green, sodium yellow, copper blue. The metals are packed into pellets called stars inside a shell. A lift charge fires the shell from a tube, a fuse burns as it climbs, and a burst charge throws the stars out in a sphere. Blue is the hardest: too hot, and the copper compound breaks apart and washes out. Follow for more!\n\n#shorts #newyear #fireworks #science #chemistry #newyear2027",
+ "tags": ["shorts", "fireworks", "New Year", "science", "chemistry", "how it works"],
+ "pronounce": {},
+ "phonemes": {"strontium": "stɹˈɒntiəm", "barium": "bˈɛəɹiəm"},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "In a few days, the sky lights up for New Year. But how does a firework know to burst red, or green, or gold?", "hl": ["New Year", "red"]},
+  {"shot": "flame", "text": "Ever spilled salt into a gas flame? The blue flame flashes yellow. Heat makes each metal glow its own colour.", "hl": ["yellow", "own"]},
+  {"shot": "stars", "text": "Strontium glows red, barium green, sodium yellow, and copper blue. They're packed into little pellets called stars.", "hl": ["red", "stars"]},
+  {"shot": "shell", "text": "A shell is a paper ball full of stars. A charge underneath fires it out of a tube, while a fuse burns as it climbs.", "hl": ["charge", "fuse"]},
+  {"shot": "burst", "text": "At the top, the fuse reaches a burst charge. It throws the stars out in a perfect ball, and each one burns its colour.", "hl": ["burst", "ball"]},
+  {"shot": "blue", "text": "Blue is the hardest. Burn it too hot, and the copper breaks apart, and the blue fades to white. Follow for more.", "hl": ["hardest", "white"]}
+ ]
+}

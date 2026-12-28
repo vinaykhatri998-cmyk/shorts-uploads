@@ -89,3 +89,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] heatshield | How Heat Shields Keep Astronauts Alive | 2026-12-28 https://youtube.com/shorts/sODWAexK-7o (public, API)
 - [ ] dunes | How Sand Dunes Walk Across the Desert
 - [ ] rivermetro | How Engineers Built India's First Metro Under a River
+- [ ] fireworks | How Fireworks Get Their Colours
