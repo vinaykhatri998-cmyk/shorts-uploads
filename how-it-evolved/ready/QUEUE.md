@@ -87,6 +87,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] artemis | How NASA Moves Its Moon Rocket | 2026-12-27 https://youtube.com/shorts/VdA1Of41azw (public, API)
 - [x] screenx | How ScreenX Wraps Avengers: Doomsday Around You | 2026-12-27 https://youtube.com/shorts/SXzIuyCIQHI (public, API)
 - [x] heatshield | How Heat Shields Keep Astronauts Alive | 2026-12-28 https://youtube.com/shorts/sODWAexK-7o (public, API)
-- [ ] dunes | How Sand Dunes Walk Across the Desert
+- [x] dunes | How Sand Dunes Walk Across the Desert | 2026-12-28 https://youtube.com/shorts/A8bQ1jaDQ6g (public, API)
 - [ ] rivermetro | How Engineers Built India's First Metro Under a River
 - [ ] fireworks | How Fireworks Get Their Colours
