@@ -89,6 +89,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] heatshield | How Heat Shields Keep Astronauts Alive | 2026-12-28 https://youtube.com/shorts/sODWAexK-7o (public, API)
 - [x] dunes | How Sand Dunes Walk Across the Desert | 2026-12-28 https://youtube.com/shorts/A8bQ1jaDQ6g (public, API)
 - [x] rivermetro | How Engineers Built India's First Metro Under a River | 2026-12-28 https://youtube.com/shorts/sg6hBq2ivXE (public, API)
-- [ ] fireworks | How Fireworks Get Their Colours
+- [x] fireworks | How Fireworks Get Their Colours | 2026-12-28 https://youtube.com/shorts/jpfK2uVESBY (public, API)
 - [ ] earlypress | How a Controller Could Feel Your Press Early
 - [ ] moonice | How the Moon Has No Air but Still Has Ice
