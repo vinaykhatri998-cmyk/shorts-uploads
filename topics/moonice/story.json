@@ -1,0 +1,17 @@
+{
+ "title": "How the Moon Has No Air but Still Has Ice",
+ "upload_title": "The Moon Has No Air… So How Does It Have ICE? 🌑🧊 #shorts #space",
+ "description": "Leave water in the sun and it dries up, so how does the airless Moon keep ice? The Moon's gravity is about six times weaker than Earth's, so its air drifted away, and sunlit ice turns straight to vapour. But the Moon is barely tilted, so deep craters near its poles never see sunlight and never get warmer than about minus 170 degrees. Water from comets, or made by the solar wind, wanders until it falls into these cold traps and freezes. Chandrayaan-1 helped find it, and it could give astronauts water, air and rocket fuel. Follow for more!\n\n#shorts #space #moon #chandrayaan #artemis #science #isro",
+ "tags": ["shorts", "space", "Moon", "water ice", "Chandrayaan", "Artemis", "science"],
+ "pronounce": {},
+ "phonemes": {"Chandrayaan": "ʧˌʌndɹəjˈɑːn"},
+ "fps": 30,
+ "beats": [
+  {"shot": "glass", "text": "Leave a glass of water in the sun, and it slowly dries up. So how can the Moon, with no air at all, still hold ice?", "hl": ["dries", "ice"]},
+  {"shot": "air", "text": "Air molecules zip around fast. Earth's strong gravity holds them in. The Moon's gravity is six times weaker, so its air drifted off into space.", "hl": ["gravity", "weaker"]},
+  {"shot": "sun", "text": "And with no air, ice in sunlight doesn't melt. It turns straight into vapour and escapes too.", "hl": ["vapour", "escapes"]},
+  {"shot": "crater", "text": "But the Moon is barely tilted. Near its poles, some deep craters never see sunlight, ever. They never get warmer than about minus one hundred and seventy degrees.", "hl": ["never", "minus"]},
+  {"shot": "trap", "text": "Water from comets, or made by the solar wind, wanders around until it drops into these craters and freezes for good, like a freezer with the door shut.", "hl": ["comets", "freezer"]},
+  {"shot": "proof", "text": "India's Chandrayaan-1 helped find it. Now that ice could give astronauts water, air, and rocket fuel. Follow for more.", "hl": ["Chandrayaan-1", "fuel"]}
+ ]
+}
