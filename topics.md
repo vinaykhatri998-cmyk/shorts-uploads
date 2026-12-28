@@ -120,7 +120,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] Avengers: Doomsday (out 18 Dec 2026): how ScreenX wraps a film around three walls, or how blockbuster VFX are made (green screen, motion capture)
 - [x] Dune: Part Three (out 18 Dec 2026): how real sand dunes walk across the desert (saltation, slip face, up to 100 m a year)
 - [x] New Year fireworks: how fireworks get their colours (metal salts, stars, lift and burst charges, why blue is hard)
-- [ ] Sony controller patent (published 17 Dec 2026): how a magnet + tiny AI could register a button press a few ms before it bottoms out (earlypress)
+- [x] Sony controller patent (published 17 Dec 2026): how a magnet + tiny AI could register a button press a few ms before it bottoms out (earlypress)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
