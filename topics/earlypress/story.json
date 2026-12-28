@@ -1,0 +1,67 @@
+{
+ "title": "How a Controller Could Feel Your Press Early",
+ "upload_title": "PS6 Controller Reads Your Press EARLY? 🎮 + 2 Lag Fixes You Can Do Today #shorts #gaming",
+ "description": "You pressed jump in time, so why did you fall? A normal button only counts when two contacts touch at the very bottom, and at 60 frames a second each frame lasts about 17 milliseconds, so a few milliseconds late can cost you a frame. A Sony patent application published in December 2026 puts a tiny magnet inside each button and a sensor underneath, so the controller knows exactly how far the button has moved. A small neural network watches that motion: a real press speeds up smoothly, a resting thumb just hovers. It can send the press a few milliseconds early, while the old switch still clicks to confirm and helps train the AI. It's only a patent for now, but you can cut lag today: switch your TV to Game Mode (it skips picture processing) and play with a wired controller. Follow for more!\n\n#shorts #gaming #playstation #ps6 #tech #controller #science",
+ "tags": [
+  "shorts",
+  "gaming",
+  "PlayStation",
+  "PS6",
+  "controller",
+  "input lag",
+  "tech"
+ ],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "You press jump. Your hero still falls into the pit. But you were sure you pressed in time!",
+   "hl": [
+    "jump",
+    "falls"
+   ]
+  },
+  {
+   "shot": "switch",
+   "text": "That's because a normal button only counts at the very bottom, when two metal contacts finally touch.",
+   "hl": [
+    "bottom",
+    "touch"
+   ]
+  },
+  {
+   "shot": "frames",
+   "text": "At sixty frames a second, each frame lasts just seventeen milliseconds. Arrive a few milliseconds late, and your jump misses its frame.",
+   "hl": [
+    "seventeen",
+    "late"
+   ]
+  },
+  {
+   "shot": "magnet",
+   "text": "So a new Sony patent hides a tiny magnet inside each button. A sensor underneath feels it move, so it knows exactly how far the button has gone.",
+   "hl": [
+    "magnet",
+    "sensor"
+   ]
+  },
+  {
+   "shot": "predict",
+   "text": "A tiny AI watches that motion. A real press speeds up smoothly. A resting thumb just hovers. Like a goalkeeper reading the run-up, it moves early.",
+   "hl": [
+    "speeds",
+    "goalkeeper"
+   ]
+  },
+  {
+   "shot": "early",
+   "text": "So your jump is sent a few milliseconds early. It's only a patent for now, but you can cut lag today: switch your TV to Game Mode, and play wired. Follow for more!",
+   "hl": [
+    "early",
+    "Game Mode"
+   ]
+  }
+ ]
+}
