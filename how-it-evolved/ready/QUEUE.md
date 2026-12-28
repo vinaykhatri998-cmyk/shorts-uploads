@@ -88,6 +88,6 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] screenx | How ScreenX Wraps Avengers: Doomsday Around You | 2026-12-27 https://youtube.com/shorts/SXzIuyCIQHI (public, API)
 - [x] heatshield | How Heat Shields Keep Astronauts Alive | 2026-12-28 https://youtube.com/shorts/sODWAexK-7o (public, API)
 - [x] dunes | How Sand Dunes Walk Across the Desert | 2026-12-28 https://youtube.com/shorts/A8bQ1jaDQ6g (public, API)
-- [ ] rivermetro | How Engineers Built India's First Metro Under a River
+- [x] rivermetro | How Engineers Built India's First Metro Under a River | 2026-12-28 https://youtube.com/shorts/sg6hBq2ivXE (public, API)
 - [ ] fireworks | How Fireworks Get Their Colours
 - [ ] moonice | How the Moon Has No Air but Still Has Ice
