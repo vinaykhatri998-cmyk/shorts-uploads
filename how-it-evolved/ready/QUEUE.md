@@ -92,3 +92,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] fireworks | How Fireworks Get Their Colours | 2026-12-28 https://youtube.com/shorts/jpfK2uVESBY (public, API)
 - [ ] earlypress | How a Controller Could Feel Your Press Early
 - [ ] moonice | How the Moon Has No Air but Still Has Ice
+- [ ] consoleheat | Why GTA 6 Makes Your Console Loud, and 2 Fixes
