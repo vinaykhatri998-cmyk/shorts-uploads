@@ -122,6 +122,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] New Year fireworks: how fireworks get their colours (metal salts, stars, lift and burst charges, why blue is hard)
 - [x] Sony controller patent (published 17 Dec 2026): how a magnet + tiny AI could register a button press a few ms before it bottoms out (earlypress)
 - [x] GTA 6 console heat: why big games make your console loud, and Sony's 2 fixes (10 cm space, no carpets; unplug and vacuum vents) (consoleheat)
+- [x] New Year 2027: why Happy New Year messages won't send at midnight (tower channels jam, upload is narrowest) + tips (send early, plain text, photos on Wi-Fi) (nyjam)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
