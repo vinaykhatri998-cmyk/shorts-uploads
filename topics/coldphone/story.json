@@ -1,0 +1,17 @@
+{
+ "title": "Why Your iPhone Dies in the Cold",
+ "upload_title": "iPhone Dies at 30% in Winter? It's Not Broken 🥶🔋 #shorts #iphone",
+ "description": "Your iPhone says 30 percent, then switches off on a cold winter morning? The battery isn't broken. Inside, tiny charged particles called lithium ions carry the power from one side of the battery to the other. In the cold they slow down, like honey in a fridge, so the phone can't pull power fast enough and shuts off. The charge is still there: Apple says cold only shortens battery life for a while, and it comes back once the phone warms up. So keep your phone in an inner pocket, close to your body, turn on Low Power Mode, and never warm it on a heater. Stay warm, and follow for more!\n\n#shorts #iphone #battery #winter #phonetips #android #tech",
+ "tags": ["shorts", "iPhone", "battery", "winter", "cold weather", "phone tips", "lithium ion"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Your iPhone says thirty percent, then dies in the cold? It's not broken. It's frozen.", "hl": ["thirty", "frozen"]},
+  {"shot": "ions", "text": "Inside the battery, tiny charged particles called lithium ions flow from one side to the other. That flow is your power.", "hl": ["lithium", "power"]},
+  {"shot": "cold", "text": "In the cold, they slow down, like honey in a fridge. The phone can't pull power fast enough, so it shuts off.", "hl": ["honey", "shuts"]},
+  {"shot": "back", "text": "But the charge is still there. Apple says it comes back once the phone warms up.", "hl": ["still", "warms"]},
+  {"shot": "tips", "text": "So keep it in an inner pocket, close to your body. Turn on Low Power Mode. And never warm it on a heater.", "hl": ["pocket", "heater"]},
+  {"shot": "end", "text": "Stay warm, and follow for more.", "hl": ["warm"]}
+ ]
+}
