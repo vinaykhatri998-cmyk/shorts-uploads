@@ -1,0 +1,17 @@
+{
+ "title": "The Best Seat for Avengers: Doomsday",
+ "upload_title": "Avengers: Doomsday Tickets? Book THIS Seat, Not the Front Row 🎬🍿 #shorts #avengers",
+ "description": "Booked Avengers: Doomsday and ended up in the front row with a sore neck? Up close, the screen is wider than your eyes can take in, so you keep turning and tilting your head up for nearly three hours. Sound matters too: cinema speakers surround the room, and the middle is where they all blend. Sit at the far side and the nearest speaker drowns out the rest, and the picture looks stretched. So book a seat in the middle of the row, about two-thirds of the way back. Even an IMAX expert says that's the seat he picks. Enjoy the movie, and follow for more!\n\n#shorts #avengers #avengersdoomsday #marvel #movies #cinema #tips",
+ "tags": ["shorts", "Avengers Doomsday", "best seat", "cinema", "movie tips", "IMAX", "Marvel"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Booked Avengers: Doomsday, and stuck in the front row with a sore neck? Here's the seat you should pick.", "hl": ["front", "seat"]},
+  {"shot": "close", "text": "Up close, the screen is wider than your eyes can take in. So you keep turning, and tilting your head up, for three hours.", "hl": ["wider", "tilting"]},
+  {"shot": "sound", "text": "Sound matters too. Speakers surround the room, and the middle is where they all blend together.", "hl": ["surround", "blend"]},
+  {"shot": "side", "text": "Sit at the far side, and the nearest speaker drowns out the rest. The picture looks stretched, too.", "hl": ["drowns", "stretched"]},
+  {"shot": "best", "text": "So book the middle of the row, about two thirds of the way back. Even an IMAX expert says that's his seat.", "hl": ["middle", "IMAX"]},
+  {"shot": "end", "text": "Enjoy the movie, and follow for more.", "hl": ["Enjoy"]}
+ ]
+}
