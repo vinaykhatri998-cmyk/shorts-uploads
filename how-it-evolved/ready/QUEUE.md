@@ -92,5 +92,5 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] fireworks | How Fireworks Get Their Colours | 2026-12-28 https://youtube.com/shorts/jpfK2uVESBY (public, API)
 - [x] earlypress | How a Controller Could Feel Your Press Early | 2026-12-29 https://youtube.com/shorts/rKrVaC_VpRw (public, API)
 - [x] consoleheat | Why GTA 6 Makes Your Console Loud, and 2 Fixes | 2026-12-29 https://youtube.com/shorts/Wv4ULCsbY1Q (public, API)
-- [ ] nyjam | Why Your New Year Message Won't Send at Midnight
+- [x] nyjam | Why Your New Year Message Won't Send at Midnight | 2026-12-29 https://youtube.com/shorts/7xXPY-PtfYE (public, API)
 - [ ] moonice | How the Moon Has No Air but Still Has Ice
