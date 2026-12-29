@@ -94,4 +94,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] consoleheat | Why GTA 6 Makes Your Console Loud, and 2 Fixes | 2026-12-29 https://youtube.com/shorts/Wv4ULCsbY1Q (public, API)
 - [x] nyjam | Why Your New Year Message Won't Send at Midnight | 2026-12-29 https://youtube.com/shorts/7xXPY-PtfYE (public, API)
 - [x] bestseat | The Best Seat for Avengers: Doomsday | 2026-12-29 https://youtube.com/shorts/XUPThhz-3Pk (public, API)
-- [ ] moonice | How the Moon Has No Air but Still Has Ice
+- [x] moonice | How the Moon Has No Air but Still Has Ice | 2026-12-29 https://youtube.com/shorts/LfuatJoLPPw (public, API)
