@@ -1,0 +1,17 @@
+{
+ "title": "Why WhatsApp Makes Your Photos Blurry",
+ "upload_title": "WhatsApp Ruins Your New Year Photos? Do THIS Before Sending 📸🎆 #shorts #whatsapp",
+ "description": "Took a perfect New Year photo, and WhatsApp sent it blurry? To save data, WhatsApp shrinks your photo before it sends. Your photo is made of millions of tiny dots called pixels. WhatsApp merges them into fewer, bigger dots, a bit like a photocopy of a photocopy, so faces and fireworks turn soft. Fix one: tap the HD button before you send, or set Media upload quality to HD in Settings, Storage and data. Fix two: send it as a Document, and it goes in its original quality. Happy New Year, and follow for more!\n\n#shorts #whatsapp #newyear #phonetips #photography #tech #android #iphone",
+ "tags": ["shorts", "WhatsApp", "WhatsApp tips", "HD photo", "New Year", "phone tips", "photo quality"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Took a perfect New Year photo, and WhatsApp sent it blurry? It's not your camera.", "hl": ["blurry", "camera"]},
+  {"shot": "squeeze", "text": "To save data, WhatsApp shrinks your photo before it sends, and squeezes it into a much smaller file.", "hl": ["shrinks", "smaller"]},
+  {"shot": "pixels", "text": "Your photo is millions of tiny dots called pixels. WhatsApp merges them into fewer, bigger dots, like a photocopy of a photocopy.", "hl": ["pixels", "photocopy"]},
+  {"shot": "hd", "text": "Fix one: tap the HD button before you send. Or set upload quality to HD in Settings, Storage and data.", "hl": ["HD", "Settings"]},
+  {"shot": "doc", "text": "Fix two: send it as a Document. Then it goes in its original quality.", "hl": ["Document", "original"]},
+  {"shot": "end", "text": "Happy New Year, and follow for more.", "hl": ["Happy"]}
+ ]
+}
