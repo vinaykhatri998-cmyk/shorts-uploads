@@ -126,6 +126,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] Avengers: Doomsday best cinema seat: middle of the row, about 2/3 back (front row = too wide + looking up; side = one speaker drowns the rest) (bestseat)
 - [x] iPhone dies at 30% in winter: cold slows lithium ions, charge comes back when warm (Apple); tips inner pocket, Low Power Mode, never on a heater (coldphone)
 - [x] WhatsApp makes New Year photos blurry: it shrinks photos to save data (merges pixels); fixes tap HD or Settings > Storage and data > Media upload quality > HD, or send as Document (waphoto)
+- [x] PS5 controller drift in GTA 6: worn strip + dust under the stick sensor; Sony fix: PS5 off, reset button in the back hole 5+ s, update; then dead zone or repair (drift)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
