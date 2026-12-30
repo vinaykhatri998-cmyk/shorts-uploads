@@ -96,4 +96,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] bestseat | The Best Seat for Avengers: Doomsday | 2026-12-29 https://youtube.com/shorts/XUPThhz-3Pk (public, API)
 - [x] moonice | How the Moon Has No Air but Still Has Ice | 2026-12-29 https://youtube.com/shorts/LfuatJoLPPw (public, API)
 - [x] coldphone | Why Your iPhone Dies in the Cold | 2026-12-30 https://youtube.com/shorts/AiW5eUtLH-0 (public, API)
-- [ ] waphoto | Why WhatsApp Makes Your Photos Blurry
+- [x] waphoto | Why WhatsApp Makes Your Photos Blurry | 2026-12-30 https://youtube.com/shorts/B8X5-8cytw0 (public, API)
