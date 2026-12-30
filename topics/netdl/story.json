@@ -1,0 +1,17 @@
+{
+ "title": "Why Your GTA 6 Download Takes Forever",
+ "upload_title": "GTA 6 Download Taking FOREVER? Your PS5 Isn't the Problem 🎮📶 #shorts #gta6",
+ "description": "Your GTA 6 download says ten hours left? Your PS5 isn't slow. Your Wi-Fi is. Wi-Fi travels as radio waves, and every wall and door it passes through eats some of the signal, like a voice getting quieter in the next room. And every phone and TV on the same Wi-Fi shares it, like one tap filling many buckets. Fix one: plug a LAN cable from your router into the PS5. A cable doesn't lose signal through walls. Fix two: go to Settings, System, Power Saving, Features Available in Rest Mode, and turn on Stay Connected to the Internet, so it keeps downloading while you sleep. Happy gaming, and follow for more!\n\n#shorts #gta6 #ps5 #wifi #gamingtips #playstation #download #tech",
+ "tags": ["shorts", "GTA 6", "PS5", "slow download", "Wi-Fi", "gaming tips", "rest mode"],
+ "pronounce": {"GTA 6": "G T A six", "PS5": "P S five", "LAN": "lan", "Wi-Fi": "why fye"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Your GTA 6 download says ten hours left? Your PS5 isn't slow. Your Wi-Fi is.", "hl": ["ten", "Wi-Fi"]},
+  {"shot": "walls", "text": "Wi-Fi travels as radio waves. Every wall it passes through eats some of the signal, like a voice getting quieter in the next room.", "hl": ["wall", "quieter"]},
+  {"shot": "share", "text": "And every phone and TV on the same Wi-Fi shares it, like one tap filling many buckets.", "hl": ["shares", "buckets"]},
+  {"shot": "cable", "text": "Fix one: plug a LAN cable from your router into the PS5. A cable doesn't lose signal through walls.", "hl": ["cable", "walls"]},
+  {"shot": "rest", "text": "Fix two: in Settings, open Power Saving, and turn on Stay Connected to the Internet in Rest Mode. Then it downloads while you sleep.", "hl": ["Rest", "sleep"]},
+  {"shot": "end", "text": "Happy gaming, and follow for more.", "hl": ["gaming"]}
+ ]
+}

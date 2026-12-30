@@ -98,3 +98,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] coldphone | Why Your iPhone Dies in the Cold | 2026-12-30 https://youtube.com/shorts/AiW5eUtLH-0 (public, API)
 - [x] waphoto | Why WhatsApp Makes Your Photos Blurry | 2026-12-30 https://youtube.com/shorts/B8X5-8cytw0 (public, API)
 - [x] drift | Why Your PS5 Controller Moves on Its Own | 2026-12-30 https://youtube.com/shorts/J9XjCRv407E (public, API)
+- [ ] netdl | Why Your GTA 6 Download Takes Forever
