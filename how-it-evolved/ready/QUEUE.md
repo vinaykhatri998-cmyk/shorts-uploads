@@ -95,4 +95,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] nyjam | Why Your New Year Message Won't Send at Midnight | 2026-12-29 https://youtube.com/shorts/7xXPY-PtfYE (public, API)
 - [x] bestseat | The Best Seat for Avengers: Doomsday | 2026-12-29 https://youtube.com/shorts/XUPThhz-3Pk (public, API)
 - [x] moonice | How the Moon Has No Air but Still Has Ice | 2026-12-29 https://youtube.com/shorts/LfuatJoLPPw (public, API)
-- [ ] coldphone | Why Your iPhone Dies in the Cold
+- [x] coldphone | Why Your iPhone Dies in the Cold | 2026-12-30 https://youtube.com/shorts/AiW5eUtLH-0 (public, API)
