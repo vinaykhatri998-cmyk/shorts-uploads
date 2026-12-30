@@ -1,0 +1,17 @@
+{
+ "title": "Why Your Fireworks Photos Come Out Blurry",
+ "upload_title": "iPhone Fireworks Photos Blurry? Do THIS on New Year's Eve 🎆📱 #shorts #iphone",
+ "description": "The New Year fireworks look amazing, but your iPhone photo is a blurry blob? At night there's very little light, so your camera keeps its shutter open longer to collect more, like a bucket under a slow drip. If your hand moves even a little in that time, every bright spark smears into a streak. So rest your phone on a wall or a railing. Tap the screen on the fireworks, then slide the sun icon down to make it darker and sharper. Or just record a video and pick the best frame later. Happy New Year, and follow for more!\n\n#shorts #iphone #newyear #fireworks #phonetips #photography #android #newyear2027",
+ "tags": ["shorts", "iPhone", "fireworks photos", "New Year", "phone camera tips", "night photography", "New Year 2027"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "The New Year fireworks look amazing, but your iPhone photo is a blurry blob? Here's why.", "hl": ["blurry", "why"]},
+  {"shot": "light", "text": "At night there's very little light. So your camera keeps its shutter open longer to collect more, like a bucket under a slow drip.", "hl": ["shutter", "drip"]},
+  {"shot": "shake", "text": "If your hand moves even a little in that time, every bright spark smears into a streak.", "hl": ["moves", "streak"]},
+  {"shot": "steady", "text": "So rest your phone on a wall or a railing. Tap the screen on the fireworks, then slide the sun icon down to make it darker and sharper.", "hl": ["rest", "sun"]},
+  {"shot": "video", "text": "Or just record a video, and pick the best frame later.", "hl": ["video", "best"]},
+  {"shot": "end", "text": "Happy New Year, and follow for more.", "hl": ["Happy"]}
+ ]
+}
