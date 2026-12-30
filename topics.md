@@ -125,6 +125,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] New Year 2027: why Happy New Year messages won't send at midnight (tower channels jam, upload is narrowest) + tips (send early, plain text, photos on Wi-Fi) (nyjam)
 - [x] Avengers: Doomsday best cinema seat: middle of the row, about 2/3 back (front row = too wide + looking up; side = one speaker drowns the rest) (bestseat)
 - [x] iPhone dies at 30% in winter: cold slows lithium ions, charge comes back when warm (Apple); tips inner pocket, Low Power Mode, never on a heater (coldphone)
+- [x] WhatsApp makes New Year photos blurry: it shrinks photos to save data (merges pixels); fixes tap HD or Settings > Storage and data > Media upload quality > HD, or send as Document (waphoto)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
