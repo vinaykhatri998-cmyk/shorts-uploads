@@ -102,3 +102,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] fwphoto | Why Your Fireworks Photos Come Out Blurry | 2026-12-31 https://youtube.com/shorts/uo4h7n-3Qw0 (public, API)
 - [x] nyebatt | Why Your iPhone Dies on New Year's Eve | 2026-12-31 https://youtube.com/shorts/RIQVNMszBtw (public, API)
 - [x] stuck80 | Why Your iPhone Stops Charging at 80% | 2026-12-31 https://youtube.com/shorts/K-889xpabdc (public, API)
+- [ ] bgmiheat | Why BGMI Lags When Your Phone Gets Hot

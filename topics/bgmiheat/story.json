@@ -1,0 +1,17 @@
+{
+ "title": "Why BGMI Lags When Your Phone Gets Hot",
+ "upload_title": "BGMI Lagging in the Final Circle? It's Your Phone's Heat 🔥 #shorts #bgmi",
+ "description": "BGMI lagging right in the final circle? It's often not your internet. Your phone is overheating. A big game makes the chip work flat out, and it heats up fast. When it gets too hot, the phone slows the chip down to protect itself, so your frames drop. It's like a runner sprinting in the sun: overheat, and they have to slow to a walk. Playing while fast charging adds even more heat from the battery. So unplug the charger, close background apps, and lower the graphics in the game's settings. A cooler phone stays smooth. Follow for more!\n\n#shorts #bgmi #gaming #mobilegaming #phonetips #overheating #lag #tech",
+ "tags": ["shorts", "BGMI", "BGMI lag", "phone overheating", "mobile gaming", "gaming tips", "frame drops"],
+ "pronounce": {"BGMI": "B G M I"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "BGMI lagging right in the final circle? It's not your internet. Your phone is overheating.", "hl": ["lagging", "overheating"]},
+  {"shot": "chip", "text": "A big game makes the chip work flat out, and it heats up fast. Too hot, and the phone slows the chip down to protect itself, so your frames drop.", "hl": ["heats", "slows"]},
+  {"shot": "runner", "text": "It's like a runner sprinting in the sun. Overheat, and they have to slow to a walk.", "hl": ["runner", "walk"]},
+  {"shot": "charge", "text": "Playing while fast charging adds even more heat, from the battery.", "hl": ["charging", "heat"]},
+  {"shot": "tips", "text": "So unplug the charger, close background apps, and lower the graphics in the game settings. A cooler phone stays smooth.", "hl": ["unplug", "graphics"]},
+  {"shot": "end", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
