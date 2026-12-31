@@ -129,6 +129,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] PS5 controller drift in GTA 6: worn strip + dust under the stick sensor; Sony fix: PS5 off, reset button in the back hole 5+ s, update; then dead zone or repair (drift)
 - [x] GTA 6 download taking forever: Wi-Fi loses signal through walls and is shared; fixes LAN cable, Rest Mode > Stay Connected to the Internet (netdl)
 - [x] iPhone fireworks photos blurry on New Year: low light = long exposure, hand shake smears sparks; fixes rest phone, tap + slide sun icon down, record video (fwphoto)
+- [x] iPhone dies on New Year's Eve: crowd = weak signal, phone pushes harder + bright screen; fixes Low Power Mode, lower brightness, Wi-Fi, Airplane Mode with no signal (nyebatt)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
