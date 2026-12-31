@@ -101,3 +101,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] netdl | Why Your GTA 6 Download Takes Forever | 2026-12-30 https://youtube.com/shorts/iirZbEqq1yw (public, API)
 - [x] fwphoto | Why Your Fireworks Photos Come Out Blurry | 2026-12-31 https://youtube.com/shorts/uo4h7n-3Qw0 (public, API)
 - [x] nyebatt | Why Your iPhone Dies on New Year's Eve | 2026-12-31 https://youtube.com/shorts/RIQVNMszBtw (public, API)
+- [ ] stuck80 | Why Your iPhone Stops Charging at 80%
