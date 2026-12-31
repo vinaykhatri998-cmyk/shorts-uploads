@@ -131,6 +131,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] iPhone fireworks photos blurry on New Year: low light = long exposure, hand shake smears sparks; fixes rest phone, tap + slide sun icon down, record video (fwphoto)
 - [x] iPhone dies on New Year's Eve: crowd = weak signal, phone pushes harder + bright screen; fixes Low Power Mode, lower brightness, Wi-Fi, Airplane Mode with no signal (nyebatt)
 - [x] iPhone stuck at 80%: Optimized Battery Charging holds at 80 until you wake, pauses when warm; fixes charge cool, Settings > Battery > Charging limit (stuck80)
+- [x] BGMI lag from phone heat: hot chip gets slowed to protect itself, fast charging adds heat; fixes unplug, close background apps, lower graphics (bgmiheat)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
