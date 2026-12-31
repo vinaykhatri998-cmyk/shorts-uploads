@@ -1,0 +1,16 @@
+{
+ "title": "Why WhatsApp Fills Your Phone on New Year",
+ "upload_title": "WhatsApp Filling Your Phone After New Year? 3 Fixes 📱 #shorts #whatsapp",
+ "description": "Phone storage full on New Year's Day? Blame WhatsApp. Every group sends wishes, photos and videos, and WhatsApp downloads each one and saves a copy to your gallery, so the same forwarded video can sit on your phone again and again. It's like a mailbox that keeps every flyer anyone ever drops in. Fix it in Settings: under Storage and data, turn off media auto-download. Under Chats, turn off Media visibility. Then open Manage storage and clear the files forwarded many times. Happy New Year, and follow for more!\n\n#shorts #whatsapp #storagefull #phonetips #newyear #android #iphone #tech",
+ "tags": ["shorts", "WhatsApp", "storage full", "WhatsApp tips", "New Year", "phone tips", "Manage storage"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Phone storage full on New Year's Day? Blame WhatsApp.", "hl": ["full", "WhatsApp"]},
+  {"shot": "flood", "text": "Every group sends wishes, photos and videos. WhatsApp downloads each one and saves a copy to your gallery, so the same forwarded video can sit on your phone again and again.", "hl": ["downloads", "again"]},
+  {"shot": "mailbox", "text": "It's like a mailbox that keeps every flyer anyone ever drops in.", "hl": ["mailbox", "every"]},
+  {"shot": "tips", "text": "Fix it in Settings. Under Storage and data, turn off media auto-download. Under Chats, turn off Media visibility. Then open Manage storage and clear the files forwarded many times.", "hl": ["off", "Manage"]},
+  {"shot": "end", "text": "Happy New Year, and follow for more.", "hl": ["Happy"]}
+ ]
+}
