@@ -134,6 +134,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] BGMI lag from phone heat: hot chip gets slowed to protect itself, fast charging adds heat; fixes unplug, close background apps, lower graphics (bgmiheat)
 - [x] WhatsApp fills phone storage after New Year: auto-download + gallery copies of forwards; fixes Storage and data > auto-download off, Chats > Media visibility off, Manage storage > forwarded many times (wastorage)
 - [x] Instagram Reels blurry after posting: auto upload quality squeezes on weak networks; fix Settings and privacy > Data usage and media quality > Upload at highest quality, post on Wi-Fi (igblur)
+- [x] PS5 controller battery dies fast: rumble motors spin weights + trigger motors; fixes Settings > Accessories > Controller (General) lower vibration/trigger intensity, dim lights, Power Saving controllers turn off (padbatt)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
