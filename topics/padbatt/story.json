@@ -1,0 +1,16 @@
+{
+ "title": "Why Your PS5 Controller Battery Dies So Fast",
+ "upload_title": "PS5 Controller Dying Mid-Match? Change These Settings 🎮 #shorts #ps5",
+ "description": "Your PS5 controller died mid-match again? Every rumble comes from little motors spinning an off-center weight, and the adaptive triggers push back with motors of their own. In action games they run almost nonstop, and that eats the battery. It's like driving with the AC on full: you get there, but the tank empties faster. Open Settings, Accessories, Controller (General). Lower Vibration Intensity and Trigger Effect Intensity, and dim the controller lights. Then in System, Power Saving, set the controllers to turn off when idle. Follow for more!\n\n#shorts #ps5 #dualsense #playstation #gamingtips #battery #controller #tech",
+ "tags": ["shorts", "PS5", "PS5 controller", "DualSense battery", "PlayStation tips", "gaming tips", "controller battery"],
+ "pronounce": {"PS5": "P S five"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Your PS5 controller died mid-match, again?", "hl": ["died"]},
+  {"shot": "motor", "text": "Every rumble comes from little motors spinning an off-center weight, and the triggers push back with motors of their own. In action games they run almost nonstop, and that eats the battery.", "hl": ["motors", "battery"]},
+  {"shot": "ac", "text": "It's like driving with the AC on full. You get there, but the tank empties faster.", "hl": ["AC", "empties"]},
+  {"shot": "tips", "text": "Open Settings, Accessories, Controller General. Lower the vibration and trigger effect intensity, and dim the lights. Then in Power Saving, set the controller to turn off when idle.", "hl": ["vibration", "idle"]},
+  {"shot": "end", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}
