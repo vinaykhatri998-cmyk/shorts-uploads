@@ -104,3 +104,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] stuck80 | Why Your iPhone Stops Charging at 80% | 2026-12-31 https://youtube.com/shorts/K-889xpabdc (public, API)
 - [x] bgmiheat | Why BGMI Lags When Your Phone Gets Hot | 2026-12-31 https://youtube.com/shorts/4UvF_vEBkAg (public, API)
 - [x] wastorage | Why WhatsApp Fills Your Phone on New Year | 2027-01-01 https://youtube.com/shorts/5jcRMFSNfug (public, API)
+- [ ] igblur | Why Instagram Makes Your Reels Blurry
