@@ -1,0 +1,16 @@
+{
+ "title": "Why Samsung Fast Charging Goes Slow",
+ "upload_title": "Samsung Fast Charging Crawling? Check These 3 Things ⚡ #shorts #samsung",
+ "description": "Your Samsung says fast charging, but it's crawling? Fast charging only works when the charger, the cable and the phone all agree on higher power. Use a weak cable or an old adapter, and the phone falls back to slow, safe charging. Pocket lint in the port does the same. It's like a wide highway that narrows to one lane: traffic only moves as fast as the narrowest part. So use a fast charger with a 3 or 5 amp cable, clean the port gently without metal, and check that Fast charging is on in Settings, Battery, Charging settings. These tips come from Samsung's support page. Follow for more!\n\n#shorts #samsung #galaxy #fastcharging #charging #phonetips #android #tech",
+ "tags": ["shorts", "Samsung", "Galaxy", "fast charging", "slow charging", "phone tips", "Android tips"],
+ "pronounce": {},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Your Samsung says fast charging, but it's crawling?", "hl": ["crawling"]},
+  {"shot": "why", "text": "Fast charging only works when the charger, the cable and the phone all agree on higher power. Use a weak cable or an old adapter, and the phone falls back to slow, safe charging. Pocket lint in the port does the same.", "hl": ["agree", "slow", "lint"]},
+  {"shot": "road", "text": "It's like a wide highway that narrows to one lane. Traffic only moves as fast as the narrowest part.", "hl": ["one", "narrowest"]},
+  {"shot": "tips", "text": "So use a fast charger with a 3 or 5 amp cable, clean the port gently without metal, and check that Fast charging is on in Settings, Battery, Charging settings.", "hl": ["cable", "Fast"]},
+  {"shot": "end", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

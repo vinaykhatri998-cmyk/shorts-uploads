@@ -106,3 +106,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] wastorage | Why WhatsApp Fills Your Phone on New Year | 2027-01-01 https://youtube.com/shorts/5jcRMFSNfug (public, API)
 - [x] igblur | Why Instagram Makes Your Reels Blurry | 2027-01-01 https://youtube.com/shorts/ihffMMyx6yk (public, API)
 - [x] padbatt | Why Your PS5 Controller Battery Dies So Fast | 2027-01-01 https://youtube.com/shorts/o97UM4qLvzo (public, API)
+- [ ] fastchg | Why Samsung Fast Charging Goes Slow
