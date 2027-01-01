@@ -105,4 +105,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] bgmiheat | Why BGMI Lags When Your Phone Gets Hot | 2026-12-31 https://youtube.com/shorts/4UvF_vEBkAg (public, API)
 - [x] wastorage | Why WhatsApp Fills Your Phone on New Year | 2027-01-01 https://youtube.com/shorts/5jcRMFSNfug (public, API)
 - [x] igblur | Why Instagram Makes Your Reels Blurry | 2027-01-01 https://youtube.com/shorts/ihffMMyx6yk (public, API)
-- [ ] padbatt | Why Your PS5 Controller Battery Dies So Fast
+- [x] padbatt | Why Your PS5 Controller Battery Dies So Fast | 2027-01-01 https://youtube.com/shorts/o97UM4qLvzo (public, API)
