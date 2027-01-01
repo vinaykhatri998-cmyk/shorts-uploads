@@ -1,0 +1,16 @@
+{
+ "title": "Why Your 128 GB Phone Shows Less Space",
+ "upload_title": "128 GB Phone Showing Only 110 GB? You Weren't Cheated 📱 #shorts #iphone",
+ "description": "Bought a 128 GB phone, but it shows less free space? You weren't cheated. Storage is sold in round numbers, one gigabyte as a billion bytes. But formatting and the system software, iOS or Android, take their share first, and some phones count in units of 1024, so the number shrinks. It's like buying a new flat: the carpet area is always smaller than the built-up area. So if you shoot a lot of video, buy one size up, and check what's eating space in Settings, General, iPhone Storage, or in Android's storage settings. Apple explains this on its own support page. Follow for more!\n\n#shorts #iphone #android #storage #128gb #phonetips #newphone #tech",
+ "tags": ["shorts", "iPhone", "128GB", "phone storage", "storage full", "phone tips", "Android"],
+ "pronounce": {"128 GB": "a hundred and twenty eight gigabytes", "110": "a hundred and ten", "1024": "ten twenty four"},
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {"shot": "hook", "text": "Bought a 128 GB phone, but it shows way less? You weren't cheated.", "hl": ["less", "cheated"]},
+  {"shot": "why", "text": "Storage is sold in round numbers, one gigabyte as a billion bytes. But formatting and the system software take their share first, and some phones count in units of 1024, so the number shrinks.", "hl": ["system", "shrinks"]},
+  {"shot": "flat", "text": "It's like buying a new flat. The carpet area is always smaller than the built-up area.", "hl": ["carpet", "smaller"]},
+  {"shot": "tips", "text": "So if you shoot a lot of video, buy one size up. And check what's eating space in Settings, General, iPhone Storage, or in Android's storage settings.", "hl": ["size", "Storage"]},
+  {"shot": "end", "text": "Follow for more.", "hl": ["Follow"]}
+ ]
+}

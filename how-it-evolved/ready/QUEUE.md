@@ -107,3 +107,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] igblur | Why Instagram Makes Your Reels Blurry | 2027-01-01 https://youtube.com/shorts/ihffMMyx6yk (public, API)
 - [x] padbatt | Why Your PS5 Controller Battery Dies So Fast | 2027-01-01 https://youtube.com/shorts/o97UM4qLvzo (public, API)
 - [x] fastchg | Why Samsung Fast Charging Goes Slow | 2027-01-01 https://youtube.com/shorts/rNA8fxYhB8s (public, API)
+- [ ] gbless | Why Your 128 GB Phone Shows Less Space
