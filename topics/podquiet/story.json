@@ -1,0 +1,61 @@
+{
+ "title": "Why One AirPod Gets Quieter",
+ "upload_title": "AirPods: One Side Quieter? It's Not Broken 🎧 #shorts #airpods",
+ "description": "One AirPod playing quieter than the other? It's usually not broken. Earwax slowly builds up on the tiny speaker mesh and blocks the sound. It's like a tea strainer clogged with leaves: the tea barely gets through. Apple's fix: gently brush the mesh in circles with a soft children's toothbrush. Never rinse them under the tap, and never use pins or anything sharp. Then check Settings, Accessibility, Audio and Visual, Balance is in the middle. Follow for more!\n\n#shorts #airpods #earbuds #iphone #techtips #cleaning #apple",
+ "tags": [
+  "shorts",
+  "AirPods",
+  "AirPods quiet",
+  "earbuds",
+  "iPhone tips",
+  "clean AirPods",
+  "tech tips"
+ ],
+ "pronounce": {
+  "AirPod": "air pod",
+  "AirPods": "air pods"
+ },
+ "phonemes": {},
+ "fps": 30,
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "One AirPod suddenly quieter than the other? It's probably not broken.",
+   "hl": [
+    "quieter",
+    "broken"
+   ]
+  },
+  {
+   "shot": "why",
+   "text": "Every time you wear them, a little earwax sticks to the tiny speaker mesh. Layer by layer, the holes close up and block the sound.",
+   "hl": [
+    "earwax",
+    "block"
+   ]
+  },
+  {
+   "shot": "tea",
+   "text": "It's like a tea strainer clogged with leaves. The tea barely gets through.",
+   "hl": [
+    "strainer",
+    "barely"
+   ]
+  },
+  {
+   "shot": "tips",
+   "text": "Apple's fix: gently brush the mesh in circles with a soft children's toothbrush. Never rinse them under the tap, never use pins. Then check Settings, Accessibility, Audio and Visual, and keep Balance in the middle.",
+   "hl": [
+    "brush",
+    "Balance"
+   ]
+  },
+  {
+   "shot": "end",
+   "text": "Follow for more.",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}
