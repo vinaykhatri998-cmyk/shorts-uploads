@@ -109,4 +109,4 @@ Pre-made Shorts, posted in order by the 2-a-day scheduled run. Mark `[x]` with t
 - [x] fastchg | Why Samsung Fast Charging Goes Slow | 2027-01-01 https://youtube.com/shorts/rNA8fxYhB8s (public, API)
 - [x] gbless | Why Your 128 GB Phone Shows Less Space | 2027-01-02 https://youtube.com/shorts/DWaoD_A5Pdk (public, API)
 - [x] podquiet | Why One AirPod Gets Quieter | 2027-01-02 https://youtube.com/shorts/aqMIzd8U5vk (public, API)
-- [ ] ytblur | Why YouTube Looks Blurry on Mobile Data
+- [x] ytblur | Why YouTube Looks Blurry on Mobile Data | 2027-01-02 https://youtube.com/shorts/_LHejOW98ks (public, API)
