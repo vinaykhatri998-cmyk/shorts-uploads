@@ -137,6 +137,7 @@ Trending topics: explain the tech/science behind what's trending, in our own 3D 
 - [x] PS5 controller battery dies fast: rumble motors spin weights + trigger motors; fixes Settings > Accessories > Controller (General) lower vibration/trigger intensity, dim lights, Power Saving controllers turn off (padbatt)
 - [x] Samsung fast charging goes slow: charger, cable and phone must agree on power, weak cable/old adapter/lint drops to slow; fixes fast charger + 3A/5A cable, clean port without metal, Settings > Battery > Charging settings > Fast charging (fastchg)
 - [x] 128 GB phone shows less space: formatting + system software + 1024 counting, tips one size up and check storage (gbless)
+- [x] AirPods one side quieter: earwax clogs the speaker mesh, tea strainer analogy; Apple tips soft brush, no tap or pins, Balance slider centred (podquiet)
 - [ ] Dune: Part Three IMAX record: how IMAX cameras and screens make the picture so big
 - [ ] Live-action Zelda trailer: how films turn a game world into real locations (generic, no game art)
 ### Space
